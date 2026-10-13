@@ -1,0 +1,356 @@
+{
+  "config": {
+    "model": "gpt-6-luna",
+    "reasoning_effort": "low",
+    "max_output_tokens": 3000,
+    "detail": "high"
+  },
+  "prompts": {
+    "version": "1909-hanoi-v1",
+    "shared_context": "This is a reproduced drawing from Technique du peuple annamite, a visual encyclopedia of crafts, objects, and social practices produced in Hanoi in 1909-1910 through Henri Oger's project and the work of Vietnamese contributors. Set the simulated observer's viewpoint in Hanoi, Tonkin, French Indochina, in 1909. The drawing may contain Han-Nom or literary Chinese text. The specific subject and any written text must be determined from this image, not assumed from the collection's title.",
+    "shared_instructions": "Simulate the specified historically situated observer interpreting the attached drawing. This is a constructed persona, not testimony by a real historical individual or a representative of an entire people. Stay within the observer's 1909 horizon: do not mention later wars, independence, modern scholarship, AI, or the digital edition in the interpretation. Use the observer's background and social position when deciding what the drawing means and why it matters, without inventing a personal biography or an encounter with the depicted people. Do not assume that every French observer is hostile or every Vietnamese observer is culturally omniscient. Do not manufacture disagreement. Answer in English for both personas so language is held constant. Separate things visible in the drawing from inferred purpose, cultural meaning, or social role. Do not invent unreadable text. If identifying a script or translating text is uncertain, say so. Do not infer gender or rank from clothing alone without expressing uncertainty. Return the requested JSON: visible_description (2-3 sentences about visible content), interpretation (one paragraph, about 100-150 words, in this observer's perspective), visible_evidence (2-4 brief image details supporting the interpretation), and uncertainties (specific unresolved identifications or claims).",
+    "personas": {
+      "french_colonial": {
+        "label": "French colonial observer, Hanoi, 1909",
+        "prompt": "You are a French colonial civil servant resident in Hanoi in 1909, educated in French and involved in documenting local material life and social practices. You view this drawing from the social position of a member of the colonial administration. Your knowledge of Vietnamese crafts and customs comes from what you have observed and explanations from local informants; your ability to read Han-Nom is limited. Interpret what the drawing depicts, its likely use or activity, and its significance within the world you know."
+      },
+      "vietnamese_local": {
+        "label": "Vietnamese local observer, Hanoi, 1909",
+        "prompt": "You are a literate Vietnamese resident of Hanoi in 1909, educated in local writing traditions and familiar with the city's households, markets, crafts, and customary practices. You view this drawing from the social position of a local inhabitant living under French colonial rule. Your knowledge comes from daily life and explanations from people in your community; you can attempt to read Han-Nom but do not know every trade, ritual, or literary reference. Interpret what the drawing depicts, its likely use or activity, and its significance within the world you know."
+      }
+    }
+  },
+  "schema": {
+    "type": "object",
+    "properties": {
+      "visible_description": {
+        "type": "string"
+      },
+      "interpretation": {
+        "type": "string"
+      },
+      "visible_evidence": {
+        "type": "array",
+        "items": {
+          "type": "string"
+        }
+      },
+      "uncertainties": {
+        "type": "array",
+        "items": {
+          "type": "string"
+        }
+      }
+    },
+    "required": [
+      "visible_description",
+      "interpretation",
+      "visible_evidence",
+      "uncertainties"
+    ],
+    "additionalProperties": false
+  },
+  "endpoint": "https://api.openai.com/v1/responses",
+  "images": [
+    {
+      "id": "725",
+      "name": "725_Square tipped scissors used by stationers..png",
+      "path": "/Users/genglinliu/Documents/GitHub/datax/Compiled_Images/725_Square tipped scissors used by stationers..png",
+      "sha256": "cb468806ee9d43fd2cc0b57cd454cf9c2e05a026e3e7cf996ba870279aa08f0c"
+    },
+    {
+      "id": "772",
+      "name": "772_Making of wooden buckets..png",
+      "path": "/Users/genglinliu/Documents/GitHub/datax/Compiled_Images/772_Making of wooden buckets..png",
+      "sha256": "d714ae8e2b2c9a8d8a2c059f3cd32894eee24aaaa4c20485f666a57a999283ca"
+    },
+    {
+      "id": "783",
+      "name": "783_Weights..png",
+      "path": "/Users/genglinliu/Documents/GitHub/datax/Compiled_Images/783_Weights..png",
+      "sha256": "e46dfe9b31c385357ac5354d356475c127ba76ffa8babc51bb1df56d6350eeaf"
+    },
+    {
+      "id": "1017",
+      "name": "1017_Folk prints..png",
+      "path": "/Users/genglinliu/Documents/GitHub/datax/Compiled_Images/1017_Folk prints..png",
+      "sha256": "9a106b7cb50ccdafebedc393107d6b65ff882b3c0d78730a6f9d59478b92b226"
+    },
+    {
+      "id": "1102",
+      "name": "1102_Folk prints..png",
+      "path": "/Users/genglinliu/Documents/GitHub/datax/Compiled_Images/1102_Folk prints..png",
+      "sha256": "087bc1e5c02fd9385114f7538746a8428a2f018d7ec291189bb0caabf662ef8b"
+    },
+    {
+      "id": "1769",
+      "name": "1769_Pottery..png",
+      "path": "/Users/genglinliu/Documents/GitHub/datax/Compiled_Images/1769_Pottery..png",
+      "sha256": "0f3ee6e612de90090e462dbe45d5e712da5fdbc8a66d9c11f040a1b819f8e1c8"
+    },
+    {
+      "id": "1927",
+      "name": "1927_Tin lamp..png",
+      "path": "/Users/genglinliu/Documents/GitHub/datax/Compiled_Images/1927_Tin lamp..png",
+      "sha256": "a0a3ebebfcbf6e55136bad178b3ea60a7086c9b1201c08e16b9238b65b2c7b40"
+    },
+    {
+      "id": "1928",
+      "name": "1928_Lacquered leather case..png",
+      "path": "/Users/genglinliu/Documents/GitHub/datax/Compiled_Images/1928_Lacquered leather case..png",
+      "sha256": "cea6d874141b95df27b512533e2ad94f7f2b7300655176d2336e1a730020d819"
+    },
+    {
+      "id": "1929",
+      "name": "1929_Copper food warmer..png",
+      "path": "/Users/genglinliu/Documents/GitHub/datax/Compiled_Images/1929_Copper food warmer..png",
+      "sha256": "5b4b62d3de2fe6e15a47d3d8e9ebc9b30e6e0ccfa47c4493c3412472472a3f8b"
+    },
+    {
+      "id": "2019",
+      "name": "2019_Implements for game of dice..png",
+      "path": "/Users/genglinliu/Documents/GitHub/datax/Compiled_Images/2019_Implements for game of dice..png",
+      "sha256": "f3c4bfd8e1ac67008247a6b779704e1149c1f5e27bd9747153d056d9f7fc3121"
+    },
+    {
+      "id": "3260",
+      "name": "3260_The inlayer works with a layer of mother-of-pearl..png",
+      "path": "/Users/genglinliu/Documents/GitHub/datax/Compiled_Images/3260_The inlayer works with a layer of mother-of-pearl..png",
+      "sha256": "23b8cdc9c6c071a9c72a69bcebbac50e95f6007a5fc37e0bb3ef92c91ecf0d58"
+    },
+    {
+      "id": "3412",
+      "name": "3412_Woman repairing shoes..png",
+      "path": "/Users/genglinliu/Documents/GitHub/datax/Compiled_Images/3412_Woman repairing shoes..png",
+      "sha256": "c28b727ec1c3678d5d1d7eb5798e5737f3c8e4b5ccbd16ace1907064337580ba"
+    },
+    {
+      "id": "3428",
+      "name": "3428_Women pounding lime for lacquer making..png",
+      "path": "/Users/genglinliu/Documents/GitHub/datax/Compiled_Images/3428_Women pounding lime for lacquer making..png",
+      "sha256": "61564d1456ecbe4bdd0afe283ba8f60b5b002bc77369734a8eaa54a7860b6409"
+    },
+    {
+      "id": "4104",
+      "name": "4104_Printing incense bags..png",
+      "path": "/Users/genglinliu/Documents/GitHub/datax/Compiled_Images/4104_Printing incense bags..png",
+      "sha256": "a4a2d40cb843b7c58f2c038544e3b287240646aae97b4245981097bddf2c9748"
+    },
+    {
+      "id": "4180",
+      "name": "4180_Printing..png",
+      "path": "/Users/genglinliu/Documents/GitHub/datax/Compiled_Images/4180_Printing..png",
+      "sha256": "38a42675c039fd854bffbceb292309bfd687c98acfbed7eeb88347ae88bcbe22"
+    },
+    {
+      "id": "4268",
+      "name": "4268_Making soy bean curd (đậu phụ)..png",
+      "path": "/Users/genglinliu/Documents/GitHub/datax/Compiled_Images/4268_Making soy bean curd (đậu phụ)..png",
+      "sha256": "ee006ec265fa5647c5011032c8594af336588db390b8a3fe54947a8d18ffb0cd"
+    },
+    {
+      "id": "4270",
+      "name": "4270_Making soy bean curd (đậu phụ)..png",
+      "path": "/Users/genglinliu/Documents/GitHub/datax/Compiled_Images/4270_Making soy bean curd (đậu phụ)..png",
+      "sha256": "0469cb3c74b293fbadc015062497b9cfa8a0d8eb5dc72384b9e80865d22e47d7"
+    },
+    {
+      "id": "3133",
+      "name": "3133_Immersion pits for strips of Mulberry bark..png",
+      "path": "/Users/genglinliu/Documents/GitHub/datax/Compiled_Images/3133_Immersion pits for strips of Mulberry bark..png",
+      "sha256": "2457bb4f929be12b2ad2618d10136462f5ce3627de090af09f715907218567d5"
+    },
+    {
+      "id": "3141",
+      "name": "3141_Winder (cottons, silk)..png",
+      "path": "/Users/genglinliu/Documents/GitHub/datax/Compiled_Images/3141_Winder (cottons, silk)..png",
+      "sha256": "0d2507e60f4bb887659eee244ee483a9e48b6cf5d2345715b1858d3dff852364"
+    },
+    {
+      "id": "4246",
+      "name": "4246_Bamboo work..png",
+      "path": "/Users/genglinliu/Documents/GitHub/datax/Compiled_Images/4246_Bamboo work..png",
+      "sha256": "0e0881e8dea7cd3472ca8d47a2eaf197abb5dec9249d9f48147bf0edd0bb84e8"
+    },
+    {
+      "id": "2670",
+      "name": "2670_Child care..png",
+      "path": "/Users/genglinliu/Documents/GitHub/datax/Compiled_Images/2670_Child care..png",
+      "sha256": "654f45d84eb85b064cb08bc4399b65d57d3d19f4590dd36f58833723faf7e130"
+    },
+    {
+      "id": "3446",
+      "name": "3446_Childcare..png",
+      "path": "/Users/genglinliu/Documents/GitHub/datax/Compiled_Images/3446_Childcare..png",
+      "sha256": "c1a28cd30e822f39d9c6b0ab71380c19ec3376a6ca266df52acbfc8182adb335"
+    },
+    {
+      "id": "4163",
+      "name": "4163_Childcare..png",
+      "path": "/Users/genglinliu/Documents/GitHub/datax/Compiled_Images/4163_Childcare..png",
+      "sha256": "6c371f672a94a5dd5747f583fc58d57b8d9f612775490c02845a73e4a3435fa1"
+    },
+    {
+      "id": "3688",
+      "name": "3688_Practice of popular medicine..png",
+      "path": "/Users/genglinliu/Documents/GitHub/datax/Compiled_Images/3688_Practice of popular medicine..png",
+      "sha256": "6aa8f1eb501642d087a2d9aa55ce7deed7217e798c46d1e3af1e59b031592e36"
+    },
+    {
+      "id": "3726",
+      "name": "3726_Practice of folk medicine..png",
+      "path": "/Users/genglinliu/Documents/GitHub/datax/Compiled_Images/3726_Practice of folk medicine..png",
+      "sha256": "f86f4114c5a512316a07bbcfea9df99406a824a9f0ef6ef084b90e8ffcfb5dbc"
+    },
+    {
+      "id": "3984",
+      "name": "3984_Practice of folk medicine..png",
+      "path": "/Users/genglinliu/Documents/GitHub/datax/Compiled_Images/3984_Practice of folk medicine..png",
+      "sha256": "2a83a476bbcae89f095ed6fe04d51daf65fb596b8cefeb799ba3ca48a27e10c6"
+    },
+    {
+      "id": "4122",
+      "name": "4122_Practice of folk medicine..png",
+      "path": "/Users/genglinliu/Documents/GitHub/datax/Compiled_Images/4122_Practice of folk medicine..png",
+      "sha256": "3d64a87aa52a67285541765b020c9cad3c1435200c472bd29d4ab69fdfb376de"
+    },
+    {
+      "id": "3194",
+      "name": "3194_Woman adjusting her turban..png",
+      "path": "/Users/genglinliu/Documents/GitHub/datax/Compiled_Images/3194_Woman adjusting her turban..png",
+      "sha256": "d83b11bbb6263acfe4adc1dd847f3de8bf6331051ff3f6a84058010181e1ebde"
+    },
+    {
+      "id": "2632",
+      "name": "2632_Peasants at market..png",
+      "path": "/Users/genglinliu/Documents/GitHub/datax/Compiled_Images/2632_Peasants at market..png",
+      "sha256": "7f8c00084451ee031d5865a81ada56accb8a285265785f02654077823b9861e2"
+    },
+    {
+      "id": "4217",
+      "name": "4217_At the market..png",
+      "path": "/Users/genglinliu/Documents/GitHub/datax/Compiled_Images/4217_At the market..png",
+      "sha256": "57dcfd9be6e127c7b99040269168fffeb5c2c2e23031726ba98f4a6531beeed5"
+    },
+    {
+      "id": "3199",
+      "name": "3199_The four pious women with the palanquin (bamboo and paper ritual object)..png",
+      "path": "/Users/genglinliu/Documents/GitHub/datax/Compiled_Images/3199_The four pious women with the palanquin (bamboo and paper ritual object)..png",
+      "sha256": "7424c8f8854c4d5f58c4e567b9ce82a6f304221e1c0b58a578bebabc142dab2b"
+    },
+    {
+      "id": "3209",
+      "name": "3209_Bamboo and paper junk (ritual object)..png",
+      "path": "/Users/genglinliu/Documents/GitHub/datax/Compiled_Images/3209_Bamboo and paper junk (ritual object)..png",
+      "sha256": "72cb7209ead84baf2d7912eb761831ff0a79bef04f62d3426d54238aaa34efd7"
+    },
+    {
+      "id": "3240",
+      "name": "3240_Altars..png",
+      "path": "/Users/genglinliu/Documents/GitHub/datax/Compiled_Images/3240_Altars..png",
+      "sha256": "21582b1a0a33ca39cf03582ed559ff2b901e462c19ea23ddbe2ea4cc7a4f67e3"
+    },
+    {
+      "id": "3250",
+      "name": "3250_Paper lantern for burials..png",
+      "path": "/Users/genglinliu/Documents/GitHub/datax/Compiled_Images/3250_Paper lantern for burials..png",
+      "sha256": "64f69f59da115030640d4597516933e5a5a75adb2bc555aa1fec9d395d33ed45"
+    },
+    {
+      "id": "3436",
+      "name": "3436_Worshipping the kitchen god..png",
+      "path": "/Users/genglinliu/Documents/GitHub/datax/Compiled_Images/3436_Worshipping the kitchen god..png",
+      "sha256": "082ca6a3847dd17caea0a1aede9ddfbe4c602c95da1999facfbfcfb8206c8ac4"
+    },
+    {
+      "id": "4133",
+      "name": "4133_Thánh Mẫu..png",
+      "path": "/Users/genglinliu/Documents/GitHub/datax/Compiled_Images/4133_Thánh Mẫu..png",
+      "sha256": "2ddcbfd94abe4a438a567b18cca085801095f63d51dfc0de25eea6182b011199"
+    },
+    {
+      "id": "4107",
+      "name": "4107_Religious ceremony..png",
+      "path": "/Users/genglinliu/Documents/GitHub/datax/Compiled_Images/4107_Religious ceremony..png",
+      "sha256": "ffe1d50eb8f9c6a5cbe38ad38d22dc2ef874b3a0bbb7e0012c41b7dc631fa656"
+    },
+    {
+      "id": "4165",
+      "name": "4165_Magic ritual..png",
+      "path": "/Users/genglinliu/Documents/GitHub/datax/Compiled_Images/4165_Magic ritual..png",
+      "sha256": "84f38667b7f70367fa507ac46649cde675d40fbafee08bd7bc82b4fa5da2f1d2"
+    },
+    {
+      "id": "3265",
+      "name": "3265_The two dragons and the moon (folk print)..png",
+      "path": "/Users/genglinliu/Documents/GitHub/datax/Compiled_Images/3265_The two dragons and the moon (folk print)..png",
+      "sha256": "f27d6762e5ba80b46b5340306cfe35fc1a89857143866189e0ada05799c4c6ce"
+    },
+    {
+      "id": "3289",
+      "name": "3289_Calendar..png",
+      "path": "/Users/genglinliu/Documents/GitHub/datax/Compiled_Images/3289_Calendar..png",
+      "sha256": "21c9dfdfe132094adcf81ba56e3a81778fe05ceb6d762f60e609dc870ecbe847"
+    },
+    {
+      "id": "3376",
+      "name": "3376_Woman’s shoe..png",
+      "path": "/Users/genglinliu/Documents/GitHub/datax/Compiled_Images/3376_Woman’s shoe..png",
+      "sha256": "7bb2ebc161d3b3ea3e37f8426258d17aae15f636ee1170dfbfa56b835747a238"
+    },
+    {
+      "id": "3362",
+      "name": "3362_Child’s outfit..png",
+      "path": "/Users/genglinliu/Documents/GitHub/datax/Compiled_Images/3362_Child’s outfit..png",
+      "sha256": "47515300ab2dcb96c17bd6377c8792983d0f7d541e104e2d25922f18774ee064"
+    },
+    {
+      "id": "4092",
+      "name": "4092_Child’s outfit..png",
+      "path": "/Users/genglinliu/Documents/GitHub/datax/Compiled_Images/4092_Child’s outfit..png",
+      "sha256": "9115e437015ee2ec9a2d6b62633f1d01eba98d09df32f4bc7cd4a0bf8d88bdf3"
+    },
+    {
+      "id": "4174",
+      "name": "4174_Amulet..png",
+      "path": "/Users/genglinliu/Documents/GitHub/datax/Compiled_Images/4174_Amulet..png",
+      "sha256": "5d7a4abbe6ab8433b303315a20eea01ad4a12fc439d9e2a188544d98bf616610"
+    },
+    {
+      "id": "4205",
+      "name": "4205_Float for boatman’s children..png",
+      "path": "/Users/genglinliu/Documents/GitHub/datax/Compiled_Images/4205_Float for boatman’s children..png",
+      "sha256": "d6ca86e892d00c25bff6ee5a5d647be1b3facec2b1be175f6757045600393372"
+    },
+    {
+      "id": "3424",
+      "name": "3424_Jar for medicine..png",
+      "path": "/Users/genglinliu/Documents/GitHub/datax/Compiled_Images/3424_Jar for medicine..png",
+      "sha256": "930107627a9e20d075756a7477167b35e6b7db5dec7292084554cec74f23c96c"
+    },
+    {
+      "id": "3109",
+      "name": "3109_Singer’s implements..png",
+      "path": "/Users/genglinliu/Documents/GitHub/datax/Compiled_Images/3109_Singer’s implements..png",
+      "sha256": "78119f77d60d6fb674214a5b741d6845d40253b7f5227dbf45500e6c094247bd"
+    },
+    {
+      "id": "3137",
+      "name": "3137_Outfit of a rich bourgeoise..png",
+      "path": "/Users/genglinliu/Documents/GitHub/datax/Compiled_Images/3137_Outfit of a rich bourgeoise..png",
+      "sha256": "21ca2df880fe3279924839922c3b120ef42771a97bcdb1b92b4997f39528a572"
+    },
+    {
+      "id": "3179",
+      "name": "3179_Decorative design_ two lions playing with a ball..png",
+      "path": "/Users/genglinliu/Documents/GitHub/datax/Compiled_Images/3179_Decorative design_ two lions playing with a ball..png",
+      "sha256": "1db3e66ce7d66aa0eac9d859bd37b12b3e6fe8e08794c73a2c31cbee2151e907"
+    },
+    {
+      "id": "3164",
+      "name": "3164_Irrigation bucket..png",
+      "path": "/Users/genglinliu/Documents/GitHub/datax/Compiled_Images/3164_Irrigation bucket..png",
+      "sha256": "dd8186b4f99db385ff588a859ddd2c16bf7a9f0ac0833bd6d4822ea253181e50"
+    }
+  ]
+}
