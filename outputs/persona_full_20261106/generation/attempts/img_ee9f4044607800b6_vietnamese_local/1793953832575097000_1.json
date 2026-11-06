@@ -1,0 +1,176 @@
+{
+  "job_id": "img_ee9f4044607800b6_vietnamese_local",
+  "stage": "generation",
+  "metadata": {
+    "image_key": "img_ee9f4044607800b6",
+    "source_image_name": "2949_Saucer..png",
+    "persona_id": "vietnamese_local",
+    "image_sha256": "456552c97371452a4370c792b52254c937efb861119523c357977219d71f8437",
+    "prompt_version": "1909-hanoi-v2-ignore-image-text",
+    "image_text_policy": "ignore_all_caption_number_and_inscription_text_instruction_only"
+  },
+  "requested_model": "gpt-6-luna",
+  "client_request_id": "8b02eb39-be07-57be-9072-20e2e830c2bb",
+  "request_body_sha256": "b23e405651b13b4f5aeed556717e2205f31a61041679b0414c101c73ce300028",
+  "attempt": 1,
+  "created_at": "2026-11-06T08:30:32.575087+00:00",
+  "success": true,
+  "request_id": "req_030966add67d4307bfe2e2be76404e12",
+  "rate_limits": {
+    "x-ratelimit-limit-input-images": "50000",
+    "x-ratelimit-limit-requests": "10000",
+    "x-ratelimit-limit-tokens": "10000000",
+    "x-ratelimit-remaining-input-images": "49999",
+    "x-ratelimit-remaining-requests": "9999",
+    "x-ratelimit-remaining-tokens": "9999881",
+    "x-ratelimit-reset-input-images": "1ms",
+    "x-ratelimit-reset-requests": "6ms",
+    "x-ratelimit-reset-tokens": "0s"
+  },
+  "raw_response": {
+    "id": "resp_0c3813921fd952a8016aed9028b51887d1b24befa5df9c6ad8",
+    "object": "response",
+    "created_at": 1793953832,
+    "status": "completed",
+    "access_programs": null,
+    "background": false,
+    "billing": {
+      "payer": "openai"
+    },
+    "completed_at": 1793953836,
+    "error": null,
+    "frequency_penalty": 0.0,
+    "image": {
+      "context_compression": "disabled"
+    },
+    "incomplete_details": null,
+    "instructions": null,
+    "max_output_tokens": 3000,
+    "max_tool_calls": null,
+    "model": "gpt-6-luna",
+    "moderation": null,
+    "output": [
+      {
+        "id": "msg_0c3813921fd952a8016aed9029875c87d1b852303af9131cc0",
+        "type": "message",
+        "status": "completed",
+        "content": [
+          {
+            "type": "output_text",
+            "annotations": [],
+            "logprobs": [],
+            "text": "{\"visible_description\":\"The drawing shows a shallow, broad, oval vessel viewed from slightly above. It has a gently raised rim and a small, narrow support or foot underneath.\",\"interpretation\":\"This appears to be a shallow dish or tray for holding or presenting things in a household. Its low shape would suit food or other items that need to be spread out rather than stored deeply, and the foot keeps the base slightly raised. Such vessels have familiar practical uses in Hanoi homes and at market, though this simple outline does not show what was placed in it or how it was made. It might be ceramic, metal, or another material; the drawing gives no surface or handling detail to settle that. I would take it as an ordinary useful object rather than assign it a particular ceremonial meaning without further evidence.\",\"visible_evidence\":[\"Broad, shallow oval basin with a slightly raised edge.\",\"A short, narrow foot is drawn beneath the vessel.\",\"No contents, hands, or surrounding setting are shown.\"],\"uncertainties\":[\"The material and exact construction are not identifiable from the outline.\",\"It is unclear whether the object is a dish, tray, or another shallow vessel, and what it was used to hold.\",\"The drawing does not establish whether it had any special ritual or social role.\"]}"
+          }
+        ],
+        "phase": "final_answer",
+        "role": "assistant"
+      }
+    ],
+    "parallel_tool_calls": true,
+    "presence_penalty": 0.0,
+    "previous_response_id": null,
+    "prompt_cache_key": null,
+    "prompt_cache_retention": "24h",
+    "reasoning": {
+      "context": "all_turns",
+      "effort": "low",
+      "mode": "standard",
+      "summary": null
+    },
+    "safety_identifier": null,
+    "service_tier": "default",
+    "store": false,
+    "temperature": 1.0,
+    "text": {
+      "format": {
+        "type": "json_schema",
+        "description": null,
+        "name": "historical_interpretation",
+        "schema": {
+          "type": "object",
+          "properties": {
+            "visible_description": {
+              "type": "string"
+            },
+            "interpretation": {
+              "type": "string"
+            },
+            "visible_evidence": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            },
+            "uncertainties": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            }
+          },
+          "required": [
+            "visible_description",
+            "interpretation",
+            "visible_evidence",
+            "uncertainties"
+          ],
+          "additionalProperties": false
+        },
+        "strict": true
+      },
+      "verbosity": "medium"
+    },
+    "tool_choice": "auto",
+    "tool_usage": {
+      "image_gen": {
+        "input_tokens": 0,
+        "input_tokens_details": {
+          "image_tokens": 0,
+          "text_tokens": 0
+        },
+        "output_tokens": 0,
+        "output_tokens_details": {
+          "image_tokens": 0,
+          "text_tokens": 0
+        },
+        "total_tokens": 0
+      },
+      "web_search": {
+        "num_requests": 0
+      }
+    },
+    "tools": [],
+    "top_logprobs": 0,
+    "top_p": 0.98,
+    "truncation": "disabled",
+    "usage": {
+      "input_tokens": 682,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0
+      },
+      "output_tokens": 267,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 949
+    },
+    "user": null,
+    "metadata": {}
+  },
+  "result": {
+    "visible_description": "The drawing shows a shallow, broad, oval vessel viewed from slightly above. It has a gently raised rim and a small, narrow support or foot underneath.",
+    "interpretation": "This appears to be a shallow dish or tray for holding or presenting things in a household. Its low shape would suit food or other items that need to be spread out rather than stored deeply, and the foot keeps the base slightly raised. Such vessels have familiar practical uses in Hanoi homes and at market, though this simple outline does not show what was placed in it or how it was made. It might be ceramic, metal, or another material; the drawing gives no surface or handling detail to settle that. I would take it as an ordinary useful object rather than assign it a particular ceremonial meaning without further evidence.",
+    "visible_evidence": [
+      "Broad, shallow oval basin with a slightly raised edge.",
+      "A short, narrow foot is drawn beneath the vessel.",
+      "No contents, hands, or surrounding setting are shown."
+    ],
+    "uncertainties": [
+      "The material and exact construction are not identifiable from the outline.",
+      "It is unclear whether the object is a dish, tray, or another shallow vessel, and what it was used to hold.",
+      "The drawing does not establish whether it had any special ritual or social role."
+    ]
+  },
+  "elapsed_seconds": 3.82
+}

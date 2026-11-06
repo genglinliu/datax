@@ -1,0 +1,176 @@
+{
+  "job_id": "img_f82ebe10ca1e22a8_vietnamese_local",
+  "stage": "generation",
+  "metadata": {
+    "image_key": "img_f82ebe10ca1e22a8",
+    "source_image_name": "67_Acrobat walking on his hands..png",
+    "persona_id": "vietnamese_local",
+    "image_sha256": "dba375fcf2b439bfb2c3b98b311fa3337853d6f19a8f4a0061eb0c05e0c3bb77",
+    "prompt_version": "1909-hanoi-v2-ignore-image-text",
+    "image_text_policy": "ignore_all_caption_number_and_inscription_text_instruction_only"
+  },
+  "requested_model": "gpt-6-luna",
+  "client_request_id": "d70fd887-a370-5b08-a135-d1ecfeeb2b45",
+  "request_body_sha256": "ce7e846f965f624e2a2fcba764dc97b4d972854fe948aae56adcfd1c05a0e97d",
+  "attempt": 1,
+  "created_at": "2026-11-06T08:26:35.987316+00:00",
+  "success": true,
+  "request_id": "req_aa08e410c5dc4d02b85c5fca96267ff6",
+  "rate_limits": {
+    "x-ratelimit-limit-input-images": "50000",
+    "x-ratelimit-limit-requests": "10000",
+    "x-ratelimit-limit-tokens": "10000000",
+    "x-ratelimit-remaining-input-images": "49991",
+    "x-ratelimit-remaining-requests": "9975",
+    "x-ratelimit-remaining-tokens": "9999838",
+    "x-ratelimit-reset-input-images": "10ms",
+    "x-ratelimit-reset-requests": "147ms",
+    "x-ratelimit-reset-tokens": "0s"
+  },
+  "raw_response": {
+    "id": "resp_06cf9f2d9e6be15d016aed8f3c653887d1a21148b79eb234d6",
+    "object": "response",
+    "created_at": 1793953596,
+    "status": "completed",
+    "access_programs": null,
+    "background": false,
+    "billing": {
+      "payer": "openai"
+    },
+    "completed_at": 1793953599,
+    "error": null,
+    "frequency_penalty": 0.0,
+    "image": {
+      "context_compression": "disabled"
+    },
+    "incomplete_details": null,
+    "instructions": null,
+    "max_output_tokens": 3000,
+    "max_tool_calls": null,
+    "model": "gpt-6-luna",
+    "moderation": null,
+    "output": [
+      {
+        "id": "msg_06cf9f2d9e6be15d016aed8f3d5b7487d196b37a71f0da44f7",
+        "type": "message",
+        "status": "completed",
+        "content": [
+          {
+            "type": "output_text",
+            "annotations": [],
+            "logprobs": [],
+            "text": "{\"visible_description\":\"Two lightly clothed figures bend toward one another, their arms meeting around a narrow band or strip between them. Below them lies a large, curled creature with a prominent patterned circular feature; one figure’s foot is close to it.\",\"interpretation\":\"From what the forms show, this seems to represent people handling or restraining a large creature, though I cannot tell whether this is work, a performance, or a scene of play. Their bent bodies and joined arms suggest effort and coordination; the creature’s curled shape and the nearby foot make the encounter appear close and potentially difficult. Such a drawing could preserve a familiar kind of task or amusement in a compact form, useful to people who recognize the action from daily life. Yet I should not claim that the figures are performing a particular custom: the image gives no clear setting, equipment, or surrounding witnesses to establish that. Nor can I tell the creature’s kind or the exact purpose of the band from its outline alone.\",\"visible_evidence\":[\"Two figures lean inward with their arms meeting around a narrow strip.\",\"A large curled creature lies beneath them, with a conspicuous circular patterned area.\",\"One figure’s foot is positioned close to the creature.\"],\"uncertainties\":[\"The creature’s species is not identifiable with confidence.\",\"The strip may be a restraint, clothing, or another object; its use is unclear.\",\"The scene could show practical handling, play, or performance; no setting establishes which.\"]}"
+          }
+        ],
+        "phase": "final_answer",
+        "role": "assistant"
+      }
+    ],
+    "parallel_tool_calls": true,
+    "presence_penalty": 0.0,
+    "previous_response_id": null,
+    "prompt_cache_key": null,
+    "prompt_cache_retention": "24h",
+    "reasoning": {
+      "context": "all_turns",
+      "effort": "low",
+      "mode": "standard",
+      "summary": null
+    },
+    "safety_identifier": null,
+    "service_tier": "default",
+    "store": false,
+    "temperature": 1.0,
+    "text": {
+      "format": {
+        "type": "json_schema",
+        "description": null,
+        "name": "historical_interpretation",
+        "schema": {
+          "type": "object",
+          "properties": {
+            "visible_description": {
+              "type": "string"
+            },
+            "interpretation": {
+              "type": "string"
+            },
+            "visible_evidence": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            },
+            "uncertainties": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            }
+          },
+          "required": [
+            "visible_description",
+            "interpretation",
+            "visible_evidence",
+            "uncertainties"
+          ],
+          "additionalProperties": false
+        },
+        "strict": true
+      },
+      "verbosity": "medium"
+    },
+    "tool_choice": "auto",
+    "tool_usage": {
+      "image_gen": {
+        "input_tokens": 0,
+        "input_tokens_details": {
+          "image_tokens": 0,
+          "text_tokens": 0
+        },
+        "output_tokens": 0,
+        "output_tokens_details": {
+          "image_tokens": 0,
+          "text_tokens": 0
+        },
+        "total_tokens": 0
+      },
+      "web_search": {
+        "num_requests": 0
+      }
+    },
+    "tools": [],
+    "top_logprobs": 0,
+    "top_p": 0.98,
+    "truncation": "disabled",
+    "usage": {
+      "input_tokens": 715,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0
+      },
+      "output_tokens": 304,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 1019
+    },
+    "user": null,
+    "metadata": {}
+  },
+  "result": {
+    "visible_description": "Two lightly clothed figures bend toward one another, their arms meeting around a narrow band or strip between them. Below them lies a large, curled creature with a prominent patterned circular feature; one figure’s foot is close to it.",
+    "interpretation": "From what the forms show, this seems to represent people handling or restraining a large creature, though I cannot tell whether this is work, a performance, or a scene of play. Their bent bodies and joined arms suggest effort and coordination; the creature’s curled shape and the nearby foot make the encounter appear close and potentially difficult. Such a drawing could preserve a familiar kind of task or amusement in a compact form, useful to people who recognize the action from daily life. Yet I should not claim that the figures are performing a particular custom: the image gives no clear setting, equipment, or surrounding witnesses to establish that. Nor can I tell the creature’s kind or the exact purpose of the band from its outline alone.",
+    "visible_evidence": [
+      "Two figures lean inward with their arms meeting around a narrow strip.",
+      "A large curled creature lies beneath them, with a conspicuous circular patterned area.",
+      "One figure’s foot is positioned close to the creature."
+    ],
+    "uncertainties": [
+      "The creature’s species is not identifiable with confidence.",
+      "The strip may be a restraint, clothing, or another object; its use is unclear.",
+      "The scene could show practical handling, play, or performance; no setting establishes which."
+    ]
+  },
+  "elapsed_seconds": 3.875
+}

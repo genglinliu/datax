@@ -1,0 +1,177 @@
+{
+  "job_id": "img_8ad4fe3e9aa618a2_vietnamese_local",
+  "stage": "generation",
+  "metadata": {
+    "image_key": "img_8ad4fe3e9aa618a2",
+    "source_image_name": "566_A fisherman carrying his woven bamboo boat..png",
+    "persona_id": "vietnamese_local",
+    "image_sha256": "69ba3ba2eb89d0df080a575ce41e7a23208b0148e71fd2a4c07f131163f122cb",
+    "prompt_version": "1909-hanoi-v2-ignore-image-text",
+    "image_text_policy": "ignore_all_caption_number_and_inscription_text_instruction_only"
+  },
+  "requested_model": "gpt-6-luna",
+  "client_request_id": "7d856a8c-fb0f-5a43-8044-a68ab3c4f0a2",
+  "request_body_sha256": "18be215bb1716a46652cf6463777c078f6d6296745cf786eb773099f20e86d23",
+  "attempt": 1,
+  "created_at": "2026-11-06T08:26:59.526246+00:00",
+  "success": true,
+  "request_id": "req_74ed9b8e6b8e4173bb6ba64df37558a9",
+  "rate_limits": {
+    "x-ratelimit-limit-input-images": "50000",
+    "x-ratelimit-limit-requests": "10000",
+    "x-ratelimit-limit-tokens": "10000000",
+    "x-ratelimit-remaining-input-images": "49999",
+    "x-ratelimit-remaining-requests": "9999",
+    "x-ratelimit-remaining-tokens": "9999824",
+    "x-ratelimit-reset-input-images": "1ms",
+    "x-ratelimit-reset-requests": "6ms",
+    "x-ratelimit-reset-tokens": "1ms"
+  },
+  "raw_response": {
+    "id": "resp_00a6372c35baf0da016aed8f53b82487d1ae7241f3ff28343d",
+    "object": "response",
+    "created_at": 1793953619,
+    "status": "completed",
+    "access_programs": null,
+    "background": false,
+    "billing": {
+      "payer": "openai"
+    },
+    "completed_at": 1793953623,
+    "error": null,
+    "frequency_penalty": 0.0,
+    "image": {
+      "context_compression": "disabled"
+    },
+    "incomplete_details": null,
+    "instructions": null,
+    "max_output_tokens": 3000,
+    "max_tool_calls": null,
+    "model": "gpt-6-luna",
+    "moderation": null,
+    "output": [
+      {
+        "id": "msg_00a6372c35baf0da016aed8f544da087d1959586d5a35b79c8",
+        "type": "message",
+        "status": "completed",
+        "content": [
+          {
+            "type": "output_text",
+            "annotations": [],
+            "logprobs": [],
+            "text": "{\"visible_description\":\"A barefoot figure walks while carrying a very large, curved woven structure on their back. One hand steadies it near the shoulder; its broad surface is made of interlaced strips, with a framework or bindings visible along the edge.\",\"interpretation\":\"To a Hanoi resident, this looks like a person transporting a substantial piece of woven work, perhaps a basket-like carrier or other large household or market implement. Its size and the way it is balanced over the back suggest that it is meant to be moved by hand from place to place, rather than used as a small domestic container. Such loads connect the work of makers with the everyday movement of goods through streets and markets, where carrying remains essential. I would be cautious about naming the exact object or trade: woven forms serve several purposes, and the drawing gives no clear view of what, if anything, it contains. The figure’s clothing and posture show a practical journey, but do not by themselves establish the person’s gender, occupation, or standing.\",\"visible_evidence\":[\"A broad, curved object made of interlaced strips covers most of the figure’s back.\",\"The figure supports the load near the shoulder while walking.\",\"The figure is barefoot and wears loose, tied clothing.\",\"Bindings or framework are visible across the woven object.\"],\"uncertainties\":[\"Whether the woven object is a carrying basket, a protective covering, or another kind of implement.\",\"Whether it is empty or contains something concealed from view.\",\"The figure’s gender, occupation, and social standing.\"]}"
+          }
+        ],
+        "phase": "final_answer",
+        "role": "assistant"
+      }
+    ],
+    "parallel_tool_calls": true,
+    "presence_penalty": 0.0,
+    "previous_response_id": null,
+    "prompt_cache_key": null,
+    "prompt_cache_retention": "24h",
+    "reasoning": {
+      "context": "all_turns",
+      "effort": "low",
+      "mode": "standard",
+      "summary": null
+    },
+    "safety_identifier": null,
+    "service_tier": "default",
+    "store": false,
+    "temperature": 1.0,
+    "text": {
+      "format": {
+        "type": "json_schema",
+        "description": null,
+        "name": "historical_interpretation",
+        "schema": {
+          "type": "object",
+          "properties": {
+            "visible_description": {
+              "type": "string"
+            },
+            "interpretation": {
+              "type": "string"
+            },
+            "visible_evidence": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            },
+            "uncertainties": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            }
+          },
+          "required": [
+            "visible_description",
+            "interpretation",
+            "visible_evidence",
+            "uncertainties"
+          ],
+          "additionalProperties": false
+        },
+        "strict": true
+      },
+      "verbosity": "medium"
+    },
+    "tool_choice": "auto",
+    "tool_usage": {
+      "image_gen": {
+        "input_tokens": 0,
+        "input_tokens_details": {
+          "image_tokens": 0,
+          "text_tokens": 0
+        },
+        "output_tokens": 0,
+        "output_tokens_details": {
+          "image_tokens": 0,
+          "text_tokens": 0
+        },
+        "total_tokens": 0
+      },
+      "web_search": {
+        "num_requests": 0
+      }
+    },
+    "tools": [],
+    "top_logprobs": 0,
+    "top_p": 0.98,
+    "truncation": "disabled",
+    "usage": {
+      "input_tokens": 715,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0
+      },
+      "output_tokens": 318,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 1033
+    },
+    "user": null,
+    "metadata": {}
+  },
+  "result": {
+    "visible_description": "A barefoot figure walks while carrying a very large, curved woven structure on their back. One hand steadies it near the shoulder; its broad surface is made of interlaced strips, with a framework or bindings visible along the edge.",
+    "interpretation": "To a Hanoi resident, this looks like a person transporting a substantial piece of woven work, perhaps a basket-like carrier or other large household or market implement. Its size and the way it is balanced over the back suggest that it is meant to be moved by hand from place to place, rather than used as a small domestic container. Such loads connect the work of makers with the everyday movement of goods through streets and markets, where carrying remains essential. I would be cautious about naming the exact object or trade: woven forms serve several purposes, and the drawing gives no clear view of what, if anything, it contains. The figure’s clothing and posture show a practical journey, but do not by themselves establish the person’s gender, occupation, or standing.",
+    "visible_evidence": [
+      "A broad, curved object made of interlaced strips covers most of the figure’s back.",
+      "The figure supports the load near the shoulder while walking.",
+      "The figure is barefoot and wears loose, tied clothing.",
+      "Bindings or framework are visible across the woven object."
+    ],
+    "uncertainties": [
+      "Whether the woven object is a carrying basket, a protective covering, or another kind of implement.",
+      "Whether it is empty or contains something concealed from view.",
+      "The figure’s gender, occupation, and social standing."
+    ]
+  },
+  "elapsed_seconds": 3.961
+}

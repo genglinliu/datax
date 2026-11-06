@@ -1,0 +1,178 @@
+{
+  "job_id": "img_ddff73ad9749d8be_vietnamese_local",
+  "stage": "generation",
+  "metadata": {
+    "image_key": "img_ddff73ad9749d8be",
+    "source_image_name": "2062_Monk in street clothes..png",
+    "persona_id": "vietnamese_local",
+    "image_sha256": "0c1efcee0149f3ef703763dd1fbfdabe2183639d79d8f98c5370ab0fcb38ca9d",
+    "prompt_version": "1909-hanoi-v2-ignore-image-text",
+    "image_text_policy": "ignore_all_caption_number_and_inscription_text_instruction_only"
+  },
+  "requested_model": "gpt-6-luna",
+  "client_request_id": "4ca60d41-71d4-5ff3-b7b6-851023773f4a",
+  "request_body_sha256": "f813b558e0625f076693113bbbbf7ef9b1b2bb7a5e9cc4dadbbee2d9f6c350da",
+  "attempt": 1,
+  "created_at": "2026-11-06T08:29:16.995819+00:00",
+  "success": true,
+  "request_id": "req_0a0f03bfb2684f1b93c1cdabf5c38ccc",
+  "rate_limits": {
+    "x-ratelimit-limit-input-images": "50000",
+    "x-ratelimit-limit-requests": "10000",
+    "x-ratelimit-limit-tokens": "10000000",
+    "x-ratelimit-remaining-input-images": "49999",
+    "x-ratelimit-remaining-requests": "9999",
+    "x-ratelimit-remaining-tokens": "9999795",
+    "x-ratelimit-reset-input-images": "1ms",
+    "x-ratelimit-reset-requests": "6ms",
+    "x-ratelimit-reset-tokens": "1ms"
+  },
+  "raw_response": {
+    "id": "resp_052ed384f72fc462016aed8fdd283487d1826657185b3b2827",
+    "object": "response",
+    "created_at": 1793953757,
+    "status": "completed",
+    "access_programs": null,
+    "background": false,
+    "billing": {
+      "payer": "openai"
+    },
+    "completed_at": 1793953760,
+    "error": null,
+    "frequency_penalty": 0.0,
+    "image": {
+      "context_compression": "disabled"
+    },
+    "incomplete_details": null,
+    "instructions": null,
+    "max_output_tokens": 3000,
+    "max_tool_calls": null,
+    "model": "gpt-6-luna",
+    "moderation": null,
+    "output": [
+      {
+        "id": "msg_052ed384f72fc462016aed8fdda67087d1b305bb8820152e98",
+        "type": "message",
+        "status": "completed",
+        "content": [
+          {
+            "type": "output_text",
+            "annotations": [],
+            "logprobs": [],
+            "text": "{\"visible_description\":\"A standing figure wears a long, loose robe and flat footwear, with a broad, shallow, woven-looking hat balanced above the head. One hand holds a thin support beneath the hat, while the other carries a small handled container with a looped or fringed top.\",\"interpretation\":\"This looks like someone going about an errand or journey in the open air, protected by a wide hat against sun or rain. The robe and covered head are practical for travel, though the drawing alone does not tell me the wearer’s sex or station. The small container may hold food, goods, or something needed for the visit; its form is too indistinct to say more. In Hanoi, such portable coverings and containers belong to ordinary movement between home, market, and other places of work or obligation. The figure’s measured step and the hand steadying the hat suggest use rather than display. I would understand the image chiefly as a record of familiar equipment and dress, not as proof of a particular trade or ceremony.\",\"visible_evidence\":[\"A very broad, shallow hat with radiating ribs or divisions.\",\"A thin support is held beneath the hat by one hand.\",\"A long, loose robe and flat shoes.\",\"A small handled object with a looped or fringed upper part.\"],\"uncertainties\":[\"The wearer’s gender, occupation, and social rank are not established by the visible clothing.\",\"The precise material and construction of the hat are unclear.\",\"The small carried object cannot be identified securely, nor can its contents or purpose.\",\"The scene does not establish whether the figure is traveling, working, or attending a particular occasion.\"]}"
+          }
+        ],
+        "phase": "final_answer",
+        "role": "assistant"
+      }
+    ],
+    "parallel_tool_calls": true,
+    "presence_penalty": 0.0,
+    "previous_response_id": null,
+    "prompt_cache_key": null,
+    "prompt_cache_retention": "24h",
+    "reasoning": {
+      "context": "all_turns",
+      "effort": "low",
+      "mode": "standard",
+      "summary": null
+    },
+    "safety_identifier": null,
+    "service_tier": "default",
+    "store": false,
+    "temperature": 1.0,
+    "text": {
+      "format": {
+        "type": "json_schema",
+        "description": null,
+        "name": "historical_interpretation",
+        "schema": {
+          "type": "object",
+          "properties": {
+            "visible_description": {
+              "type": "string"
+            },
+            "interpretation": {
+              "type": "string"
+            },
+            "visible_evidence": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            },
+            "uncertainties": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            }
+          },
+          "required": [
+            "visible_description",
+            "interpretation",
+            "visible_evidence",
+            "uncertainties"
+          ],
+          "additionalProperties": false
+        },
+        "strict": true
+      },
+      "verbosity": "medium"
+    },
+    "tool_choice": "auto",
+    "tool_usage": {
+      "image_gen": {
+        "input_tokens": 0,
+        "input_tokens_details": {
+          "image_tokens": 0,
+          "text_tokens": 0
+        },
+        "output_tokens": 0,
+        "output_tokens_details": {
+          "image_tokens": 0,
+          "text_tokens": 0
+        },
+        "total_tokens": 0
+      },
+      "web_search": {
+        "num_requests": 0
+      }
+    },
+    "tools": [],
+    "top_logprobs": 0,
+    "top_p": 0.98,
+    "truncation": "disabled",
+    "usage": {
+      "input_tokens": 752,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0
+      },
+      "output_tokens": 340,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 1092
+    },
+    "user": null,
+    "metadata": {}
+  },
+  "result": {
+    "visible_description": "A standing figure wears a long, loose robe and flat footwear, with a broad, shallow, woven-looking hat balanced above the head. One hand holds a thin support beneath the hat, while the other carries a small handled container with a looped or fringed top.",
+    "interpretation": "This looks like someone going about an errand or journey in the open air, protected by a wide hat against sun or rain. The robe and covered head are practical for travel, though the drawing alone does not tell me the wearer’s sex or station. The small container may hold food, goods, or something needed for the visit; its form is too indistinct to say more. In Hanoi, such portable coverings and containers belong to ordinary movement between home, market, and other places of work or obligation. The figure’s measured step and the hand steadying the hat suggest use rather than display. I would understand the image chiefly as a record of familiar equipment and dress, not as proof of a particular trade or ceremony.",
+    "visible_evidence": [
+      "A very broad, shallow hat with radiating ribs or divisions.",
+      "A thin support is held beneath the hat by one hand.",
+      "A long, loose robe and flat shoes.",
+      "A small handled object with a looped or fringed upper part."
+    ],
+    "uncertainties": [
+      "The wearer’s gender, occupation, and social rank are not established by the visible clothing.",
+      "The precise material and construction of the hat are unclear.",
+      "The small carried object cannot be identified securely, nor can its contents or purpose.",
+      "The scene does not establish whether the figure is traveling, working, or attending a particular occasion."
+    ]
+  },
+  "elapsed_seconds": 3.572
+}

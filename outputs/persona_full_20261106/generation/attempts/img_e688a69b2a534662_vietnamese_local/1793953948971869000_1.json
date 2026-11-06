@@ -1,0 +1,178 @@
+{
+  "job_id": "img_e688a69b2a534662_vietnamese_local",
+  "stage": "generation",
+  "metadata": {
+    "image_key": "img_e688a69b2a534662",
+    "source_image_name": "4159_Burying a condiment vat..png",
+    "persona_id": "vietnamese_local",
+    "image_sha256": "b6f0b5a3837348cfea817ca8076125d234b418ab4c05eb5b8ad21b49ba327566",
+    "prompt_version": "1909-hanoi-v2-ignore-image-text",
+    "image_text_policy": "ignore_all_caption_number_and_inscription_text_instruction_only"
+  },
+  "requested_model": "gpt-6-luna",
+  "client_request_id": "35b67b33-9a06-5ce8-ba1a-cffca8c8bc5e",
+  "request_body_sha256": "9e8b14ad89e249f90b0690c57373fab276ce4c8f74d716de0a3275ac233c7583",
+  "attempt": 1,
+  "created_at": "2026-11-06T08:32:28.971858+00:00",
+  "success": true,
+  "request_id": "req_34321fc505584121848a9cf157ee00bb",
+  "rate_limits": {
+    "x-ratelimit-limit-input-images": "50000",
+    "x-ratelimit-limit-requests": "10000",
+    "x-ratelimit-limit-tokens": "10000000",
+    "x-ratelimit-remaining-input-images": "49999",
+    "x-ratelimit-remaining-requests": "9999",
+    "x-ratelimit-remaining-tokens": "9999765",
+    "x-ratelimit-reset-input-images": "1ms",
+    "x-ratelimit-reset-requests": "6ms",
+    "x-ratelimit-reset-tokens": "1ms"
+  },
+  "raw_response": {
+    "id": "resp_0e3bfd2e96291897016aed909d2d3c87d18cb609b06b3dcac6",
+    "object": "response",
+    "created_at": 1793953949,
+    "status": "completed",
+    "access_programs": null,
+    "background": false,
+    "billing": {
+      "payer": "openai"
+    },
+    "completed_at": 1793953954,
+    "error": null,
+    "frequency_penalty": 0.0,
+    "image": {
+      "context_compression": "disabled"
+    },
+    "incomplete_details": null,
+    "instructions": null,
+    "max_output_tokens": 3000,
+    "max_tool_calls": null,
+    "model": "gpt-6-luna",
+    "moderation": null,
+    "output": [
+      {
+        "id": "msg_0e3bfd2e96291897016aed909e1e7887d188bea93e4a8b4386",
+        "type": "message",
+        "status": "completed",
+        "content": [
+          {
+            "type": "output_text",
+            "annotations": [],
+            "logprobs": [],
+            "text": "{\"visible_description\":\"A seated figure leans over a rectangular block set on a broad, rounded, ribbed support. Below it, two figures lie close together, one with an arm extended toward the other; a large curved form rises behind them.\",\"interpretation\":\"The upper figure appears to be working at the block, though the drawing does not show clearly what tool or material is involved. Beneath the work stand, two people lie together in a scene that may be comic or intimate; the raised curved shape behind them could belong to the bedding or another object. In Hanoi, such pictures can make a familiar task or household scene memorable, but I cannot tell whether this is meant to explain a craft, amuse the viewer, or show some particular custom. The relation between the upper worker and the people below is especially uncertain: the drawing places them in one composition, yet does not make clear whether they are connected in action or merely brought together for effect. I would not claim a precise trade or social meaning from these forms alone.\",\"visible_evidence\":[\"A seated figure bends forward with both arms beside a rectangular block.\",\"The block rests on a broad, rounded support marked with repeated ribs or bands.\",\"Two reclining figures are drawn close together below the support.\",\"A curved, upright form appears behind the seated figure.\"],\"uncertainties\":[\"The identity of the block, the ribbed support, and any tool or material being used is unclear.\",\"The two reclining figures' action and relationship are not securely identifiable.\",\"It is uncertain whether the upper and lower scenes depict one activity or are joined for a humorous or other pictorial purpose.\",\"The figures' gender, status, and specific customary roles cannot be established from the drawing alone.\"]}"
+          }
+        ],
+        "phase": "final_answer",
+        "role": "assistant"
+      }
+    ],
+    "parallel_tool_calls": true,
+    "presence_penalty": 0.0,
+    "previous_response_id": null,
+    "prompt_cache_key": null,
+    "prompt_cache_retention": "24h",
+    "reasoning": {
+      "context": "all_turns",
+      "effort": "low",
+      "mode": "standard",
+      "summary": null
+    },
+    "safety_identifier": null,
+    "service_tier": "default",
+    "store": false,
+    "temperature": 1.0,
+    "text": {
+      "format": {
+        "type": "json_schema",
+        "description": null,
+        "name": "historical_interpretation",
+        "schema": {
+          "type": "object",
+          "properties": {
+            "visible_description": {
+              "type": "string"
+            },
+            "interpretation": {
+              "type": "string"
+            },
+            "visible_evidence": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            },
+            "uncertainties": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            }
+          },
+          "required": [
+            "visible_description",
+            "interpretation",
+            "visible_evidence",
+            "uncertainties"
+          ],
+          "additionalProperties": false
+        },
+        "strict": true
+      },
+      "verbosity": "medium"
+    },
+    "tool_choice": "auto",
+    "tool_usage": {
+      "image_gen": {
+        "input_tokens": 0,
+        "input_tokens_details": {
+          "image_tokens": 0,
+          "text_tokens": 0
+        },
+        "output_tokens": 0,
+        "output_tokens_details": {
+          "image_tokens": 0,
+          "text_tokens": 0
+        },
+        "total_tokens": 0
+      },
+      "web_search": {
+        "num_requests": 0
+      }
+    },
+    "tools": [],
+    "top_logprobs": 0,
+    "top_p": 0.98,
+    "truncation": "disabled",
+    "usage": {
+      "input_tokens": 845,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0
+      },
+      "output_tokens": 356,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 1201
+    },
+    "user": null,
+    "metadata": {}
+  },
+  "result": {
+    "visible_description": "A seated figure leans over a rectangular block set on a broad, rounded, ribbed support. Below it, two figures lie close together, one with an arm extended toward the other; a large curved form rises behind them.",
+    "interpretation": "The upper figure appears to be working at the block, though the drawing does not show clearly what tool or material is involved. Beneath the work stand, two people lie together in a scene that may be comic or intimate; the raised curved shape behind them could belong to the bedding or another object. In Hanoi, such pictures can make a familiar task or household scene memorable, but I cannot tell whether this is meant to explain a craft, amuse the viewer, or show some particular custom. The relation between the upper worker and the people below is especially uncertain: the drawing places them in one composition, yet does not make clear whether they are connected in action or merely brought together for effect. I would not claim a precise trade or social meaning from these forms alone.",
+    "visible_evidence": [
+      "A seated figure bends forward with both arms beside a rectangular block.",
+      "The block rests on a broad, rounded support marked with repeated ribs or bands.",
+      "Two reclining figures are drawn close together below the support.",
+      "A curved, upright form appears behind the seated figure."
+    ],
+    "uncertainties": [
+      "The identity of the block, the ribbed support, and any tool or material being used is unclear.",
+      "The two reclining figures' action and relationship are not securely identifiable.",
+      "It is uncertain whether the upper and lower scenes depict one activity or are joined for a humorous or other pictorial purpose.",
+      "The figures' gender, status, and specific customary roles cannot be established from the drawing alone."
+    ]
+  },
+  "elapsed_seconds": 5.202
+}

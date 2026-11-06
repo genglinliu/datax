@@ -1,0 +1,178 @@
+{
+  "job_id": "img_d536089b69f2fca7_vietnamese_local",
+  "stage": "generation",
+  "metadata": {
+    "image_key": "img_d536089b69f2fca7",
+    "source_image_name": "4261_Confectioner..png",
+    "persona_id": "vietnamese_local",
+    "image_sha256": "9278fa079764f5c42dd78116a94bc58f0abc899823118a470757f6763d9777d6",
+    "prompt_version": "1909-hanoi-v2-ignore-image-text",
+    "image_text_policy": "ignore_all_caption_number_and_inscription_text_instruction_only"
+  },
+  "requested_model": "gpt-6-luna",
+  "client_request_id": "e6bd0646-33ff-5109-a5aa-cafc540f0013",
+  "request_body_sha256": "54116fed12fecf4c7579e7cd025e6f7737b236227249b1597a54efe859cef2c1",
+  "attempt": 1,
+  "created_at": "2026-11-06T08:32:41.370113+00:00",
+  "success": true,
+  "request_id": "req_ea87d7facd7b4ef0ab49a94e7b8261be",
+  "rate_limits": {
+    "x-ratelimit-limit-input-images": "50000",
+    "x-ratelimit-limit-requests": "10000",
+    "x-ratelimit-limit-tokens": "10000000",
+    "x-ratelimit-remaining-input-images": "49999",
+    "x-ratelimit-remaining-requests": "9999",
+    "x-ratelimit-remaining-tokens": "9999829",
+    "x-ratelimit-reset-input-images": "1ms",
+    "x-ratelimit-reset-requests": "6ms",
+    "x-ratelimit-reset-tokens": "1ms"
+  },
+  "raw_response": {
+    "id": "resp_050c8a083cb7f9eb016aed90a986d487d18dc398107434da46",
+    "object": "response",
+    "created_at": 1793953961,
+    "status": "completed",
+    "access_programs": null,
+    "background": false,
+    "billing": {
+      "payer": "openai"
+    },
+    "completed_at": 1793953965,
+    "error": null,
+    "frequency_penalty": 0.0,
+    "image": {
+      "context_compression": "disabled"
+    },
+    "incomplete_details": null,
+    "instructions": null,
+    "max_output_tokens": 3000,
+    "max_tool_calls": null,
+    "model": "gpt-6-luna",
+    "moderation": null,
+    "output": [
+      {
+        "id": "msg_050c8a083cb7f9eb016aed90aa416887d193f84360cdd26414",
+        "type": "message",
+        "status": "completed",
+        "content": [
+          {
+            "type": "output_text",
+            "annotations": [],
+            "logprobs": [],
+            "text": "{\"visible_description\":\"A seated figure leans over a broad, shallow round tray, holding a small bundle of narrow strips upright with one hand and working near their tops with the other. Several thin strips lie diagonally across the tray, and a larger bundle or container is visible behind the figure.\",\"interpretation\":\"This looks like careful handwork with narrow, flexible material—perhaps arranging or binding strips into a small woven or tied form. The person’s close posture and the tray used to contain the pieces suggest a task done slowly at home or in a small workshop, rather than a large public operation. Such work would belong to the practical economy of households and neighborhood crafts, where skill and patience turn simple materials into useful goods. I would hesitate to name the exact trade: the drawing shows handling of strips, but not enough of the finished object or its use to distinguish one craft from another. The clothing and hair covering do not establish the worker’s gender or standing.\",\"visible_evidence\":[\"The figure holds several narrow strips upright in one hand.\",\"The other hand works close to the tops of the strips.\",\"Loose strips are laid across a large, shallow round tray.\",\"A larger bundle or container rests behind the figure.\"],\"uncertainties\":[\"The material of the strips is not identifiable with confidence.\",\"The finished object and its function are unclear.\",\"The precise craft or setting cannot be established from the depicted tools and posture alone.\",\"The figure’s gender and social standing are uncertain.\"]}"
+          }
+        ],
+        "phase": "final_answer",
+        "role": "assistant"
+      }
+    ],
+    "parallel_tool_calls": true,
+    "presence_penalty": 0.0,
+    "previous_response_id": null,
+    "prompt_cache_key": null,
+    "prompt_cache_retention": "24h",
+    "reasoning": {
+      "context": "all_turns",
+      "effort": "low",
+      "mode": "standard",
+      "summary": null
+    },
+    "safety_identifier": null,
+    "service_tier": "default",
+    "store": false,
+    "temperature": 1.0,
+    "text": {
+      "format": {
+        "type": "json_schema",
+        "description": null,
+        "name": "historical_interpretation",
+        "schema": {
+          "type": "object",
+          "properties": {
+            "visible_description": {
+              "type": "string"
+            },
+            "interpretation": {
+              "type": "string"
+            },
+            "visible_evidence": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            },
+            "uncertainties": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            }
+          },
+          "required": [
+            "visible_description",
+            "interpretation",
+            "visible_evidence",
+            "uncertainties"
+          ],
+          "additionalProperties": false
+        },
+        "strict": true
+      },
+      "verbosity": "medium"
+    },
+    "tool_choice": "auto",
+    "tool_usage": {
+      "image_gen": {
+        "input_tokens": 0,
+        "input_tokens_details": {
+          "image_tokens": 0,
+          "text_tokens": 0
+        },
+        "output_tokens": 0,
+        "output_tokens_details": {
+          "image_tokens": 0,
+          "text_tokens": 0
+        },
+        "total_tokens": 0
+      },
+      "web_search": {
+        "num_requests": 0
+      }
+    },
+    "tools": [],
+    "top_logprobs": 0,
+    "top_p": 0.98,
+    "truncation": "disabled",
+    "usage": {
+      "input_tokens": 757,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0
+      },
+      "output_tokens": 306,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 1063
+    },
+    "user": null,
+    "metadata": {}
+  },
+  "result": {
+    "visible_description": "A seated figure leans over a broad, shallow round tray, holding a small bundle of narrow strips upright with one hand and working near their tops with the other. Several thin strips lie diagonally across the tray, and a larger bundle or container is visible behind the figure.",
+    "interpretation": "This looks like careful handwork with narrow, flexible material—perhaps arranging or binding strips into a small woven or tied form. The person’s close posture and the tray used to contain the pieces suggest a task done slowly at home or in a small workshop, rather than a large public operation. Such work would belong to the practical economy of households and neighborhood crafts, where skill and patience turn simple materials into useful goods. I would hesitate to name the exact trade: the drawing shows handling of strips, but not enough of the finished object or its use to distinguish one craft from another. The clothing and hair covering do not establish the worker’s gender or standing.",
+    "visible_evidence": [
+      "The figure holds several narrow strips upright in one hand.",
+      "The other hand works close to the tops of the strips.",
+      "Loose strips are laid across a large, shallow round tray.",
+      "A larger bundle or container rests behind the figure."
+    ],
+    "uncertainties": [
+      "The material of the strips is not identifiable with confidence.",
+      "The finished object and its function are unclear.",
+      "The precise craft or setting cannot be established from the depicted tools and posture alone.",
+      "The figure’s gender and social standing are uncertain."
+    ]
+  },
+  "elapsed_seconds": 4.126
+}

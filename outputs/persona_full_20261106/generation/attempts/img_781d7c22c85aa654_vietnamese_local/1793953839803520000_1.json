@@ -1,0 +1,178 @@
+{
+  "job_id": "img_781d7c22c85aa654_vietnamese_local",
+  "stage": "generation",
+  "metadata": {
+    "image_key": "img_781d7c22c85aa654",
+    "source_image_name": "3084_Receiving letters for the emperor..png",
+    "persona_id": "vietnamese_local",
+    "image_sha256": "c720a9dae5e359bc8a7a8719404fd24776e50f667f0b26b89b1e6ae22e232acd",
+    "prompt_version": "1909-hanoi-v2-ignore-image-text",
+    "image_text_policy": "ignore_all_caption_number_and_inscription_text_instruction_only"
+  },
+  "requested_model": "gpt-6-luna",
+  "client_request_id": "ebb42ca2-5aa8-514c-b005-4a3998f88128",
+  "request_body_sha256": "33564c382c46f17f02c8efd3cd7e87ecd785a538b341d0462e58d330b95cd913",
+  "attempt": 1,
+  "created_at": "2026-11-06T08:30:39.803509+00:00",
+  "success": true,
+  "request_id": "req_297861def7f646e986fae1a48bfdb1d9",
+  "rate_limits": {
+    "x-ratelimit-limit-input-images": "50000",
+    "x-ratelimit-limit-requests": "10000",
+    "x-ratelimit-limit-tokens": "10000000",
+    "x-ratelimit-remaining-input-images": "49999",
+    "x-ratelimit-remaining-requests": "9999",
+    "x-ratelimit-remaining-tokens": "9999752",
+    "x-ratelimit-reset-input-images": "1ms",
+    "x-ratelimit-reset-requests": "6ms",
+    "x-ratelimit-reset-tokens": "1ms"
+  },
+  "raw_response": {
+    "id": "resp_0b59581cc0d65326016aed902ffca487d1ae0ff06b5ac97eeb",
+    "object": "response",
+    "created_at": 1793953840,
+    "status": "completed",
+    "access_programs": null,
+    "background": false,
+    "billing": {
+      "payer": "openai"
+    },
+    "completed_at": 1793953844,
+    "error": null,
+    "frequency_penalty": 0.0,
+    "image": {
+      "context_compression": "disabled"
+    },
+    "incomplete_details": null,
+    "instructions": null,
+    "max_output_tokens": 3000,
+    "max_tool_calls": null,
+    "model": "gpt-6-luna",
+    "moderation": null,
+    "output": [
+      {
+        "id": "msg_0b59581cc0d65326016aed9030d54487d1a7e9f7488fa914ea",
+        "type": "message",
+        "status": "completed",
+        "content": [
+          {
+            "type": "output_text",
+            "annotations": [],
+            "logprobs": [],
+            "text": "{\"visible_description\":\"A large, elaborate creature with a scaled body, claws, and a curling tail fills the lower part of the drawing; a smaller human-like figure appears beside or upon it. Above are framed scenes showing a seated, ornamented figure and two smaller creature or human-like forms. The figures are arranged as separate vignettes on a plain ground.\",\"interpretation\":\"To my eye, the main creature resembles a dragon, a familiar auspicious and powerful image in our visual world, though this drawing alone cannot tell me the exact story. The upper seated figure appears treated with ceremony, and the smaller scenes may present related episodes or exemplary figures; they could be intended to help a viewer follow a tale or recognize a familiar motif. Such images matter in household and public life because they can make ideas of protection, authority, and good fortune present in a visible form, not merely as ornament. Yet I should be cautious: the creature might be another fantastic being, and the human figure’s relation to it is unclear. I cannot determine whether this is meant for worship, instruction, entertainment, or a decorative design from the pictured forms alone.\",\"visible_evidence\":[\"A large scaled, clawed creature with a curling tail dominates the lower portion.\",\"A smaller human-like figure is shown close to the creature.\",\"A seated, elaborately dressed figure occupies an upper framed scene.\",\"Two additional framed scenes contain smaller human-like or animal-like figures.\"],\"uncertainties\":[\"The identity of the large creature and the specific tale or motif are not certain from its shape alone.\",\"The relationship between the smaller figure and the creature is unclear.\",\"The purpose of the drawing—ritual, instruction, entertainment, or decoration—cannot be established from the visual arrangement alone.\",\"The figures' gender, rank, and precise identities cannot be determined confidently from their appearance.\"]}"
+          }
+        ],
+        "phase": "final_answer",
+        "role": "assistant"
+      }
+    ],
+    "parallel_tool_calls": true,
+    "presence_penalty": 0.0,
+    "previous_response_id": null,
+    "prompt_cache_key": null,
+    "prompt_cache_retention": "24h",
+    "reasoning": {
+      "context": "all_turns",
+      "effort": "low",
+      "mode": "standard",
+      "summary": null
+    },
+    "safety_identifier": null,
+    "service_tier": "default",
+    "store": false,
+    "temperature": 1.0,
+    "text": {
+      "format": {
+        "type": "json_schema",
+        "description": null,
+        "name": "historical_interpretation",
+        "schema": {
+          "type": "object",
+          "properties": {
+            "visible_description": {
+              "type": "string"
+            },
+            "interpretation": {
+              "type": "string"
+            },
+            "visible_evidence": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            },
+            "uncertainties": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            }
+          },
+          "required": [
+            "visible_description",
+            "interpretation",
+            "visible_evidence",
+            "uncertainties"
+          ],
+          "additionalProperties": false
+        },
+        "strict": true
+      },
+      "verbosity": "medium"
+    },
+    "tool_choice": "auto",
+    "tool_usage": {
+      "image_gen": {
+        "input_tokens": 0,
+        "input_tokens_details": {
+          "image_tokens": 0,
+          "text_tokens": 0
+        },
+        "output_tokens": 0,
+        "output_tokens_details": {
+          "image_tokens": 0,
+          "text_tokens": 0
+        },
+        "total_tokens": 0
+      },
+      "web_search": {
+        "num_requests": 0
+      }
+    },
+    "tools": [],
+    "top_logprobs": 0,
+    "top_p": 0.98,
+    "truncation": "disabled",
+    "usage": {
+      "input_tokens": 778,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0
+      },
+      "output_tokens": 380,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 1158
+    },
+    "user": null,
+    "metadata": {}
+  },
+  "result": {
+    "visible_description": "A large, elaborate creature with a scaled body, claws, and a curling tail fills the lower part of the drawing; a smaller human-like figure appears beside or upon it. Above are framed scenes showing a seated, ornamented figure and two smaller creature or human-like forms. The figures are arranged as separate vignettes on a plain ground.",
+    "interpretation": "To my eye, the main creature resembles a dragon, a familiar auspicious and powerful image in our visual world, though this drawing alone cannot tell me the exact story. The upper seated figure appears treated with ceremony, and the smaller scenes may present related episodes or exemplary figures; they could be intended to help a viewer follow a tale or recognize a familiar motif. Such images matter in household and public life because they can make ideas of protection, authority, and good fortune present in a visible form, not merely as ornament. Yet I should be cautious: the creature might be another fantastic being, and the human figure’s relation to it is unclear. I cannot determine whether this is meant for worship, instruction, entertainment, or a decorative design from the pictured forms alone.",
+    "visible_evidence": [
+      "A large scaled, clawed creature with a curling tail dominates the lower portion.",
+      "A smaller human-like figure is shown close to the creature.",
+      "A seated, elaborately dressed figure occupies an upper framed scene.",
+      "Two additional framed scenes contain smaller human-like or animal-like figures."
+    ],
+    "uncertainties": [
+      "The identity of the large creature and the specific tale or motif are not certain from its shape alone.",
+      "The relationship between the smaller figure and the creature is unclear.",
+      "The purpose of the drawing—ritual, instruction, entertainment, or decoration—cannot be established from the visual arrangement alone.",
+      "The figures' gender, rank, and precise identities cannot be determined confidently from their appearance."
+    ]
+  },
+  "elapsed_seconds": 4.876
+}

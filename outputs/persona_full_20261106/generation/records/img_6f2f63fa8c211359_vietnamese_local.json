@@ -1,0 +1,177 @@
+{
+  "job_id": "img_6f2f63fa8c211359_vietnamese_local",
+  "stage": "generation",
+  "metadata": {
+    "image_key": "img_6f2f63fa8c211359",
+    "source_image_name": "1510_Copper kettle..png",
+    "persona_id": "vietnamese_local",
+    "image_sha256": "ae802d811f7149b9b6198909dc492136b47258b78486df86557ec22160431e16",
+    "prompt_version": "1909-hanoi-v2-ignore-image-text",
+    "image_text_policy": "ignore_all_caption_number_and_inscription_text_instruction_only"
+  },
+  "requested_model": "gpt-6-luna",
+  "client_request_id": "99971f0f-3e2d-5e13-8784-49fb17154598",
+  "request_body_sha256": "aefe95b58833a2f2c86971ba3e58f1bef043f123fcd51fb583dad44aa7717c62",
+  "attempt": 1,
+  "created_at": "2026-11-06T08:28:27.813883+00:00",
+  "success": true,
+  "request_id": "req_b7ed70540f77481c978175132cfdd062",
+  "rate_limits": {
+    "x-ratelimit-limit-input-images": "50000",
+    "x-ratelimit-limit-requests": "10000",
+    "x-ratelimit-limit-tokens": "10000000",
+    "x-ratelimit-remaining-input-images": "49999",
+    "x-ratelimit-remaining-requests": "9999",
+    "x-ratelimit-remaining-tokens": "9999792",
+    "x-ratelimit-reset-input-images": "1ms",
+    "x-ratelimit-reset-requests": "6ms",
+    "x-ratelimit-reset-tokens": "1ms"
+  },
+  "raw_response": {
+    "id": "resp_0845674ea840699f016aed8fac233487d1ad9c65ce2f01ae1b",
+    "object": "response",
+    "created_at": 1793953708,
+    "status": "completed",
+    "access_programs": null,
+    "background": false,
+    "billing": {
+      "payer": "openai"
+    },
+    "completed_at": 1793953712,
+    "error": null,
+    "frequency_penalty": 0.0,
+    "image": {
+      "context_compression": "disabled"
+    },
+    "incomplete_details": null,
+    "instructions": null,
+    "max_output_tokens": 3000,
+    "max_tool_calls": null,
+    "model": "gpt-6-luna",
+    "moderation": null,
+    "output": [
+      {
+        "id": "msg_0845674ea840699f016aed8face34087d188bd59bd11466517",
+        "type": "message",
+        "status": "completed",
+        "content": [
+          {
+            "type": "output_text",
+            "annotations": [],
+            "logprobs": [],
+            "text": "{\"visible_description\":\"A simple line drawing shows a broad, low-sided vessel with a long curved spout on one side and a short, thick handle on the other. Above its open, round top is a separate shallow oval object bearing a small bow-like form and a row of rounded marks.\",\"interpretation\":\"This appears to be a household vessel for pouring, perhaps a teapot or another kind of covered pot. Its low, wide body and projecting spout suit the serving of liquid, while the separate oval piece may be a lid or a small dish associated with it; the drawing does not make their relationship certain. Such vessels belong to the ordinary work of preparing and serving refreshments in a household, though a particular use would depend on the material and size, which are not shown here. The neat band around the neck and the ornament on the upper piece suggest some attention to finish, rather than a purely rough utility object. From the shape alone I cannot say whether this is a common domestic implement, a special form, or an object used in a particular custom.\",\"visible_evidence\":[\"A long, curved spout extends from the left side of the vessel.\",\"A short, hollow-ended handle projects from the right side.\",\"The body is broad and shallow, with a round opening at the top.\",\"A separate oval piece with a small bow-like shape is drawn above the opening.\"],\"uncertainties\":[\"The vessel's exact function is uncertain; it may be a teapot or another pouring vessel.\",\"It is unclear whether the separate oval object is a lid, dish, or something else.\",\"The material, scale, and customary setting are not depicted.\"]}"
+          }
+        ],
+        "phase": "final_answer",
+        "role": "assistant"
+      }
+    ],
+    "parallel_tool_calls": true,
+    "presence_penalty": 0.0,
+    "previous_response_id": null,
+    "prompt_cache_key": null,
+    "prompt_cache_retention": "24h",
+    "reasoning": {
+      "context": "all_turns",
+      "effort": "low",
+      "mode": "standard",
+      "summary": null
+    },
+    "safety_identifier": null,
+    "service_tier": "default",
+    "store": false,
+    "temperature": 1.0,
+    "text": {
+      "format": {
+        "type": "json_schema",
+        "description": null,
+        "name": "historical_interpretation",
+        "schema": {
+          "type": "object",
+          "properties": {
+            "visible_description": {
+              "type": "string"
+            },
+            "interpretation": {
+              "type": "string"
+            },
+            "visible_evidence": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            },
+            "uncertainties": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            }
+          },
+          "required": [
+            "visible_description",
+            "interpretation",
+            "visible_evidence",
+            "uncertainties"
+          ],
+          "additionalProperties": false
+        },
+        "strict": true
+      },
+      "verbosity": "medium"
+    },
+    "tool_choice": "auto",
+    "tool_usage": {
+      "image_gen": {
+        "input_tokens": 0,
+        "input_tokens_details": {
+          "image_tokens": 0,
+          "text_tokens": 0
+        },
+        "output_tokens": 0,
+        "output_tokens_details": {
+          "image_tokens": 0,
+          "text_tokens": 0
+        },
+        "total_tokens": 0
+      },
+      "web_search": {
+        "num_requests": 0
+      }
+    },
+    "tools": [],
+    "top_logprobs": 0,
+    "top_p": 0.98,
+    "truncation": "disabled",
+    "usage": {
+      "input_tokens": 759,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0
+      },
+      "output_tokens": 342,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 1101
+    },
+    "user": null,
+    "metadata": {}
+  },
+  "result": {
+    "visible_description": "A simple line drawing shows a broad, low-sided vessel with a long curved spout on one side and a short, thick handle on the other. Above its open, round top is a separate shallow oval object bearing a small bow-like form and a row of rounded marks.",
+    "interpretation": "This appears to be a household vessel for pouring, perhaps a teapot or another kind of covered pot. Its low, wide body and projecting spout suit the serving of liquid, while the separate oval piece may be a lid or a small dish associated with it; the drawing does not make their relationship certain. Such vessels belong to the ordinary work of preparing and serving refreshments in a household, though a particular use would depend on the material and size, which are not shown here. The neat band around the neck and the ornament on the upper piece suggest some attention to finish, rather than a purely rough utility object. From the shape alone I cannot say whether this is a common domestic implement, a special form, or an object used in a particular custom.",
+    "visible_evidence": [
+      "A long, curved spout extends from the left side of the vessel.",
+      "A short, hollow-ended handle projects from the right side.",
+      "The body is broad and shallow, with a round opening at the top.",
+      "A separate oval piece with a small bow-like shape is drawn above the opening."
+    ],
+    "uncertainties": [
+      "The vessel's exact function is uncertain; it may be a teapot or another pouring vessel.",
+      "It is unclear whether the separate oval object is a lid, dish, or something else.",
+      "The material, scale, and customary setting are not depicted."
+    ]
+  },
+  "elapsed_seconds": 4.378
+}

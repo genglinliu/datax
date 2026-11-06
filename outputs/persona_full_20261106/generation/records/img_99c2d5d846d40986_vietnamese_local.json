@@ -1,0 +1,176 @@
+{
+  "job_id": "img_99c2d5d846d40986_vietnamese_local",
+  "stage": "generation",
+  "metadata": {
+    "image_key": "img_99c2d5d846d40986",
+    "source_image_name": "1120_Folk prints..png",
+    "persona_id": "vietnamese_local",
+    "image_sha256": "58735d38846245bc590d2a9260fadd35244c6fb0b6f9aba9b78b50da76ca4c10",
+    "prompt_version": "1909-hanoi-v2-ignore-image-text",
+    "image_text_policy": "ignore_all_caption_number_and_inscription_text_instruction_only"
+  },
+  "requested_model": "gpt-6-luna",
+  "client_request_id": "332115cc-678c-5a68-baad-25bf39fc41c1",
+  "request_body_sha256": "660402aa68a810b1e6a92926c7a834d8697ef84394c6b59c5fe42e7a5f87dcac",
+  "attempt": 1,
+  "created_at": "2026-11-06T08:27:51.682948+00:00",
+  "success": true,
+  "request_id": "req_1c203934356145b097a859da598a0264",
+  "rate_limits": {
+    "x-ratelimit-limit-input-images": "50000",
+    "x-ratelimit-limit-requests": "10000",
+    "x-ratelimit-limit-tokens": "10000000",
+    "x-ratelimit-remaining-input-images": "49999",
+    "x-ratelimit-remaining-requests": "9999",
+    "x-ratelimit-remaining-tokens": "9999810",
+    "x-ratelimit-reset-input-images": "1ms",
+    "x-ratelimit-reset-requests": "6ms",
+    "x-ratelimit-reset-tokens": "1ms"
+  },
+  "raw_response": {
+    "id": "resp_082ee2f38d934bbd016aed8f87e1cc87d1a5a7118bf4b862af",
+    "object": "response",
+    "created_at": 1793953671,
+    "status": "completed",
+    "access_programs": null,
+    "background": false,
+    "billing": {
+      "payer": "openai"
+    },
+    "completed_at": 1793953676,
+    "error": null,
+    "frequency_penalty": 0.0,
+    "image": {
+      "context_compression": "disabled"
+    },
+    "incomplete_details": null,
+    "instructions": null,
+    "max_output_tokens": 3000,
+    "max_tool_calls": null,
+    "model": "gpt-6-luna",
+    "moderation": null,
+    "output": [
+      {
+        "id": "msg_082ee2f38d934bbd016aed8f88a01887d1b77e1cf641379a14",
+        "type": "message",
+        "status": "completed",
+        "content": [
+          {
+            "type": "output_text",
+            "annotations": [],
+            "logprobs": [],
+            "text": "{\"visible_description\":\"A procession of people moves among mounted figures, attendants, and several tall standards or canopied poles. Two large, birdlike forms are carried above the group, while some figures hold long staffs and others ride horses; the figures wear varied robes and headgear.\",\"interpretation\":\"This looks to me like a formal procession, perhaps connected with honoring a learned man or a successful examination candidate: the mounted figures and attendants are displayed with considerable ceremony, and the high canopies and emblems make the occasion public. Such honors matter in our town because learning and office can bring distinction not only to a man but to his household and kin. Still, I cannot tell from the picture alone whether this is an actual homecoming, a staged pageant, or a more general representation of scholarly success. Nor can I confidently identify the carried birdlike shapes or the exact office of the people shown. The drawing makes the procession’s display of status and communal celebration clearer than its precise occasion.\",\"visible_evidence\":[\"Several people ride horses while others walk beside them.\",\"Tall poles support canopies and large birdlike forms above the group.\",\"Attendants carry staffs, and the figures wear varied robes and headgear.\"],\"uncertainties\":[\"Whether the event is an examination success procession, a homecoming, or another ceremonial display.\",\"What the birdlike forms represent and whether they have a specific ceremonial meaning.\",\"The identities, gender, and rank of individual figures cannot be established securely from appearance alone.\"]}"
+          }
+        ],
+        "phase": "final_answer",
+        "role": "assistant"
+      }
+    ],
+    "parallel_tool_calls": true,
+    "presence_penalty": 0.0,
+    "previous_response_id": null,
+    "prompt_cache_key": null,
+    "prompt_cache_retention": "24h",
+    "reasoning": {
+      "context": "all_turns",
+      "effort": "low",
+      "mode": "standard",
+      "summary": null
+    },
+    "safety_identifier": null,
+    "service_tier": "default",
+    "store": false,
+    "temperature": 1.0,
+    "text": {
+      "format": {
+        "type": "json_schema",
+        "description": null,
+        "name": "historical_interpretation",
+        "schema": {
+          "type": "object",
+          "properties": {
+            "visible_description": {
+              "type": "string"
+            },
+            "interpretation": {
+              "type": "string"
+            },
+            "visible_evidence": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            },
+            "uncertainties": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            }
+          },
+          "required": [
+            "visible_description",
+            "interpretation",
+            "visible_evidence",
+            "uncertainties"
+          ],
+          "additionalProperties": false
+        },
+        "strict": true
+      },
+      "verbosity": "medium"
+    },
+    "tool_choice": "auto",
+    "tool_usage": {
+      "image_gen": {
+        "input_tokens": 0,
+        "input_tokens_details": {
+          "image_tokens": 0,
+          "text_tokens": 0
+        },
+        "output_tokens": 0,
+        "output_tokens_details": {
+          "image_tokens": 0,
+          "text_tokens": 0
+        },
+        "total_tokens": 0
+      },
+      "web_search": {
+        "num_requests": 0
+      }
+    },
+    "tools": [],
+    "top_logprobs": 0,
+    "top_p": 0.98,
+    "truncation": "disabled",
+    "usage": {
+      "input_tokens": 841,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0
+      },
+      "output_tokens": 311,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 1152
+    },
+    "user": null,
+    "metadata": {}
+  },
+  "result": {
+    "visible_description": "A procession of people moves among mounted figures, attendants, and several tall standards or canopied poles. Two large, birdlike forms are carried above the group, while some figures hold long staffs and others ride horses; the figures wear varied robes and headgear.",
+    "interpretation": "This looks to me like a formal procession, perhaps connected with honoring a learned man or a successful examination candidate: the mounted figures and attendants are displayed with considerable ceremony, and the high canopies and emblems make the occasion public. Such honors matter in our town because learning and office can bring distinction not only to a man but to his household and kin. Still, I cannot tell from the picture alone whether this is an actual homecoming, a staged pageant, or a more general representation of scholarly success. Nor can I confidently identify the carried birdlike shapes or the exact office of the people shown. The drawing makes the procession’s display of status and communal celebration clearer than its precise occasion.",
+    "visible_evidence": [
+      "Several people ride horses while others walk beside them.",
+      "Tall poles support canopies and large birdlike forms above the group.",
+      "Attendants carry staffs, and the figures wear varied robes and headgear."
+    ],
+    "uncertainties": [
+      "Whether the event is an examination success procession, a homecoming, or another ceremonial display.",
+      "What the birdlike forms represent and whether they have a specific ceremonial meaning.",
+      "The identities, gender, and rank of individual figures cannot be established securely from appearance alone."
+    ]
+  },
+  "elapsed_seconds": 4.902
+}

@@ -1,0 +1,177 @@
+{
+  "job_id": "img_99c2d5d846d40986_french_colonial",
+  "stage": "generation",
+  "metadata": {
+    "image_key": "img_99c2d5d846d40986",
+    "source_image_name": "1120_Folk prints..png",
+    "persona_id": "french_colonial",
+    "image_sha256": "58735d38846245bc590d2a9260fadd35244c6fb0b6f9aba9b78b50da76ca4c10",
+    "prompt_version": "1909-hanoi-v2-ignore-image-text",
+    "image_text_policy": "ignore_all_caption_number_and_inscription_text_instruction_only"
+  },
+  "requested_model": "gpt-6-luna",
+  "client_request_id": "6040c1b0-4343-5623-af7c-f602d3266bf4",
+  "request_body_sha256": "52c5553d3907e8685b9e70b8da6b412662214e21e62ab78d7cfc6ffa92cd6b4c",
+  "attempt": 1,
+  "created_at": "2026-11-06T08:27:51.885920+00:00",
+  "success": true,
+  "request_id": "req_2989b983b1ea40c3b118e0874865d745",
+  "rate_limits": {
+    "x-ratelimit-limit-input-images": "50000",
+    "x-ratelimit-limit-requests": "10000",
+    "x-ratelimit-limit-tokens": "10000000",
+    "x-ratelimit-remaining-input-images": "49999",
+    "x-ratelimit-remaining-requests": "9999",
+    "x-ratelimit-remaining-tokens": "9999780",
+    "x-ratelimit-reset-input-images": "1ms",
+    "x-ratelimit-reset-requests": "6ms",
+    "x-ratelimit-reset-tokens": "1ms"
+  },
+  "raw_response": {
+    "id": "resp_0ce96bfa532f77e0016aed8f8817c087d1a5673945c27063fc",
+    "object": "response",
+    "created_at": 1793953672,
+    "status": "completed",
+    "access_programs": null,
+    "background": false,
+    "billing": {
+      "payer": "openai"
+    },
+    "completed_at": 1793953676,
+    "error": null,
+    "frequency_penalty": 0.0,
+    "image": {
+      "context_compression": "disabled"
+    },
+    "incomplete_details": null,
+    "instructions": null,
+    "max_output_tokens": 3000,
+    "max_tool_calls": null,
+    "model": "gpt-6-luna",
+    "moderation": null,
+    "output": [
+      {
+        "id": "msg_0ce96bfa532f77e0016aed8f88ce2487d18ce8398054247293",
+        "type": "message",
+        "status": "completed",
+        "content": [
+          {
+            "type": "output_text",
+            "annotations": [],
+            "logprobs": [],
+            "text": "{\"visible_description\":\"The drawing shows a procession of figures on foot and on horseback, moving among tall poles bearing canopies, hanging objects, and large feather- or leaf-shaped ornaments. Several attendants carry long staffs or other implements, while the riders and central figures wear varied robes and head coverings.\",\"interpretation\":\"From the non-written forms, this appears to be a formal public procession rather than ordinary travel: mounted figures are accompanied by attendants on foot, and the high poles, suspended canopies, and conspicuous ornaments mark out a ceremonial display. In the Hanoi life familiar to an administrator, such an arrangement may belong to a local festival, civic observance, or the public honoring of an esteemed personage. These are practices through which communities make respect and collective order visible, with different participants taking distinct places in the movement. I would be cautious about assigning a precise name or office to the riders; garments alone do not settle rank, and the drawing gives no secure indication of the occasion. Its value lies in recording the coordinated use of people, mounts, poles, and portable ornament in public ceremony.\",\"visible_evidence\":[\"Several people ride horses while others walk alongside them.\",\"Tall poles support canopies and hanging objects above the crowd.\",\"Large feather- or leaf-shaped ornaments are carried high over the procession.\",\"Attendants hold staffs or narrow implements as the group moves together.\"],\"uncertainties\":[\"The particular ceremony, festival, or civic occasion is not identifiable from the pictured forms alone.\",\"The identities, genders, and official ranks of the riders and attendants are uncertain.\",\"The precise function of the poles, suspended objects, and large ornaments is unclear.\"]}"
+          }
+        ],
+        "phase": "final_answer",
+        "role": "assistant"
+      }
+    ],
+    "parallel_tool_calls": true,
+    "presence_penalty": 0.0,
+    "previous_response_id": null,
+    "prompt_cache_key": null,
+    "prompt_cache_retention": "24h",
+    "reasoning": {
+      "context": "all_turns",
+      "effort": "low",
+      "mode": "standard",
+      "summary": null
+    },
+    "safety_identifier": null,
+    "service_tier": "default",
+    "store": false,
+    "temperature": 1.0,
+    "text": {
+      "format": {
+        "type": "json_schema",
+        "description": null,
+        "name": "historical_interpretation",
+        "schema": {
+          "type": "object",
+          "properties": {
+            "visible_description": {
+              "type": "string"
+            },
+            "interpretation": {
+              "type": "string"
+            },
+            "visible_evidence": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            },
+            "uncertainties": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            }
+          },
+          "required": [
+            "visible_description",
+            "interpretation",
+            "visible_evidence",
+            "uncertainties"
+          ],
+          "additionalProperties": false
+        },
+        "strict": true
+      },
+      "verbosity": "medium"
+    },
+    "tool_choice": "auto",
+    "tool_usage": {
+      "image_gen": {
+        "input_tokens": 0,
+        "input_tokens_details": {
+          "image_tokens": 0,
+          "text_tokens": 0
+        },
+        "output_tokens": 0,
+        "output_tokens_details": {
+          "image_tokens": 0,
+          "text_tokens": 0
+        },
+        "total_tokens": 0
+      },
+      "web_search": {
+        "num_requests": 0
+      }
+    },
+    "tools": [],
+    "top_logprobs": 0,
+    "top_p": 0.98,
+    "truncation": "disabled",
+    "usage": {
+      "input_tokens": 828,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0
+      },
+      "output_tokens": 341,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 1169
+    },
+    "user": null,
+    "metadata": {}
+  },
+  "result": {
+    "visible_description": "The drawing shows a procession of figures on foot and on horseback, moving among tall poles bearing canopies, hanging objects, and large feather- or leaf-shaped ornaments. Several attendants carry long staffs or other implements, while the riders and central figures wear varied robes and head coverings.",
+    "interpretation": "From the non-written forms, this appears to be a formal public procession rather than ordinary travel: mounted figures are accompanied by attendants on foot, and the high poles, suspended canopies, and conspicuous ornaments mark out a ceremonial display. In the Hanoi life familiar to an administrator, such an arrangement may belong to a local festival, civic observance, or the public honoring of an esteemed personage. These are practices through which communities make respect and collective order visible, with different participants taking distinct places in the movement. I would be cautious about assigning a precise name or office to the riders; garments alone do not settle rank, and the drawing gives no secure indication of the occasion. Its value lies in recording the coordinated use of people, mounts, poles, and portable ornament in public ceremony.",
+    "visible_evidence": [
+      "Several people ride horses while others walk alongside them.",
+      "Tall poles support canopies and hanging objects above the crowd.",
+      "Large feather- or leaf-shaped ornaments are carried high over the procession.",
+      "Attendants hold staffs or narrow implements as the group moves together."
+    ],
+    "uncertainties": [
+      "The particular ceremony, festival, or civic occasion is not identifiable from the pictured forms alone.",
+      "The identities, genders, and official ranks of the riders and attendants are uncertain.",
+      "The precise function of the poles, suspended objects, and large ornaments is unclear."
+    ]
+  },
+  "elapsed_seconds": 4.808
+}

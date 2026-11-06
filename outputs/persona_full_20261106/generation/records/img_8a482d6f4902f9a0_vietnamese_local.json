@@ -1,0 +1,176 @@
+{
+  "job_id": "img_8a482d6f4902f9a0_vietnamese_local",
+  "stage": "generation",
+  "metadata": {
+    "image_key": "img_8a482d6f4902f9a0",
+    "source_image_name": "3414_Calendar..png",
+    "persona_id": "vietnamese_local",
+    "image_sha256": "26e6dc6e9b005bc2353cb7b8be463b8de0e9a1acafbd6b3abc14a4ba2e7c7d0c",
+    "prompt_version": "1909-hanoi-v2-ignore-image-text",
+    "image_text_policy": "ignore_all_caption_number_and_inscription_text_instruction_only"
+  },
+  "requested_model": "gpt-6-luna",
+  "client_request_id": "02b58f52-76f2-5643-80ad-16b080a584ff",
+  "request_body_sha256": "ce2c20598d42becf3b0a77303f7f502024ee13ab9f5ba98542342b5d8cacac7a",
+  "attempt": 1,
+  "created_at": "2026-11-06T08:31:01.559172+00:00",
+  "success": true,
+  "request_id": "req_1678a03587464629ae652b238d9526b4",
+  "rate_limits": {
+    "x-ratelimit-limit-input-images": "50000",
+    "x-ratelimit-limit-requests": "10000",
+    "x-ratelimit-limit-tokens": "10000000",
+    "x-ratelimit-remaining-input-images": "49999",
+    "x-ratelimit-remaining-requests": "9999",
+    "x-ratelimit-remaining-tokens": "9999755",
+    "x-ratelimit-reset-input-images": "1ms",
+    "x-ratelimit-reset-requests": "6ms",
+    "x-ratelimit-reset-tokens": "1ms"
+  },
+  "raw_response": {
+    "id": "resp_0ed6228fdbfec42b016aed9045bf8c87d18abd07f0a1cce2e0",
+    "object": "response",
+    "created_at": 1793953861,
+    "status": "completed",
+    "access_programs": null,
+    "background": false,
+    "billing": {
+      "payer": "openai"
+    },
+    "completed_at": 1793953865,
+    "error": null,
+    "frequency_penalty": 0.0,
+    "image": {
+      "context_compression": "disabled"
+    },
+    "incomplete_details": null,
+    "instructions": null,
+    "max_output_tokens": 3000,
+    "max_tool_calls": null,
+    "model": "gpt-6-luna",
+    "moderation": null,
+    "output": [
+      {
+        "id": "msg_0ed6228fdbfec42b016aed90467d4c87d19118beb0880fe515",
+        "type": "message",
+        "status": "completed",
+        "content": [
+          {
+            "type": "output_text",
+            "annotations": [],
+            "logprobs": [],
+            "text": "{\"visible_description\":\"A bearded, robed figure wearing a crown-like headpiece rides astride a smaller, fantastical animal. The animal has a broad face, prominent eyes, whiskers or curling facial lines, clawed feet, and a long curved appendage rises behind the rider.\",\"interpretation\":\"The scene presents a dignified, possibly supernatural person mounted on an unusual beast, rather than an ordinary scene of travel or work. The rider’s composed posture and elaborate headwear set him apart from the creature beneath him; the beast’s exaggerated face and limbs make it seem imagined or emblematic. In Hanoi, images of this sort may serve as a model for a familiar figure from religious or popular storytelling, or as a striking subject for a printed picture. Such images can bring auspicious or protective associations into a household, though this particular drawing does not show how it was used. I would not claim to know the rider’s name or the precise story from the forms alone. Its importance may lie in making an unseen or legendary world visible in a portable, reproducible image.\",\"visible_evidence\":[\"A crowned, bearded figure wears layered robes and sits astride the creature.\",\"The creature has an unusually large face, bulging eyes, curling whisker-like lines, and clawed feet.\",\"A long curved form rises behind the rider; the figures are outlined on a plain ground.\"],\"uncertainties\":[\"The rider and creature cannot be identified by name from their appearance alone.\",\"It is uncertain whether the beast represents a specific animal, a composite creature, or a legendary being.\",\"The drawing does not establish whether it was intended for household display, religious use, storytelling, or another purpose.\"]}"
+          }
+        ],
+        "phase": "final_answer",
+        "role": "assistant"
+      }
+    ],
+    "parallel_tool_calls": true,
+    "presence_penalty": 0.0,
+    "previous_response_id": null,
+    "prompt_cache_key": null,
+    "prompt_cache_retention": "24h",
+    "reasoning": {
+      "context": "all_turns",
+      "effort": "low",
+      "mode": "standard",
+      "summary": null
+    },
+    "safety_identifier": null,
+    "service_tier": "default",
+    "store": false,
+    "temperature": 1.0,
+    "text": {
+      "format": {
+        "type": "json_schema",
+        "description": null,
+        "name": "historical_interpretation",
+        "schema": {
+          "type": "object",
+          "properties": {
+            "visible_description": {
+              "type": "string"
+            },
+            "interpretation": {
+              "type": "string"
+            },
+            "visible_evidence": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            },
+            "uncertainties": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            }
+          },
+          "required": [
+            "visible_description",
+            "interpretation",
+            "visible_evidence",
+            "uncertainties"
+          ],
+          "additionalProperties": false
+        },
+        "strict": true
+      },
+      "verbosity": "medium"
+    },
+    "tool_choice": "auto",
+    "tool_usage": {
+      "image_gen": {
+        "input_tokens": 0,
+        "input_tokens_details": {
+          "image_tokens": 0,
+          "text_tokens": 0
+        },
+        "output_tokens": 0,
+        "output_tokens_details": {
+          "image_tokens": 0,
+          "text_tokens": 0
+        },
+        "total_tokens": 0
+      },
+      "web_search": {
+        "num_requests": 0
+      }
+    },
+    "tools": [],
+    "top_logprobs": 0,
+    "top_p": 0.98,
+    "truncation": "disabled",
+    "usage": {
+      "input_tokens": 925,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0
+      },
+      "output_tokens": 352,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 1277
+    },
+    "user": null,
+    "metadata": {}
+  },
+  "result": {
+    "visible_description": "A bearded, robed figure wearing a crown-like headpiece rides astride a smaller, fantastical animal. The animal has a broad face, prominent eyes, whiskers or curling facial lines, clawed feet, and a long curved appendage rises behind the rider.",
+    "interpretation": "The scene presents a dignified, possibly supernatural person mounted on an unusual beast, rather than an ordinary scene of travel or work. The rider’s composed posture and elaborate headwear set him apart from the creature beneath him; the beast’s exaggerated face and limbs make it seem imagined or emblematic. In Hanoi, images of this sort may serve as a model for a familiar figure from religious or popular storytelling, or as a striking subject for a printed picture. Such images can bring auspicious or protective associations into a household, though this particular drawing does not show how it was used. I would not claim to know the rider’s name or the precise story from the forms alone. Its importance may lie in making an unseen or legendary world visible in a portable, reproducible image.",
+    "visible_evidence": [
+      "A crowned, bearded figure wears layered robes and sits astride the creature.",
+      "The creature has an unusually large face, bulging eyes, curling whisker-like lines, and clawed feet.",
+      "A long curved form rises behind the rider; the figures are outlined on a plain ground."
+    ],
+    "uncertainties": [
+      "The rider and creature cannot be identified by name from their appearance alone.",
+      "It is uncertain whether the beast represents a specific animal, a composite creature, or a legendary being.",
+      "The drawing does not establish whether it was intended for household display, religious use, storytelling, or another purpose."
+    ]
+  },
+  "elapsed_seconds": 4.348
+}

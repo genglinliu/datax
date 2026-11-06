@@ -1,0 +1,177 @@
+{
+  "job_id": "img_3f47785193d53536_vietnamese_local",
+  "stage": "generation",
+  "metadata": {
+    "image_key": "img_3f47785193d53536",
+    "source_image_name": "932_Leveling..png",
+    "persona_id": "vietnamese_local",
+    "image_sha256": "41faf475e5e7f33b271bdd0f0d777592b6772bc87c9509a9802624b43e56c6a9",
+    "prompt_version": "1909-hanoi-v2-ignore-image-text",
+    "image_text_policy": "ignore_all_caption_number_and_inscription_text_instruction_only"
+  },
+  "requested_model": "gpt-6-luna",
+  "client_request_id": "2c2602ea-e5b9-5eba-8816-88398f336cf3",
+  "request_body_sha256": "6ab7911249b8b0fc65ec2c71286e640357eb627e2126701de062940baaef4ffe",
+  "attempt": 1,
+  "created_at": "2026-11-06T08:27:29.705097+00:00",
+  "success": true,
+  "request_id": "req_4317ed37655840cda26f19cfc9e0fedd",
+  "rate_limits": {
+    "x-ratelimit-limit-input-images": "50000",
+    "x-ratelimit-limit-requests": "10000",
+    "x-ratelimit-limit-tokens": "10000000",
+    "x-ratelimit-remaining-input-images": "49999",
+    "x-ratelimit-remaining-requests": "9999",
+    "x-ratelimit-remaining-tokens": "9999801",
+    "x-ratelimit-reset-input-images": "1ms",
+    "x-ratelimit-reset-requests": "6ms",
+    "x-ratelimit-reset-tokens": "1ms"
+  },
+  "raw_response": {
+    "id": "resp_031d26ebea442cf4016aed8f71e21887d193d9ceddd39133f4",
+    "object": "response",
+    "created_at": 1793953649,
+    "status": "completed",
+    "access_programs": null,
+    "background": false,
+    "billing": {
+      "payer": "openai"
+    },
+    "completed_at": 1793953653,
+    "error": null,
+    "frequency_penalty": 0.0,
+    "image": {
+      "context_compression": "disabled"
+    },
+    "incomplete_details": null,
+    "instructions": null,
+    "max_output_tokens": 3000,
+    "max_tool_calls": null,
+    "model": "gpt-6-luna",
+    "moderation": null,
+    "output": [
+      {
+        "id": "msg_031d26ebea442cf4016aed8f72a30887d1bc7f13a28477c82f",
+        "type": "message",
+        "status": "completed",
+        "content": [
+          {
+            "type": "output_text",
+            "annotations": [],
+            "logprobs": [],
+            "text": "{\"visible_description\":\"A person bends over a cylindrical wooden container set inside a broad, shallow woven tray. One hand works across the container’s open top while the other holds a narrow implement at its side; a folded length of cloth hangs from the person’s shoulder.\",\"interpretation\":\"From what is shown, this looks like a household or market task involving a wooden tub and a woven receiving tray. The person appears to be pressing, stirring, or sorting something at the tub’s top with a hand and a slender tool, while the tray could catch material that falls or is poured out. Such careful work with ordinary vessels belongs to the practical labor on which households and trades depend. I would not name the substance or the craft with confidence: the drawing gives no unmistakable product, and several kinds of preparation or handling could use a tub and tray in this way. Nor can dress alone establish the worker’s gender or standing. The scene matters as a glimpse of skilled, repetitive work often less noticed than the finished goods it helps produce.\",\"visible_evidence\":[\"A round wooden tub with vertical staves and an open top.\",\"A broad, shallow woven tray encircles the tub.\",\"The bent figure reaches into the top and holds a thin implement at the tub’s side.\",\"A length of cloth is draped over the figure’s shoulder.\"],\"uncertainties\":[\"The substance being handled is not visually identifiable.\",\"The precise trade or operation—pressing, stirring, sorting, or another task—remains uncertain.\",\"The figure’s gender and social status cannot be established from the visible details.\"]}"
+          }
+        ],
+        "phase": "final_answer",
+        "role": "assistant"
+      }
+    ],
+    "parallel_tool_calls": true,
+    "presence_penalty": 0.0,
+    "previous_response_id": null,
+    "prompt_cache_key": null,
+    "prompt_cache_retention": "24h",
+    "reasoning": {
+      "context": "all_turns",
+      "effort": "low",
+      "mode": "standard",
+      "summary": null
+    },
+    "safety_identifier": null,
+    "service_tier": "default",
+    "store": false,
+    "temperature": 1.0,
+    "text": {
+      "format": {
+        "type": "json_schema",
+        "description": null,
+        "name": "historical_interpretation",
+        "schema": {
+          "type": "object",
+          "properties": {
+            "visible_description": {
+              "type": "string"
+            },
+            "interpretation": {
+              "type": "string"
+            },
+            "visible_evidence": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            },
+            "uncertainties": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            }
+          },
+          "required": [
+            "visible_description",
+            "interpretation",
+            "visible_evidence",
+            "uncertainties"
+          ],
+          "additionalProperties": false
+        },
+        "strict": true
+      },
+      "verbosity": "medium"
+    },
+    "tool_choice": "auto",
+    "tool_usage": {
+      "image_gen": {
+        "input_tokens": 0,
+        "input_tokens_details": {
+          "image_tokens": 0,
+          "text_tokens": 0
+        },
+        "output_tokens": 0,
+        "output_tokens_details": {
+          "image_tokens": 0,
+          "text_tokens": 0
+        },
+        "total_tokens": 0
+      },
+      "web_search": {
+        "num_requests": 0
+      }
+    },
+    "tools": [],
+    "top_logprobs": 0,
+    "top_p": 0.98,
+    "truncation": "disabled",
+    "usage": {
+      "input_tokens": 788,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0
+      },
+      "output_tokens": 329,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 1117
+    },
+    "user": null,
+    "metadata": {}
+  },
+  "result": {
+    "visible_description": "A person bends over a cylindrical wooden container set inside a broad, shallow woven tray. One hand works across the container’s open top while the other holds a narrow implement at its side; a folded length of cloth hangs from the person’s shoulder.",
+    "interpretation": "From what is shown, this looks like a household or market task involving a wooden tub and a woven receiving tray. The person appears to be pressing, stirring, or sorting something at the tub’s top with a hand and a slender tool, while the tray could catch material that falls or is poured out. Such careful work with ordinary vessels belongs to the practical labor on which households and trades depend. I would not name the substance or the craft with confidence: the drawing gives no unmistakable product, and several kinds of preparation or handling could use a tub and tray in this way. Nor can dress alone establish the worker’s gender or standing. The scene matters as a glimpse of skilled, repetitive work often less noticed than the finished goods it helps produce.",
+    "visible_evidence": [
+      "A round wooden tub with vertical staves and an open top.",
+      "A broad, shallow woven tray encircles the tub.",
+      "The bent figure reaches into the top and holds a thin implement at the tub’s side.",
+      "A length of cloth is draped over the figure’s shoulder."
+    ],
+    "uncertainties": [
+      "The substance being handled is not visually identifiable.",
+      "The precise trade or operation—pressing, stirring, sorting, or another task—remains uncertain.",
+      "The figure’s gender and social status cannot be established from the visible details."
+    ]
+  },
+  "elapsed_seconds": 4.179
+}

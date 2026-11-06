@@ -1,0 +1,176 @@
+{
+  "job_id": "img_5d2b5e1cbea1efaa_vietnamese_local",
+  "stage": "generation",
+  "metadata": {
+    "image_key": "img_5d2b5e1cbea1efaa",
+    "source_image_name": "2193_A paper hanging (ritual object)..png",
+    "persona_id": "vietnamese_local",
+    "image_sha256": "ffe30428fb76639cbac45e6c11e0594270af291d96145a88a02e8858bd350beb",
+    "prompt_version": "1909-hanoi-v2-ignore-image-text",
+    "image_text_policy": "ignore_all_caption_number_and_inscription_text_instruction_only"
+  },
+  "requested_model": "gpt-6-luna",
+  "client_request_id": "3d4d7cd8-addc-5703-9c13-b0770313bbfc",
+  "request_body_sha256": "f1ce8f0ef12421381a5e7dcd02a38114d25ad19a5eaff0cd4baff094c5da649e",
+  "attempt": 1,
+  "created_at": "2026-11-06T08:29:23.987106+00:00",
+  "success": true,
+  "request_id": "req_c434c8e70e884f0989f90d37cc2b07f4",
+  "rate_limits": {
+    "x-ratelimit-limit-input-images": "50000",
+    "x-ratelimit-limit-requests": "10000",
+    "x-ratelimit-limit-tokens": "10000000",
+    "x-ratelimit-remaining-input-images": "49999",
+    "x-ratelimit-remaining-requests": "9999",
+    "x-ratelimit-remaining-tokens": "9999827",
+    "x-ratelimit-reset-input-images": "1ms",
+    "x-ratelimit-reset-requests": "6ms",
+    "x-ratelimit-reset-tokens": "1ms"
+  },
+  "raw_response": {
+    "id": "resp_0d6915c9cfdcbb99016aed8fe424d487d18bf775437b47f857",
+    "object": "response",
+    "created_at": 1793953764,
+    "status": "completed",
+    "access_programs": null,
+    "background": false,
+    "billing": {
+      "payer": "openai"
+    },
+    "completed_at": 1793953767,
+    "error": null,
+    "frequency_penalty": 0.0,
+    "image": {
+      "context_compression": "disabled"
+    },
+    "incomplete_details": null,
+    "instructions": null,
+    "max_output_tokens": 3000,
+    "max_tool_calls": null,
+    "model": "gpt-6-luna",
+    "moderation": null,
+    "output": [
+      {
+        "id": "msg_0d6915c9cfdcbb99016aed8fe4bda487d18ae47649c62897f3",
+        "type": "message",
+        "status": "completed",
+        "content": [
+          {
+            "type": "output_text",
+            "annotations": [],
+            "logprobs": [],
+            "text": "{\"visible_description\":\"A tall, narrow structure is shown in side view, with a broad, shallow upper platform above a patterned, sloping section and a smaller upright frame below. Fine hanging elements flank the lower frame, which surrounds a rounded vessel- or basket-like form near the base.\",\"interpretation\":\"From what can be seen, this may be a household or ceremonial furnishing built in several tiers, perhaps a stand or frame associated with offerings. Its carefully patterned upper surfaces and balanced arrangement suggest more than an ordinary work support, though such forms can also serve practical purposes in a home. The rounded object below and the hanging pieces could belong to an activity involving food, incense, or other offerings, but the drawing alone does not settle which. In Hanoi, household observances and the care of domestic objects are part of ordinary life, and a drawing of such an arrangement would preserve knowledge of its construction as well as its use. I would not claim a particular rite or occasion without seeing the object in use or learning more from someone familiar with it.\",\"visible_evidence\":[\"A wide, shallow top with a small upright element at its center.\",\"A patterned, sloping middle tier beneath the top.\",\"A lower frame with hanging pieces and a rounded form near the base.\"],\"uncertainties\":[\"Whether this is a domestic furnishing, ritual apparatus, or another kind of structure.\",\"What the rounded lower object and hanging elements are made of or used for.\",\"Whether the arrangement is for offerings, food preparation, or a different activity.\"]}"
+          }
+        ],
+        "phase": "final_answer",
+        "role": "assistant"
+      }
+    ],
+    "parallel_tool_calls": true,
+    "presence_penalty": 0.0,
+    "previous_response_id": null,
+    "prompt_cache_key": null,
+    "prompt_cache_retention": "24h",
+    "reasoning": {
+      "context": "all_turns",
+      "effort": "low",
+      "mode": "standard",
+      "summary": null
+    },
+    "safety_identifier": null,
+    "service_tier": "default",
+    "store": false,
+    "temperature": 1.0,
+    "text": {
+      "format": {
+        "type": "json_schema",
+        "description": null,
+        "name": "historical_interpretation",
+        "schema": {
+          "type": "object",
+          "properties": {
+            "visible_description": {
+              "type": "string"
+            },
+            "interpretation": {
+              "type": "string"
+            },
+            "visible_evidence": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            },
+            "uncertainties": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            }
+          },
+          "required": [
+            "visible_description",
+            "interpretation",
+            "visible_evidence",
+            "uncertainties"
+          ],
+          "additionalProperties": false
+        },
+        "strict": true
+      },
+      "verbosity": "medium"
+    },
+    "tool_choice": "auto",
+    "tool_usage": {
+      "image_gen": {
+        "input_tokens": 0,
+        "input_tokens_details": {
+          "image_tokens": 0,
+          "text_tokens": 0
+        },
+        "output_tokens": 0,
+        "output_tokens_details": {
+          "image_tokens": 0,
+          "text_tokens": 0
+        },
+        "total_tokens": 0
+      },
+      "web_search": {
+        "num_requests": 0
+      }
+    },
+    "tools": [],
+    "top_logprobs": 0,
+    "top_p": 0.98,
+    "truncation": "disabled",
+    "usage": {
+      "input_tokens": 709,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0
+      },
+      "output_tokens": 316,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 1025
+    },
+    "user": null,
+    "metadata": {}
+  },
+  "result": {
+    "visible_description": "A tall, narrow structure is shown in side view, with a broad, shallow upper platform above a patterned, sloping section and a smaller upright frame below. Fine hanging elements flank the lower frame, which surrounds a rounded vessel- or basket-like form near the base.",
+    "interpretation": "From what can be seen, this may be a household or ceremonial furnishing built in several tiers, perhaps a stand or frame associated with offerings. Its carefully patterned upper surfaces and balanced arrangement suggest more than an ordinary work support, though such forms can also serve practical purposes in a home. The rounded object below and the hanging pieces could belong to an activity involving food, incense, or other offerings, but the drawing alone does not settle which. In Hanoi, household observances and the care of domestic objects are part of ordinary life, and a drawing of such an arrangement would preserve knowledge of its construction as well as its use. I would not claim a particular rite or occasion without seeing the object in use or learning more from someone familiar with it.",
+    "visible_evidence": [
+      "A wide, shallow top with a small upright element at its center.",
+      "A patterned, sloping middle tier beneath the top.",
+      "A lower frame with hanging pieces and a rounded form near the base."
+    ],
+    "uncertainties": [
+      "Whether this is a domestic furnishing, ritual apparatus, or another kind of structure.",
+      "What the rounded lower object and hanging elements are made of or used for.",
+      "Whether the arrangement is for offerings, food preparation, or a different activity."
+    ]
+  },
+  "elapsed_seconds": 3.772
+}

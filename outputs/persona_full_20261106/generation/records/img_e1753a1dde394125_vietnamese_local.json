@@ -1,0 +1,177 @@
+{
+  "job_id": "img_e1753a1dde394125_vietnamese_local",
+  "stage": "generation",
+  "metadata": {
+    "image_key": "img_e1753a1dde394125",
+    "source_image_name": "1499_Engraving tools..png",
+    "persona_id": "vietnamese_local",
+    "image_sha256": "bdec0df246bd8e54648ae2fd4303dc685fe02db6968bfa1825ac64a636bf2fd0",
+    "prompt_version": "1909-hanoi-v2-ignore-image-text",
+    "image_text_policy": "ignore_all_caption_number_and_inscription_text_instruction_only"
+  },
+  "requested_model": "gpt-6-luna",
+  "client_request_id": "2ddbdf48-08c5-509f-bf04-bb0d37e732e1",
+  "request_body_sha256": "63c60097cb3c7d05681de55586ac982d6b6432636c4eb42d5781a42996c1e2c6",
+  "attempt": 1,
+  "created_at": "2026-11-06T08:28:26.680827+00:00",
+  "success": true,
+  "request_id": "req_9408b5e369a047938b0e1d65ae0cda2f",
+  "rate_limits": {
+    "x-ratelimit-limit-input-images": "50000",
+    "x-ratelimit-limit-requests": "10000",
+    "x-ratelimit-limit-tokens": "10000000",
+    "x-ratelimit-remaining-input-images": "49999",
+    "x-ratelimit-remaining-requests": "9999",
+    "x-ratelimit-remaining-tokens": "9999844",
+    "x-ratelimit-reset-input-images": "1ms",
+    "x-ratelimit-reset-requests": "6ms",
+    "x-ratelimit-reset-tokens": "0s"
+  },
+  "raw_response": {
+    "id": "resp_0bf7f853f0629960016aed8faace9087d1a64ba33612dd0833",
+    "object": "response",
+    "created_at": 1793953706,
+    "status": "completed",
+    "access_programs": null,
+    "background": false,
+    "billing": {
+      "payer": "openai"
+    },
+    "completed_at": 1793953710,
+    "error": null,
+    "frequency_penalty": 0.0,
+    "image": {
+      "context_compression": "disabled"
+    },
+    "incomplete_details": null,
+    "instructions": null,
+    "max_output_tokens": 3000,
+    "max_tool_calls": null,
+    "model": "gpt-6-luna",
+    "moderation": null,
+    "output": [
+      {
+        "id": "msg_0bf7f853f0629960016aed8fab625087d18f464bb4cf4a95e6",
+        "type": "message",
+        "status": "completed",
+        "content": [
+          {
+            "type": "output_text",
+            "annotations": [],
+            "logprobs": [],
+            "text": "{\"visible_description\":\"The drawing shows a long, narrow shaft rising from a broad, flat, roughly trapezoidal blade. The blade widens toward its lower edge, with slightly angled sides and a straight bottom edge.\",\"interpretation\":\"To a Hanoi resident, this form most readily suggests a simple hand tool for moving or working loose material: its long handle allows a person to stand while the broad blade scrapes, lifts, or levels. Such tools belong to ordinary household and working life, where people must manage earth, fuel, grain, or other bulk materials with practical implements. Yet the drawing gives no setting, material, or action, so I cannot confidently name the exact tool or say which task it serves. Its plain, economical shape is more important here than any decorative feature: it appears made for repeated labor. I would recognize the general usefulness of a handled blade, while leaving its particular trade or customary use open rather than claiming knowledge the picture does not provide.\",\"visible_evidence\":[\"A single long, straight handle.\",\"A broad blade attached at the handle’s lower end.\",\"The blade has a straight lower edge and angled sides.\",\"No person, setting, or material being worked is shown.\"],\"uncertainties\":[\"The precise tool and its local name cannot be identified from shape alone.\",\"The drawing does not establish what material it is made from or what task it performs.\",\"No particular trade, household use, or customary practice is shown.\"]}"
+          }
+        ],
+        "phase": "final_answer",
+        "role": "assistant"
+      }
+    ],
+    "parallel_tool_calls": true,
+    "presence_penalty": 0.0,
+    "previous_response_id": null,
+    "prompt_cache_key": null,
+    "prompt_cache_retention": "24h",
+    "reasoning": {
+      "context": "all_turns",
+      "effort": "low",
+      "mode": "standard",
+      "summary": null
+    },
+    "safety_identifier": null,
+    "service_tier": "default",
+    "store": false,
+    "temperature": 1.0,
+    "text": {
+      "format": {
+        "type": "json_schema",
+        "description": null,
+        "name": "historical_interpretation",
+        "schema": {
+          "type": "object",
+          "properties": {
+            "visible_description": {
+              "type": "string"
+            },
+            "interpretation": {
+              "type": "string"
+            },
+            "visible_evidence": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            },
+            "uncertainties": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            }
+          },
+          "required": [
+            "visible_description",
+            "interpretation",
+            "visible_evidence",
+            "uncertainties"
+          ],
+          "additionalProperties": false
+        },
+        "strict": true
+      },
+      "verbosity": "medium"
+    },
+    "tool_choice": "auto",
+    "tool_usage": {
+      "image_gen": {
+        "input_tokens": 0,
+        "input_tokens_details": {
+          "image_tokens": 0,
+          "text_tokens": 0
+        },
+        "output_tokens": 0,
+        "output_tokens_details": {
+          "image_tokens": 0,
+          "text_tokens": 0
+        },
+        "total_tokens": 0
+      },
+      "web_search": {
+        "num_requests": 0
+      }
+    },
+    "tools": [],
+    "top_logprobs": 0,
+    "top_p": 0.98,
+    "truncation": "disabled",
+    "usage": {
+      "input_tokens": 698,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0
+      },
+      "output_tokens": 301,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 999
+    },
+    "user": null,
+    "metadata": {}
+  },
+  "result": {
+    "visible_description": "The drawing shows a long, narrow shaft rising from a broad, flat, roughly trapezoidal blade. The blade widens toward its lower edge, with slightly angled sides and a straight bottom edge.",
+    "interpretation": "To a Hanoi resident, this form most readily suggests a simple hand tool for moving or working loose material: its long handle allows a person to stand while the broad blade scrapes, lifts, or levels. Such tools belong to ordinary household and working life, where people must manage earth, fuel, grain, or other bulk materials with practical implements. Yet the drawing gives no setting, material, or action, so I cannot confidently name the exact tool or say which task it serves. Its plain, economical shape is more important here than any decorative feature: it appears made for repeated labor. I would recognize the general usefulness of a handled blade, while leaving its particular trade or customary use open rather than claiming knowledge the picture does not provide.",
+    "visible_evidence": [
+      "A single long, straight handle.",
+      "A broad blade attached at the handle’s lower end.",
+      "The blade has a straight lower edge and angled sides.",
+      "No person, setting, or material being worked is shown."
+    ],
+    "uncertainties": [
+      "The precise tool and its local name cannot be identified from shape alone.",
+      "The drawing does not establish what material it is made from or what task it performs.",
+      "No particular trade, household use, or customary practice is shown."
+    ]
+  },
+  "elapsed_seconds": 3.778
+}

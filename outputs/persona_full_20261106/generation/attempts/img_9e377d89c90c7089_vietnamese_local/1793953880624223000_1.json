@@ -1,0 +1,177 @@
+{
+  "job_id": "img_9e377d89c90c7089_vietnamese_local",
+  "stage": "generation",
+  "metadata": {
+    "image_key": "img_9e377d89c90c7089",
+    "source_image_name": "3645_Cruet for condiments..png",
+    "persona_id": "vietnamese_local",
+    "image_sha256": "c11b6257c8ffec98d2de63e9f740c9f8f71f75e7f02a6014c32b77956ccd50f6",
+    "prompt_version": "1909-hanoi-v2-ignore-image-text",
+    "image_text_policy": "ignore_all_caption_number_and_inscription_text_instruction_only"
+  },
+  "requested_model": "gpt-6-luna",
+  "client_request_id": "ec3c45a6-8159-593d-8ebe-0fc2120eec29",
+  "request_body_sha256": "4b4d35d790b48bf6b22e006bb90ac43e2959b448a13f5cd4e9bf352e1eb6e3be",
+  "attempt": 1,
+  "created_at": "2026-11-06T08:31:20.624213+00:00",
+  "success": true,
+  "request_id": "req_2a435851c46e44dd92a32ba60cb13396",
+  "rate_limits": {
+    "x-ratelimit-limit-input-images": "50000",
+    "x-ratelimit-limit-requests": "10000",
+    "x-ratelimit-limit-tokens": "10000000",
+    "x-ratelimit-remaining-input-images": "49999",
+    "x-ratelimit-remaining-requests": "9999",
+    "x-ratelimit-remaining-tokens": "9999121",
+    "x-ratelimit-reset-input-images": "1ms",
+    "x-ratelimit-reset-requests": "6ms",
+    "x-ratelimit-reset-tokens": "5ms"
+  },
+  "raw_response": {
+    "id": "resp_0f57fc2f2abc56c6016aed9058c48c87d196bf6ef64c9b6cb5",
+    "object": "response",
+    "created_at": 1793953880,
+    "status": "completed",
+    "access_programs": null,
+    "background": false,
+    "billing": {
+      "payer": "openai"
+    },
+    "completed_at": 1793953884,
+    "error": null,
+    "frequency_penalty": 0.0,
+    "image": {
+      "context_compression": "disabled"
+    },
+    "incomplete_details": null,
+    "instructions": null,
+    "max_output_tokens": 3000,
+    "max_tool_calls": null,
+    "model": "gpt-6-luna",
+    "moderation": null,
+    "output": [
+      {
+        "id": "msg_0f57fc2f2abc56c6016aed9059413887d197e22092b810867e",
+        "type": "message",
+        "status": "completed",
+        "content": [
+          {
+            "type": "output_text",
+            "annotations": [],
+            "logprobs": [],
+            "text": "{\"visible_description\":\"The drawing shows a broad, rounded vessel with a narrow neck and open-looking rim. A thin line runs down its front to a small, layered, curved object near the bottom; a short curved projection rises from one side of the vessel.\",\"interpretation\":\"From the forms alone, this looks like a household vessel fitted with a long pipe or tube, with a small bowl-like part below. It may be an apparatus for drawing smoke through water, such as a water pipe used in a household or gathering, rather than an ordinary storage jar. Such equipment would belong among the familiar objects of daily sociability: people might take turns using it while talking or receiving visitors. Yet the drawing gives no person, setting, or clear indication of how the parts connect, so I would not claim a particular substance or custom with certainty. Its careful isolation on the page makes the object itself—not a scene of use—the subject, perhaps to show how a useful vessel is assembled or shaped.\",\"visible_evidence\":[\"A large vessel has a narrow neck and a wide body.\",\"A slender line descends along the vessel's front to a small layered form.\",\"A short curved piece projects from the vessel's left side.\",\"No person or surrounding setting is shown.\"],\"uncertainties\":[\"The exact function of the vessel and whether it is a water pipe are uncertain.\",\"The small lower form could be a bowl, support, or another component.\",\"The drawing does not establish what, if anything, was used with the apparatus or how it was operated.\"]}"
+          }
+        ],
+        "phase": "final_answer",
+        "role": "assistant"
+      }
+    ],
+    "parallel_tool_calls": true,
+    "presence_penalty": 0.0,
+    "previous_response_id": null,
+    "prompt_cache_key": null,
+    "prompt_cache_retention": "24h",
+    "reasoning": {
+      "context": "all_turns",
+      "effort": "low",
+      "mode": "standard",
+      "summary": null
+    },
+    "safety_identifier": null,
+    "service_tier": "default",
+    "store": false,
+    "temperature": 1.0,
+    "text": {
+      "format": {
+        "type": "json_schema",
+        "description": null,
+        "name": "historical_interpretation",
+        "schema": {
+          "type": "object",
+          "properties": {
+            "visible_description": {
+              "type": "string"
+            },
+            "interpretation": {
+              "type": "string"
+            },
+            "visible_evidence": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            },
+            "uncertainties": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            }
+          },
+          "required": [
+            "visible_description",
+            "interpretation",
+            "visible_evidence",
+            "uncertainties"
+          ],
+          "additionalProperties": false
+        },
+        "strict": true
+      },
+      "verbosity": "medium"
+    },
+    "tool_choice": "auto",
+    "tool_usage": {
+      "image_gen": {
+        "input_tokens": 0,
+        "input_tokens_details": {
+          "image_tokens": 0,
+          "text_tokens": 0
+        },
+        "output_tokens": 0,
+        "output_tokens_details": {
+          "image_tokens": 0,
+          "text_tokens": 0
+        },
+        "total_tokens": 0
+      },
+      "web_search": {
+        "num_requests": 0
+      }
+    },
+    "tools": [],
+    "top_logprobs": 0,
+    "top_p": 0.98,
+    "truncation": "disabled",
+    "usage": {
+      "input_tokens": 706,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0
+      },
+      "output_tokens": 320,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 1026
+    },
+    "user": null,
+    "metadata": {}
+  },
+  "result": {
+    "visible_description": "The drawing shows a broad, rounded vessel with a narrow neck and open-looking rim. A thin line runs down its front to a small, layered, curved object near the bottom; a short curved projection rises from one side of the vessel.",
+    "interpretation": "From the forms alone, this looks like a household vessel fitted with a long pipe or tube, with a small bowl-like part below. It may be an apparatus for drawing smoke through water, such as a water pipe used in a household or gathering, rather than an ordinary storage jar. Such equipment would belong among the familiar objects of daily sociability: people might take turns using it while talking or receiving visitors. Yet the drawing gives no person, setting, or clear indication of how the parts connect, so I would not claim a particular substance or custom with certainty. Its careful isolation on the page makes the object itself—not a scene of use—the subject, perhaps to show how a useful vessel is assembled or shaped.",
+    "visible_evidence": [
+      "A large vessel has a narrow neck and a wide body.",
+      "A slender line descends along the vessel's front to a small layered form.",
+      "A short curved piece projects from the vessel's left side.",
+      "No person or surrounding setting is shown."
+    ],
+    "uncertainties": [
+      "The exact function of the vessel and whether it is a water pipe are uncertain.",
+      "The small lower form could be a bowl, support, or another component.",
+      "The drawing does not establish what, if anything, was used with the apparatus or how it was operated."
+    ]
+  },
+  "elapsed_seconds": 3.755
+}

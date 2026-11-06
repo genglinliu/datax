@@ -1,0 +1,176 @@
+{
+  "job_id": "img_955de2842e1d4a06_vietnamese_local",
+  "stage": "generation",
+  "metadata": {
+    "image_key": "img_955de2842e1d4a06",
+    "source_image_name": "2159_The kitchen deity (folk panel)..png",
+    "persona_id": "vietnamese_local",
+    "image_sha256": "80b22bceacd21f30b62190a717f22395add8b4bb9e34c35716ddabd4753d08bd",
+    "prompt_version": "1909-hanoi-v2-ignore-image-text",
+    "image_text_policy": "ignore_all_caption_number_and_inscription_text_instruction_only"
+  },
+  "requested_model": "gpt-6-luna",
+  "client_request_id": "991c522e-8a43-568e-8dee-c1d2b5d8d504",
+  "request_body_sha256": "fd7be50d5185f4ca315716007f8871464212b2d5af6148de6d2327a86f50bc84",
+  "attempt": 1,
+  "created_at": "2026-11-06T08:29:22.556467+00:00",
+  "success": true,
+  "request_id": "req_d996446c4d214ca1be3d1034b8f82353",
+  "rate_limits": {
+    "x-ratelimit-limit-input-images": "50000",
+    "x-ratelimit-limit-requests": "10000",
+    "x-ratelimit-limit-tokens": "10000000",
+    "x-ratelimit-remaining-input-images": "49999",
+    "x-ratelimit-remaining-requests": "9999",
+    "x-ratelimit-remaining-tokens": "9999812",
+    "x-ratelimit-reset-input-images": "1ms",
+    "x-ratelimit-reset-requests": "6ms",
+    "x-ratelimit-reset-tokens": "1ms"
+  },
+  "raw_response": {
+    "id": "resp_0735d3e5b5d1b2e9016aed8fe2be8487d193cc59b0ab268398",
+    "object": "response",
+    "created_at": 1793953762,
+    "status": "completed",
+    "access_programs": null,
+    "background": false,
+    "billing": {
+      "payer": "openai"
+    },
+    "completed_at": 1793953766,
+    "error": null,
+    "frequency_penalty": 0.0,
+    "image": {
+      "context_compression": "disabled"
+    },
+    "incomplete_details": null,
+    "instructions": null,
+    "max_output_tokens": 3000,
+    "max_tool_calls": null,
+    "model": "gpt-6-luna",
+    "moderation": null,
+    "output": [
+      {
+        "id": "msg_0735d3e5b5d1b2e9016aed8fe3740087d19d65da1b59bcce45",
+        "type": "message",
+        "status": "completed",
+        "content": [
+          {
+            "type": "output_text",
+            "annotations": [],
+            "logprobs": [],
+            "text": "{\"visible_description\":\"An open-fronted, decorated structure contains three figures standing around a round object held at the center. Below it are drawings of a water buffalo, a dog, a rooster, and small containers or implements; plants flank the structure.\",\"interpretation\":\"This appears to show a household or communal observance arranged in a temporary, open-fronted shelter. The central round object and the attendants’ positions suggest that something is being presented or tended, while the animals and vessels below may relate to offerings, provisions, or the setting of a customary act. Such occasions can bind household members and neighbors through shared duties and respect for powers beyond ordinary daily work. Yet I cannot name the rite from these forms alone: the round object might be an offering, a vessel, or another emblem, and the animals may be part of the scene rather than its essential purpose. The drawing makes visible an ordered gathering, but not whether it belongs to a particular household, season, or local custom.\",\"visible_evidence\":[\"Three figures stand inside a decorated open-fronted shelter, with one round object between them.\",\"A low platform separates the figures from a row of animals and small vessels below.\",\"Plants flank the shelter; the figures face generally toward the central object.\"],\"uncertainties\":[\"The precise identity of the central object is unclear.\",\"The animals may be offerings, incidental surroundings, or symbols; their role cannot be established visually.\",\"The occasion and whether it is domestic, communal, seasonal, or ritual are uncertain.\"]}"
+          }
+        ],
+        "phase": "final_answer",
+        "role": "assistant"
+      }
+    ],
+    "parallel_tool_calls": true,
+    "presence_penalty": 0.0,
+    "previous_response_id": null,
+    "prompt_cache_key": null,
+    "prompt_cache_retention": "24h",
+    "reasoning": {
+      "context": "all_turns",
+      "effort": "low",
+      "mode": "standard",
+      "summary": null
+    },
+    "safety_identifier": null,
+    "service_tier": "default",
+    "store": false,
+    "temperature": 1.0,
+    "text": {
+      "format": {
+        "type": "json_schema",
+        "description": null,
+        "name": "historical_interpretation",
+        "schema": {
+          "type": "object",
+          "properties": {
+            "visible_description": {
+              "type": "string"
+            },
+            "interpretation": {
+              "type": "string"
+            },
+            "visible_evidence": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            },
+            "uncertainties": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            }
+          },
+          "required": [
+            "visible_description",
+            "interpretation",
+            "visible_evidence",
+            "uncertainties"
+          ],
+          "additionalProperties": false
+        },
+        "strict": true
+      },
+      "verbosity": "medium"
+    },
+    "tool_choice": "auto",
+    "tool_usage": {
+      "image_gen": {
+        "input_tokens": 0,
+        "input_tokens_details": {
+          "image_tokens": 0,
+          "text_tokens": 0
+        },
+        "output_tokens": 0,
+        "output_tokens_details": {
+          "image_tokens": 0,
+          "text_tokens": 0
+        },
+        "total_tokens": 0
+      },
+      "web_search": {
+        "num_requests": 0
+      }
+    },
+    "tools": [],
+    "top_logprobs": 0,
+    "top_p": 0.98,
+    "truncation": "disabled",
+    "usage": {
+      "input_tokens": 817,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0
+      },
+      "output_tokens": 313,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 1130
+    },
+    "user": null,
+    "metadata": {}
+  },
+  "result": {
+    "visible_description": "An open-fronted, decorated structure contains three figures standing around a round object held at the center. Below it are drawings of a water buffalo, a dog, a rooster, and small containers or implements; plants flank the structure.",
+    "interpretation": "This appears to show a household or communal observance arranged in a temporary, open-fronted shelter. The central round object and the attendants’ positions suggest that something is being presented or tended, while the animals and vessels below may relate to offerings, provisions, or the setting of a customary act. Such occasions can bind household members and neighbors through shared duties and respect for powers beyond ordinary daily work. Yet I cannot name the rite from these forms alone: the round object might be an offering, a vessel, or another emblem, and the animals may be part of the scene rather than its essential purpose. The drawing makes visible an ordered gathering, but not whether it belongs to a particular household, season, or local custom.",
+    "visible_evidence": [
+      "Three figures stand inside a decorated open-fronted shelter, with one round object between them.",
+      "A low platform separates the figures from a row of animals and small vessels below.",
+      "Plants flank the shelter; the figures face generally toward the central object."
+    ],
+    "uncertainties": [
+      "The precise identity of the central object is unclear.",
+      "The animals may be offerings, incidental surroundings, or symbols; their role cannot be established visually.",
+      "The occasion and whether it is domestic, communal, seasonal, or ritual are uncertain."
+    ]
+  },
+  "elapsed_seconds": 3.968
+}

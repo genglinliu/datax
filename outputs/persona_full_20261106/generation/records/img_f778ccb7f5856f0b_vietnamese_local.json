@@ -1,0 +1,177 @@
+{
+  "job_id": "img_f778ccb7f5856f0b_vietnamese_local",
+  "stage": "generation",
+  "metadata": {
+    "image_key": "img_f778ccb7f5856f0b",
+    "source_image_name": "938_Folk prints..png",
+    "persona_id": "vietnamese_local",
+    "image_sha256": "54d8123a1e69fdd81a853d137da49ae2d2c157a87fac6790baf950e317aa8b2d",
+    "prompt_version": "1909-hanoi-v2-ignore-image-text",
+    "image_text_policy": "ignore_all_caption_number_and_inscription_text_instruction_only"
+  },
+  "requested_model": "gpt-6-luna",
+  "client_request_id": "14027902-16a4-5eb9-a823-91a2c244ed92",
+  "request_body_sha256": "a501a6ec162276ad12b7d4d445612ae5c3b8a9ae7697feb9a909cff0f8e8f924",
+  "attempt": 1,
+  "created_at": "2026-11-06T08:27:30.676321+00:00",
+  "success": true,
+  "request_id": "req_2619777d42134d3cb1f597608b55f33b",
+  "rate_limits": {
+    "x-ratelimit-limit-input-images": "50000",
+    "x-ratelimit-limit-requests": "10000",
+    "x-ratelimit-limit-tokens": "10000000",
+    "x-ratelimit-remaining-input-images": "49999",
+    "x-ratelimit-remaining-requests": "9997",
+    "x-ratelimit-remaining-tokens": "9999746",
+    "x-ratelimit-reset-input-images": "1ms",
+    "x-ratelimit-reset-requests": "15ms",
+    "x-ratelimit-reset-tokens": "1ms"
+  },
+  "raw_response": {
+    "id": "resp_00330866e4d1268d016aed8f72e24087d195ce97a5fe133f42",
+    "object": "response",
+    "created_at": 1793953650,
+    "status": "completed",
+    "access_programs": null,
+    "background": false,
+    "billing": {
+      "payer": "openai"
+    },
+    "completed_at": 1793953655,
+    "error": null,
+    "frequency_penalty": 0.0,
+    "image": {
+      "context_compression": "disabled"
+    },
+    "incomplete_details": null,
+    "instructions": null,
+    "max_output_tokens": 3000,
+    "max_tool_calls": null,
+    "model": "gpt-6-luna",
+    "moderation": null,
+    "output": [
+      {
+        "id": "msg_00330866e4d1268d016aed8f73890487d1b702088e33b47637",
+        "type": "message",
+        "status": "completed",
+        "content": [
+          {
+            "type": "output_text",
+            "annotations": [],
+            "logprobs": [],
+            "text": "{\"visible_description\":\"The drawing shows several separate figures: one stands beside a small roofed structure, another kneels while handling a long object, and a third stands with one hand raised. At the bottom, a crouching figure holds small objects in both hands, while a reclining figure reaches outward beside a plant-like form.\",\"interpretation\":\"From what I know of Hanoi’s streets and households, this looks like a set of small scenes rather than one continuous event. The roofed structure and the standing figure beside it may suggest a shrine or other place where people make offerings; the kneeling person and the figures holding objects could be engaged in acts of devotion, performance, or a customary service. Such practices matter because households and neighbors rely on rites and skilled attendants to mark occasions and seek well-being. Yet the poses and objects alone do not let me name a particular rite, trade, or story with confidence. The drawing may gather examples of different actions for someone learning to recognize them, rather than record a single encounter. I would ask someone familiar with the particular custom before deciding what each figure is doing.\",\"visible_evidence\":[\"A small, elevated structure has a layered, upturned roof and a brick-like base.\",\"One figure stands beside the structure with an arm raised; another kneels and holds a long object.\",\"A lower figure crouches with a small object in each hand.\",\"A reclining figure reaches toward a plant-like shape.\"],\"uncertainties\":[\"Whether the roofed structure is a shrine, another kind of building, or a representation of something else.\",\"Whether the figures are performing a rite, a trade, a performance, or unrelated actions grouped together.\",\"The identities and social roles of the figures, and the significance of the objects they hold.\"]}"
+          }
+        ],
+        "phase": "final_answer",
+        "role": "assistant"
+      }
+    ],
+    "parallel_tool_calls": true,
+    "presence_penalty": 0.0,
+    "previous_response_id": null,
+    "prompt_cache_key": null,
+    "prompt_cache_retention": "24h",
+    "reasoning": {
+      "context": "all_turns",
+      "effort": "low",
+      "mode": "standard",
+      "summary": null
+    },
+    "safety_identifier": null,
+    "service_tier": "default",
+    "store": false,
+    "temperature": 1.0,
+    "text": {
+      "format": {
+        "type": "json_schema",
+        "description": null,
+        "name": "historical_interpretation",
+        "schema": {
+          "type": "object",
+          "properties": {
+            "visible_description": {
+              "type": "string"
+            },
+            "interpretation": {
+              "type": "string"
+            },
+            "visible_evidence": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            },
+            "uncertainties": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            }
+          },
+          "required": [
+            "visible_description",
+            "interpretation",
+            "visible_evidence",
+            "uncertainties"
+          ],
+          "additionalProperties": false
+        },
+        "strict": true
+      },
+      "verbosity": "medium"
+    },
+    "tool_choice": "auto",
+    "tool_usage": {
+      "image_gen": {
+        "input_tokens": 0,
+        "input_tokens_details": {
+          "image_tokens": 0,
+          "text_tokens": 0
+        },
+        "output_tokens": 0,
+        "output_tokens_details": {
+          "image_tokens": 0,
+          "text_tokens": 0
+        },
+        "total_tokens": 0
+      },
+      "web_search": {
+        "num_requests": 0
+      }
+    },
+    "tools": [],
+    "top_logprobs": 0,
+    "top_p": 0.98,
+    "truncation": "disabled",
+    "usage": {
+      "input_tokens": 917,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0
+      },
+      "output_tokens": 363,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 1280
+    },
+    "user": null,
+    "metadata": {}
+  },
+  "result": {
+    "visible_description": "The drawing shows several separate figures: one stands beside a small roofed structure, another kneels while handling a long object, and a third stands with one hand raised. At the bottom, a crouching figure holds small objects in both hands, while a reclining figure reaches outward beside a plant-like form.",
+    "interpretation": "From what I know of Hanoi’s streets and households, this looks like a set of small scenes rather than one continuous event. The roofed structure and the standing figure beside it may suggest a shrine or other place where people make offerings; the kneeling person and the figures holding objects could be engaged in acts of devotion, performance, or a customary service. Such practices matter because households and neighbors rely on rites and skilled attendants to mark occasions and seek well-being. Yet the poses and objects alone do not let me name a particular rite, trade, or story with confidence. The drawing may gather examples of different actions for someone learning to recognize them, rather than record a single encounter. I would ask someone familiar with the particular custom before deciding what each figure is doing.",
+    "visible_evidence": [
+      "A small, elevated structure has a layered, upturned roof and a brick-like base.",
+      "One figure stands beside the structure with an arm raised; another kneels and holds a long object.",
+      "A lower figure crouches with a small object in each hand.",
+      "A reclining figure reaches toward a plant-like shape."
+    ],
+    "uncertainties": [
+      "Whether the roofed structure is a shrine, another kind of building, or a representation of something else.",
+      "Whether the figures are performing a rite, a trade, a performance, or unrelated actions grouped together.",
+      "The identities and social roles of the figures, and the significance of the objects they hold."
+    ]
+  },
+  "elapsed_seconds": 4.631
+}

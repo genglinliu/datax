@@ -1,0 +1,177 @@
+{
+  "job_id": "img_db53937dca98f406_vietnamese_local",
+  "stage": "generation",
+  "metadata": {
+    "image_key": "img_db53937dca98f406",
+    "source_image_name": "3455_Decoration of a pediment..png",
+    "persona_id": "vietnamese_local",
+    "image_sha256": "b5edd59acc210113e016e72b5a9bb315a3da25b4a11784f4c91b0e371dfd0d1e",
+    "prompt_version": "1909-hanoi-v2-ignore-image-text",
+    "image_text_policy": "ignore_all_caption_number_and_inscription_text_instruction_only"
+  },
+  "requested_model": "gpt-6-luna",
+  "client_request_id": "d4a60d83-f2fa-5bce-a880-188deb667372",
+  "request_body_sha256": "2e790948b08aab30c6a38c4471cdbf1a63e968b76e018be15b32392efce6deae",
+  "attempt": 1,
+  "created_at": "2026-11-06T08:31:04.691679+00:00",
+  "success": true,
+  "request_id": "req_530e7aa047aa47fe8520cfd0801ef7da",
+  "rate_limits": {
+    "x-ratelimit-limit-input-images": "50000",
+    "x-ratelimit-limit-requests": "10000",
+    "x-ratelimit-limit-tokens": "10000000",
+    "x-ratelimit-remaining-input-images": "49999",
+    "x-ratelimit-remaining-requests": "9999",
+    "x-ratelimit-remaining-tokens": "9999741",
+    "x-ratelimit-reset-input-images": "1ms",
+    "x-ratelimit-reset-requests": "6ms",
+    "x-ratelimit-reset-tokens": "1ms"
+  },
+  "raw_response": {
+    "id": "resp_0731f194bfd9d9ae016aed9048e50c87d18abf7d1a9ced69f3",
+    "object": "response",
+    "created_at": 1793953864,
+    "status": "completed",
+    "access_programs": null,
+    "background": false,
+    "billing": {
+      "payer": "openai"
+    },
+    "completed_at": 1793953869,
+    "error": null,
+    "frequency_penalty": 0.0,
+    "image": {
+      "context_compression": "disabled"
+    },
+    "incomplete_details": null,
+    "instructions": null,
+    "max_output_tokens": 3000,
+    "max_tool_calls": null,
+    "model": "gpt-6-luna",
+    "moderation": null,
+    "output": [
+      {
+        "id": "msg_0731f194bfd9d9ae016aed9049cb4087d1825d464f9fabab33",
+        "type": "message",
+        "status": "completed",
+        "content": [
+          {
+            "type": "output_text",
+            "annotations": [],
+            "logprobs": [],
+            "text": "{\"visible_description\":\"The drawing shows a broad, upright rectangular structure with a layered, scalloped roof and a narrow band of ornament beneath it. The ornament includes paired animal-like figures, floral forms, and a central circular design; below are several tall, plain panels divided by vertical framing.\",\"interpretation\":\"To my eye this is likely the front of a household shrine or small temple structure, rather than an ordinary chest: the roof-like upper part and the carefully arranged animal and flower ornament suggest a place made to honor a spirit or revered presence. Such fittings belong to the ordered life of a household, where offerings and remembrance have their proper place; they are not merely decoration. Yet the drawing gives no figure, offering, or action to settle whether this is used for household worship, a public shrine, or another purpose. The upright lower panels might be doors or closed compartments, but their use cannot be seen. I would therefore understand it as a devotional furnishing or façade, while leaving its precise setting and the meaning of its motifs open.\",\"visible_evidence\":[\"Layered, scalloped roof-like top above the main rectangular body.\",\"Symmetrical animal-like figures and floral ornament in the upper band.\",\"Tall lower panels divided by narrow vertical framing.\",\"No people, offerings, or visible activity around the structure.\"],\"uncertainties\":[\"Whether this is a household shrine, a temple façade, a cabinet, or another structure.\",\"Whether the lower panels are doors, shutters, or fixed panels.\",\"The identities and specific significance of the animal and circular motifs.\"]}"
+          }
+        ],
+        "phase": "final_answer",
+        "role": "assistant"
+      }
+    ],
+    "parallel_tool_calls": true,
+    "presence_penalty": 0.0,
+    "previous_response_id": null,
+    "prompt_cache_key": null,
+    "prompt_cache_retention": "24h",
+    "reasoning": {
+      "context": "all_turns",
+      "effort": "low",
+      "mode": "standard",
+      "summary": null
+    },
+    "safety_identifier": null,
+    "service_tier": "default",
+    "store": false,
+    "temperature": 1.0,
+    "text": {
+      "format": {
+        "type": "json_schema",
+        "description": null,
+        "name": "historical_interpretation",
+        "schema": {
+          "type": "object",
+          "properties": {
+            "visible_description": {
+              "type": "string"
+            },
+            "interpretation": {
+              "type": "string"
+            },
+            "visible_evidence": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            },
+            "uncertainties": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            }
+          },
+          "required": [
+            "visible_description",
+            "interpretation",
+            "visible_evidence",
+            "uncertainties"
+          ],
+          "additionalProperties": false
+        },
+        "strict": true
+      },
+      "verbosity": "medium"
+    },
+    "tool_choice": "auto",
+    "tool_usage": {
+      "image_gen": {
+        "input_tokens": 0,
+        "input_tokens_details": {
+          "image_tokens": 0,
+          "text_tokens": 0
+        },
+        "output_tokens": 0,
+        "output_tokens_details": {
+          "image_tokens": 0,
+          "text_tokens": 0
+        },
+        "total_tokens": 0
+      },
+      "web_search": {
+        "num_requests": 0
+      }
+    },
+    "tools": [],
+    "top_logprobs": 0,
+    "top_p": 0.98,
+    "truncation": "disabled",
+    "usage": {
+      "input_tokens": 1202,
+      "input_tokens_details": {
+        "cache_write_tokens": 1199,
+        "cached_tokens": 0
+      },
+      "output_tokens": 320,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 1522
+    },
+    "user": null,
+    "metadata": {}
+  },
+  "result": {
+    "visible_description": "The drawing shows a broad, upright rectangular structure with a layered, scalloped roof and a narrow band of ornament beneath it. The ornament includes paired animal-like figures, floral forms, and a central circular design; below are several tall, plain panels divided by vertical framing.",
+    "interpretation": "To my eye this is likely the front of a household shrine or small temple structure, rather than an ordinary chest: the roof-like upper part and the carefully arranged animal and flower ornament suggest a place made to honor a spirit or revered presence. Such fittings belong to the ordered life of a household, where offerings and remembrance have their proper place; they are not merely decoration. Yet the drawing gives no figure, offering, or action to settle whether this is used for household worship, a public shrine, or another purpose. The upright lower panels might be doors or closed compartments, but their use cannot be seen. I would therefore understand it as a devotional furnishing or façade, while leaving its precise setting and the meaning of its motifs open.",
+    "visible_evidence": [
+      "Layered, scalloped roof-like top above the main rectangular body.",
+      "Symmetrical animal-like figures and floral ornament in the upper band.",
+      "Tall lower panels divided by narrow vertical framing.",
+      "No people, offerings, or visible activity around the structure."
+    ],
+    "uncertainties": [
+      "Whether this is a household shrine, a temple façade, a cabinet, or another structure.",
+      "Whether the lower panels are doors, shutters, or fixed panels.",
+      "The identities and specific significance of the animal and circular motifs."
+    ]
+  },
+  "elapsed_seconds": 4.949
+}

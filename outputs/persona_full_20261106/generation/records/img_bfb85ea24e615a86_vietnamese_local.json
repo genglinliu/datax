@@ -1,0 +1,178 @@
+{
+  "job_id": "img_bfb85ea24e615a86_vietnamese_local",
+  "stage": "generation",
+  "metadata": {
+    "image_key": "img_bfb85ea24e615a86",
+    "source_image_name": "3685_Stomping rice..png",
+    "persona_id": "vietnamese_local",
+    "image_sha256": "b9afdaac14ba519445490afa5ceab8dba3a6e0f5c901255120f18b2505fa2951",
+    "prompt_version": "1909-hanoi-v2-ignore-image-text",
+    "image_text_policy": "ignore_all_caption_number_and_inscription_text_instruction_only"
+  },
+  "requested_model": "gpt-6-luna",
+  "client_request_id": "f58e1456-9033-599e-8f00-8bf12d12226b",
+  "request_body_sha256": "852875c1f7c4b6c3c7619904bad0df73cc7245751cb200c69e5203598e242ee8",
+  "attempt": 1,
+  "created_at": "2026-11-06T08:31:24.003062+00:00",
+  "success": true,
+  "request_id": "req_62cf097c758341e7bc2556e49e4ff56c",
+  "rate_limits": {
+    "x-ratelimit-limit-input-images": "50000",
+    "x-ratelimit-limit-requests": "10000",
+    "x-ratelimit-limit-tokens": "10000000",
+    "x-ratelimit-remaining-input-images": "49999",
+    "x-ratelimit-remaining-requests": "9999",
+    "x-ratelimit-remaining-tokens": "9999822",
+    "x-ratelimit-reset-input-images": "1ms",
+    "x-ratelimit-reset-requests": "6ms",
+    "x-ratelimit-reset-tokens": "1ms"
+  },
+  "raw_response": {
+    "id": "resp_043b97739c6ac12a016aed905c300087d1b4c08fbeabab0f6e",
+    "object": "response",
+    "created_at": 1793953884,
+    "status": "completed",
+    "access_programs": null,
+    "background": false,
+    "billing": {
+      "payer": "openai"
+    },
+    "completed_at": 1793953887,
+    "error": null,
+    "frequency_penalty": 0.0,
+    "image": {
+      "context_compression": "disabled"
+    },
+    "incomplete_details": null,
+    "instructions": null,
+    "max_output_tokens": 3000,
+    "max_tool_calls": null,
+    "model": "gpt-6-luna",
+    "moderation": null,
+    "output": [
+      {
+        "id": "msg_043b97739c6ac12a016aed905cc07887d197b0e669da6b315d",
+        "type": "message",
+        "status": "completed",
+        "content": [
+          {
+            "type": "output_text",
+            "annotations": [],
+            "logprobs": [],
+            "text": "{\"visible_description\":\"A standing figure wears a broad, ribbed conical hat that obscures the face, a loose wrap jacket, and layered garments reaching to the knees. One hand holds a thin, long implement angled toward the ground; the figure stands amid rows of short marks on the ground.\",\"interpretation\":\"This appears to show someone working in a cultivated field, perhaps tending or marking the ground with a slender hand tool. The rows of repeated marks suggest planted or worked soil, while the practical clothing and wide hat suit outdoor labor and protection from sun. Such work belongs to the ordinary livelihood on which households in and around Hanoi depend, though a single drawing cannot tell whether this person is sowing, weeding, or doing another task. I would regard it as a depiction of useful, skilled labor rather than a ceremonial scene. The loose clothes and covered face do not establish the worker’s gender or standing; the image gives us a posture and a task-like setting, not the person’s identity.\",\"visible_evidence\":[\"Broad ribbed hat shades and hides the face.\",\"Loose jacket and layered knee-length garments.\",\"A thin implement is held and angled toward the ground.\",\"Repeated short marks cover the ground around the figure.\"],\"uncertainties\":[\"The implement is too indistinct to identify precisely.\",\"The ground marks may represent crops, furrows, or another pattern of worked land.\",\"The specific farming task is not clear.\",\"The figure’s gender and social rank cannot be determined from the clothing.\"]}"
+          }
+        ],
+        "phase": "final_answer",
+        "role": "assistant"
+      }
+    ],
+    "parallel_tool_calls": true,
+    "presence_penalty": 0.0,
+    "previous_response_id": null,
+    "prompt_cache_key": null,
+    "prompt_cache_retention": "24h",
+    "reasoning": {
+      "context": "all_turns",
+      "effort": "low",
+      "mode": "standard",
+      "summary": null
+    },
+    "safety_identifier": null,
+    "service_tier": "default",
+    "store": false,
+    "temperature": 1.0,
+    "text": {
+      "format": {
+        "type": "json_schema",
+        "description": null,
+        "name": "historical_interpretation",
+        "schema": {
+          "type": "object",
+          "properties": {
+            "visible_description": {
+              "type": "string"
+            },
+            "interpretation": {
+              "type": "string"
+            },
+            "visible_evidence": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            },
+            "uncertainties": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            }
+          },
+          "required": [
+            "visible_description",
+            "interpretation",
+            "visible_evidence",
+            "uncertainties"
+          ],
+          "additionalProperties": false
+        },
+        "strict": true
+      },
+      "verbosity": "medium"
+    },
+    "tool_choice": "auto",
+    "tool_usage": {
+      "image_gen": {
+        "input_tokens": 0,
+        "input_tokens_details": {
+          "image_tokens": 0,
+          "text_tokens": 0
+        },
+        "output_tokens": 0,
+        "output_tokens_details": {
+          "image_tokens": 0,
+          "text_tokens": 0
+        },
+        "total_tokens": 0
+      },
+      "web_search": {
+        "num_requests": 0
+      }
+    },
+    "tools": [],
+    "top_logprobs": 0,
+    "top_p": 0.98,
+    "truncation": "disabled",
+    "usage": {
+      "input_tokens": 773,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0
+      },
+      "output_tokens": 311,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 1084
+    },
+    "user": null,
+    "metadata": {}
+  },
+  "result": {
+    "visible_description": "A standing figure wears a broad, ribbed conical hat that obscures the face, a loose wrap jacket, and layered garments reaching to the knees. One hand holds a thin, long implement angled toward the ground; the figure stands amid rows of short marks on the ground.",
+    "interpretation": "This appears to show someone working in a cultivated field, perhaps tending or marking the ground with a slender hand tool. The rows of repeated marks suggest planted or worked soil, while the practical clothing and wide hat suit outdoor labor and protection from sun. Such work belongs to the ordinary livelihood on which households in and around Hanoi depend, though a single drawing cannot tell whether this person is sowing, weeding, or doing another task. I would regard it as a depiction of useful, skilled labor rather than a ceremonial scene. The loose clothes and covered face do not establish the worker’s gender or standing; the image gives us a posture and a task-like setting, not the person’s identity.",
+    "visible_evidence": [
+      "Broad ribbed hat shades and hides the face.",
+      "Loose jacket and layered knee-length garments.",
+      "A thin implement is held and angled toward the ground.",
+      "Repeated short marks cover the ground around the figure."
+    ],
+    "uncertainties": [
+      "The implement is too indistinct to identify precisely.",
+      "The ground marks may represent crops, furrows, or another pattern of worked land.",
+      "The specific farming task is not clear.",
+      "The figure’s gender and social rank cannot be determined from the clothing."
+    ]
+  },
+  "elapsed_seconds": 3.395
+}

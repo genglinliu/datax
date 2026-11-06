@@ -1,0 +1,177 @@
+{
+  "job_id": "img_d551d72e4b412ea9_french_colonial",
+  "stage": "generation",
+  "metadata": {
+    "image_key": "img_d551d72e4b412ea9",
+    "source_image_name": "2081_An official order..png",
+    "persona_id": "french_colonial",
+    "image_sha256": "be32960ce9fcba60839bbb27e40f996d70afc37ddc69ee6ec81b42b83b18bb12",
+    "prompt_version": "1909-hanoi-v2-ignore-image-text",
+    "image_text_policy": "ignore_all_caption_number_and_inscription_text_instruction_only"
+  },
+  "requested_model": "gpt-6-luna",
+  "client_request_id": "e2f01fb0-661f-5860-880d-92c3ebc20675",
+  "request_body_sha256": "d800e49a3468b35fb2d68766b85ce43a9e3d48b5028f8911da58584dce2f990b",
+  "attempt": 1,
+  "created_at": "2026-11-06T08:29:18.749512+00:00",
+  "success": true,
+  "request_id": "req_7f3fe7ba8261452387115c627a1baffe",
+  "rate_limits": {
+    "x-ratelimit-limit-input-images": "50000",
+    "x-ratelimit-limit-requests": "10000",
+    "x-ratelimit-limit-tokens": "10000000",
+    "x-ratelimit-remaining-input-images": "49999",
+    "x-ratelimit-remaining-requests": "9999",
+    "x-ratelimit-remaining-tokens": "9999781",
+    "x-ratelimit-reset-input-images": "1ms",
+    "x-ratelimit-reset-requests": "6ms",
+    "x-ratelimit-reset-tokens": "1ms"
+  },
+  "raw_response": {
+    "id": "resp_04cb78d731b698b4016aed8fdef04087d19aaa13b353766ae2",
+    "object": "response",
+    "created_at": 1793953758,
+    "status": "completed",
+    "access_programs": null,
+    "background": false,
+    "billing": {
+      "payer": "openai"
+    },
+    "completed_at": 1793953763,
+    "error": null,
+    "frequency_penalty": 0.0,
+    "image": {
+      "context_compression": "disabled"
+    },
+    "incomplete_details": null,
+    "instructions": null,
+    "max_output_tokens": 3000,
+    "max_tool_calls": null,
+    "model": "gpt-6-luna",
+    "moderation": null,
+    "output": [
+      {
+        "id": "msg_04cb78d731b698b4016aed8fdffb5887d1abd99d158830fc7c",
+        "type": "message",
+        "status": "completed",
+        "content": [
+          {
+            "type": "output_text",
+            "annotations": [],
+            "logprobs": [],
+            "text": "{\"visible_description\":\"A bearded man in a cap and loose garments stands facing forward, holding a small framed object upright in one hand. A much larger version of a similar framed object appears above him, while his other hand gathers a length of cloth at his waist.\",\"interpretation\":\"The figure appears to be displaying or carrying a small framed token or sign, with the enlarged matching form above suggesting that the object itself is the subject of the scene. Such a presentation may represent a person associated with a recognized token, badge, or other portable emblem, perhaps in a public or ceremonial setting. The loose clothing, tied waist and gathered cloth are plainly rendered, but do not establish the man’s occupation, gender with certainty, or rank. In the material record I seek to assemble in Hanoi, this sort of image is valuable because it preserves the shape and manner of holding an object that might otherwise be described only in words. Yet the drawing alone does not show how the object was made, who issued it, or whether its use was official, commercial, or customary.\",\"visible_evidence\":[\"The standing figure holds a small framed object at shoulder height.\",\"A larger framed object of similar outline is shown above the figure.\",\"The figure wears loose clothing tied at the waist and holds gathered fabric.\",\"The man has facial hair and wears a close-fitting cap.\"],\"uncertainties\":[\"The depicted object’s function and material are not identifiable from its form alone.\",\"It is uncertain whether the figure is demonstrating the object, carrying it in ordinary use, or taking part in a formal occasion.\",\"The figure’s occupation, social rank, and gender cannot be established securely from the drawing.\"]}"
+          }
+        ],
+        "phase": "final_answer",
+        "role": "assistant"
+      }
+    ],
+    "parallel_tool_calls": true,
+    "presence_penalty": 0.0,
+    "previous_response_id": null,
+    "prompt_cache_key": null,
+    "prompt_cache_retention": "24h",
+    "reasoning": {
+      "context": "all_turns",
+      "effort": "low",
+      "mode": "standard",
+      "summary": null
+    },
+    "safety_identifier": null,
+    "service_tier": "default",
+    "store": false,
+    "temperature": 1.0,
+    "text": {
+      "format": {
+        "type": "json_schema",
+        "description": null,
+        "name": "historical_interpretation",
+        "schema": {
+          "type": "object",
+          "properties": {
+            "visible_description": {
+              "type": "string"
+            },
+            "interpretation": {
+              "type": "string"
+            },
+            "visible_evidence": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            },
+            "uncertainties": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            }
+          },
+          "required": [
+            "visible_description",
+            "interpretation",
+            "visible_evidence",
+            "uncertainties"
+          ],
+          "additionalProperties": false
+        },
+        "strict": true
+      },
+      "verbosity": "medium"
+    },
+    "tool_choice": "auto",
+    "tool_usage": {
+      "image_gen": {
+        "input_tokens": 0,
+        "input_tokens_details": {
+          "image_tokens": 0,
+          "text_tokens": 0
+        },
+        "output_tokens": 0,
+        "output_tokens_details": {
+          "image_tokens": 0,
+          "text_tokens": 0
+        },
+        "total_tokens": 0
+      },
+      "web_search": {
+        "num_requests": 0
+      }
+    },
+    "tools": [],
+    "top_logprobs": 0,
+    "top_p": 0.98,
+    "truncation": "disabled",
+    "usage": {
+      "input_tokens": 804,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0
+      },
+      "output_tokens": 344,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 1148
+    },
+    "user": null,
+    "metadata": {}
+  },
+  "result": {
+    "visible_description": "A bearded man in a cap and loose garments stands facing forward, holding a small framed object upright in one hand. A much larger version of a similar framed object appears above him, while his other hand gathers a length of cloth at his waist.",
+    "interpretation": "The figure appears to be displaying or carrying a small framed token or sign, with the enlarged matching form above suggesting that the object itself is the subject of the scene. Such a presentation may represent a person associated with a recognized token, badge, or other portable emblem, perhaps in a public or ceremonial setting. The loose clothing, tied waist and gathered cloth are plainly rendered, but do not establish the man’s occupation, gender with certainty, or rank. In the material record I seek to assemble in Hanoi, this sort of image is valuable because it preserves the shape and manner of holding an object that might otherwise be described only in words. Yet the drawing alone does not show how the object was made, who issued it, or whether its use was official, commercial, or customary.",
+    "visible_evidence": [
+      "The standing figure holds a small framed object at shoulder height.",
+      "A larger framed object of similar outline is shown above the figure.",
+      "The figure wears loose clothing tied at the waist and holds gathered fabric.",
+      "The man has facial hair and wears a close-fitting cap."
+    ],
+    "uncertainties": [
+      "The depicted object’s function and material are not identifiable from its form alone.",
+      "It is uncertain whether the figure is demonstrating the object, carrying it in ordinary use, or taking part in a formal occasion.",
+      "The figure’s occupation, social rank, and gender cannot be established securely from the drawing."
+    ]
+  },
+  "elapsed_seconds": 4.975
+}

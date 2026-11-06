@@ -1,0 +1,178 @@
+{
+  "job_id": "img_9a639dbee028e3a7_vietnamese_local",
+  "stage": "generation",
+  "metadata": {
+    "image_key": "img_9a639dbee028e3a7",
+    "source_image_name": "2327_A woman selling silk and tea..png",
+    "persona_id": "vietnamese_local",
+    "image_sha256": "eec756fb9b2d1b1bf3a9d7bab59ab24f94fb2546fe2da7f2eb3b820ab6c84e58",
+    "prompt_version": "1909-hanoi-v2-ignore-image-text",
+    "image_text_policy": "ignore_all_caption_number_and_inscription_text_instruction_only"
+  },
+  "requested_model": "gpt-6-luna",
+  "client_request_id": "9bcdc139-bcec-57ca-96fd-fc61815570b4",
+  "request_body_sha256": "8a54db3653118cd5b4eff44c399a3dc8323e5a2eda13e671b2f37a2990bf132b",
+  "attempt": 1,
+  "created_at": "2026-11-06T08:29:35.645566+00:00",
+  "success": true,
+  "request_id": "req_b681ccf92fc542c6829c9a574ac0a370",
+  "rate_limits": {
+    "x-ratelimit-limit-input-images": "50000",
+    "x-ratelimit-limit-requests": "10000",
+    "x-ratelimit-limit-tokens": "10000000",
+    "x-ratelimit-remaining-input-images": "49999",
+    "x-ratelimit-remaining-requests": "9999",
+    "x-ratelimit-remaining-tokens": "9999817",
+    "x-ratelimit-reset-input-images": "1ms",
+    "x-ratelimit-reset-requests": "6ms",
+    "x-ratelimit-reset-tokens": "1ms"
+  },
+  "raw_response": {
+    "id": "resp_0122bb32b8c2b883016aed8fefd32487d1a3a6c95ed6540d61",
+    "object": "response",
+    "created_at": 1793953775,
+    "status": "completed",
+    "access_programs": null,
+    "background": false,
+    "billing": {
+      "payer": "openai"
+    },
+    "completed_at": 1793953781,
+    "error": null,
+    "frequency_penalty": 0.0,
+    "image": {
+      "context_compression": "disabled"
+    },
+    "incomplete_details": null,
+    "instructions": null,
+    "max_output_tokens": 3000,
+    "max_tool_calls": null,
+    "model": "gpt-6-luna",
+    "moderation": null,
+    "output": [
+      {
+        "id": "msg_0122bb32b8c2b883016aed8ff0785487d1835d2178c9125c3c",
+        "type": "message",
+        "status": "completed",
+        "content": [
+          {
+            "type": "output_text",
+            "annotations": [],
+            "logprobs": [],
+            "text": "{\"visible_description\":\"A seated person is shown beside a large rounded vessel with a fitted lid, while several smaller containers stand on shelves behind. Cloths hang from a line overhead, and a low work surface, boxes, and other household objects fill the space.\",\"interpretation\":\"This appears to be a person at work in a small shop or household workspace, tending or examining a large storage vessel. The smaller jars on the shelf and the covered vessel suggest goods kept in reserve or prepared for use, while the hanging cloth and packed furnishings make the setting feel practical rather than ceremonial. From what I know of Hanoi’s daily life, such vessels and jars could serve many trades and domestic needs; the drawing alone does not settle which one. The seated figure holds a small object near the face, perhaps inspecting it or using it, but its purpose is unclear. The scene matters as a record of ordinary labor and the close arrangement of tools and wares in a working interior, not as proof of a particular craft.\",\"visible_evidence\":[\"A person sits beside a large lidded vessel.\",\"Several small containers are arranged on shelves.\",\"Cloth hangs overhead, with boxes and a work surface nearby.\",\"The figure holds a small object near the face.\"],\"uncertainties\":[\"The trade or specific activity is not identifiable from the visible forms alone.\",\"The large vessel’s contents and intended use are unclear.\",\"The small object held by the figure cannot be identified confidently.\",\"The figure’s gender and social rank are uncertain.\"]}"
+          }
+        ],
+        "phase": "final_answer",
+        "role": "assistant"
+      }
+    ],
+    "parallel_tool_calls": true,
+    "presence_penalty": 0.0,
+    "previous_response_id": null,
+    "prompt_cache_key": null,
+    "prompt_cache_retention": "24h",
+    "reasoning": {
+      "context": "all_turns",
+      "effort": "low",
+      "mode": "standard",
+      "summary": null
+    },
+    "safety_identifier": null,
+    "service_tier": "default",
+    "store": false,
+    "temperature": 1.0,
+    "text": {
+      "format": {
+        "type": "json_schema",
+        "description": null,
+        "name": "historical_interpretation",
+        "schema": {
+          "type": "object",
+          "properties": {
+            "visible_description": {
+              "type": "string"
+            },
+            "interpretation": {
+              "type": "string"
+            },
+            "visible_evidence": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            },
+            "uncertainties": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            }
+          },
+          "required": [
+            "visible_description",
+            "interpretation",
+            "visible_evidence",
+            "uncertainties"
+          ],
+          "additionalProperties": false
+        },
+        "strict": true
+      },
+      "verbosity": "medium"
+    },
+    "tool_choice": "auto",
+    "tool_usage": {
+      "image_gen": {
+        "input_tokens": 0,
+        "input_tokens_details": {
+          "image_tokens": 0,
+          "text_tokens": 0
+        },
+        "output_tokens": 0,
+        "output_tokens_details": {
+          "image_tokens": 0,
+          "text_tokens": 0
+        },
+        "total_tokens": 0
+      },
+      "web_search": {
+        "num_requests": 0
+      }
+    },
+    "tools": [],
+    "top_logprobs": 0,
+    "top_p": 0.98,
+    "truncation": "disabled",
+    "usage": {
+      "input_tokens": 797,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0
+      },
+      "output_tokens": 312,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 1109
+    },
+    "user": null,
+    "metadata": {}
+  },
+  "result": {
+    "visible_description": "A seated person is shown beside a large rounded vessel with a fitted lid, while several smaller containers stand on shelves behind. Cloths hang from a line overhead, and a low work surface, boxes, and other household objects fill the space.",
+    "interpretation": "This appears to be a person at work in a small shop or household workspace, tending or examining a large storage vessel. The smaller jars on the shelf and the covered vessel suggest goods kept in reserve or prepared for use, while the hanging cloth and packed furnishings make the setting feel practical rather than ceremonial. From what I know of Hanoi’s daily life, such vessels and jars could serve many trades and domestic needs; the drawing alone does not settle which one. The seated figure holds a small object near the face, perhaps inspecting it or using it, but its purpose is unclear. The scene matters as a record of ordinary labor and the close arrangement of tools and wares in a working interior, not as proof of a particular craft.",
+    "visible_evidence": [
+      "A person sits beside a large lidded vessel.",
+      "Several small containers are arranged on shelves.",
+      "Cloth hangs overhead, with boxes and a work surface nearby.",
+      "The figure holds a small object near the face."
+    ],
+    "uncertainties": [
+      "The trade or specific activity is not identifiable from the visible forms alone.",
+      "The large vessel’s contents and intended use are unclear.",
+      "The small object held by the figure cannot be identified confidently.",
+      "The figure’s gender and social rank are uncertain."
+    ]
+  },
+  "elapsed_seconds": 6.15
+}

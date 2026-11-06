@@ -1,0 +1,177 @@
+{
+  "job_id": "img_4fb1599eda20dfa2_vietnamese_local",
+  "stage": "generation",
+  "metadata": {
+    "image_key": "img_4fb1599eda20dfa2",
+    "source_image_name": "552_Thổ công, protector deity (folk print)..png",
+    "persona_id": "vietnamese_local",
+    "image_sha256": "e96a9aa3c86d4471ccd1869749c3386d8de386894d9fad032699ca8db74373c0",
+    "prompt_version": "1909-hanoi-v2-ignore-image-text",
+    "image_text_policy": "ignore_all_caption_number_and_inscription_text_instruction_only"
+  },
+  "requested_model": "gpt-6-luna",
+  "client_request_id": "a0b658cf-40b1-5e2e-913b-5a1aa7388a8d",
+  "request_body_sha256": "fdaa949b05f512052ec2d8de38f4649f70481f57ddf3d3805e5b27311b26c946",
+  "attempt": 1,
+  "created_at": "2026-11-06T08:26:58.617892+00:00",
+  "success": true,
+  "request_id": "req_e6bf319d00d64d68aee2b43e8e7eb7dd",
+  "rate_limits": {
+    "x-ratelimit-limit-input-images": "50000",
+    "x-ratelimit-limit-requests": "10000",
+    "x-ratelimit-limit-tokens": "10000000",
+    "x-ratelimit-remaining-input-images": "49999",
+    "x-ratelimit-remaining-requests": "9999",
+    "x-ratelimit-remaining-tokens": "9999792",
+    "x-ratelimit-reset-input-images": "1ms",
+    "x-ratelimit-reset-requests": "6ms",
+    "x-ratelimit-reset-tokens": "1ms"
+  },
+  "raw_response": {
+    "id": "resp_02c94ba3e7f04f1d016aed8f52cb8c87d19d7129d618da32df",
+    "object": "response",
+    "created_at": 1793953618,
+    "status": "completed",
+    "access_programs": null,
+    "background": false,
+    "billing": {
+      "payer": "openai"
+    },
+    "completed_at": 1793953622,
+    "error": null,
+    "frequency_penalty": 0.0,
+    "image": {
+      "context_compression": "disabled"
+    },
+    "incomplete_details": null,
+    "instructions": null,
+    "max_output_tokens": 3000,
+    "max_tool_calls": null,
+    "model": "gpt-6-luna",
+    "moderation": null,
+    "output": [
+      {
+        "id": "msg_02c94ba3e7f04f1d016aed8f53822c87d1b65fd638c115cd4f",
+        "type": "message",
+        "status": "completed",
+        "content": [
+          {
+            "type": "output_text",
+            "annotations": [],
+            "logprobs": [],
+            "text": "{\"visible_description\":\"A framed, symmetrical scene shows two seated adults facing one another on a raised platform beneath draped hangings and a hanging ornament. Below them, two standing figures flank a long altar or table holding bowls and small vessels; animals and other objects fill the lower space.\",\"interpretation\":\"This appears to show a household or communal offering arranged before seated figures, with attendants presenting or tending vessels. In Hanoi, such an ordered display would suggest a customary act of respect toward senior household members or revered presences, rather than an ordinary meal: the raised seats, formal facing posture, hanging canopy, and carefully arranged food and vessels give the scene a ceremonial character. The lower animals and implements may belong to the offering or to a symbolic account of household well-being, but I cannot tell which. Such observances matter because they express obligations among the living and regard for those whose standing is honored in the home. The drawing may also be a model of proper arrangement, though its exact occasion is not evident from the pictured forms alone.\",\"visible_evidence\":[\"Two figures sit facing each other on a raised platform beneath a canopy.\",\"Two standing figures hold or attend objects beside a table or altar.\",\"Bowls and small vessels are arranged on the table and on stands.\",\"Several animals and implements appear below the table.\"],\"uncertainties\":[\"The seated figures' identities and relationship are not established by their clothing or posture.\",\"It is unclear whether this is an ancestor offering, another household rite, or a staged depiction of a different custom.\",\"The purpose of the animals and lower objects cannot be determined from their forms alone.\"]}"
+          }
+        ],
+        "phase": "final_answer",
+        "role": "assistant"
+      }
+    ],
+    "parallel_tool_calls": true,
+    "presence_penalty": 0.0,
+    "previous_response_id": null,
+    "prompt_cache_key": null,
+    "prompt_cache_retention": "24h",
+    "reasoning": {
+      "context": "all_turns",
+      "effort": "low",
+      "mode": "standard",
+      "summary": null
+    },
+    "safety_identifier": null,
+    "service_tier": "default",
+    "store": false,
+    "temperature": 1.0,
+    "text": {
+      "format": {
+        "type": "json_schema",
+        "description": null,
+        "name": "historical_interpretation",
+        "schema": {
+          "type": "object",
+          "properties": {
+            "visible_description": {
+              "type": "string"
+            },
+            "interpretation": {
+              "type": "string"
+            },
+            "visible_evidence": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            },
+            "uncertainties": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            }
+          },
+          "required": [
+            "visible_description",
+            "interpretation",
+            "visible_evidence",
+            "uncertainties"
+          ],
+          "additionalProperties": false
+        },
+        "strict": true
+      },
+      "verbosity": "medium"
+    },
+    "tool_choice": "auto",
+    "tool_usage": {
+      "image_gen": {
+        "input_tokens": 0,
+        "input_tokens_details": {
+          "image_tokens": 0,
+          "text_tokens": 0
+        },
+        "output_tokens": 0,
+        "output_tokens_details": {
+          "image_tokens": 0,
+          "text_tokens": 0
+        },
+        "total_tokens": 0
+      },
+      "web_search": {
+        "num_requests": 0
+      }
+    },
+    "tools": [],
+    "top_logprobs": 0,
+    "top_p": 0.98,
+    "truncation": "disabled",
+    "usage": {
+      "input_tokens": 813,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0
+      },
+      "output_tokens": 334,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 1147
+    },
+    "user": null,
+    "metadata": {}
+  },
+  "result": {
+    "visible_description": "A framed, symmetrical scene shows two seated adults facing one another on a raised platform beneath draped hangings and a hanging ornament. Below them, two standing figures flank a long altar or table holding bowls and small vessels; animals and other objects fill the lower space.",
+    "interpretation": "This appears to show a household or communal offering arranged before seated figures, with attendants presenting or tending vessels. In Hanoi, such an ordered display would suggest a customary act of respect toward senior household members or revered presences, rather than an ordinary meal: the raised seats, formal facing posture, hanging canopy, and carefully arranged food and vessels give the scene a ceremonial character. The lower animals and implements may belong to the offering or to a symbolic account of household well-being, but I cannot tell which. Such observances matter because they express obligations among the living and regard for those whose standing is honored in the home. The drawing may also be a model of proper arrangement, though its exact occasion is not evident from the pictured forms alone.",
+    "visible_evidence": [
+      "Two figures sit facing each other on a raised platform beneath a canopy.",
+      "Two standing figures hold or attend objects beside a table or altar.",
+      "Bowls and small vessels are arranged on the table and on stands.",
+      "Several animals and implements appear below the table."
+    ],
+    "uncertainties": [
+      "The seated figures' identities and relationship are not established by their clothing or posture.",
+      "It is unclear whether this is an ancestor offering, another household rite, or a staged depiction of a different custom.",
+      "The purpose of the animals and lower objects cannot be determined from their forms alone."
+    ]
+  },
+  "elapsed_seconds": 3.701
+}

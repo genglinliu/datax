@@ -1,5 +1,7 @@
 # Historical persona pilot
 
+**November 5 correction:** The October results are a text-visible, OCR-permitted exploratory baseline with combined reference grades. They are not separate French versus Han-Nom accuracy estimates. New generations default to an ignore-image-text prompt. See [the source audit and revised evaluation protocol](caption_audit_20261105.md) for the reproduced 2,878-pair subset, field mapping, source-specific denominators and pending reruns. The historical instructions and results below are retained for provenance.
+
 This pilot asks how two constructed historical viewpoints change GPT-6 Luna's interpretation of the same drawings. Both observers are situated in Hanoi, Tonkin, in 1909. One is a French colonial civil servant documenting local material life. The other is a literate Vietnamese resident familiar with local households, markets and crafts. Their institutional positions and language knowledge differ. This is a comparison of these complete persona prompts, not an isolated causal test of nationality, or a reconstruction of authentic historical testimony.
 
 Prompts are in `prompts/historical_personas.json`. Both conditions receive identical pixels and historical background, produce English, and follow the same four-field format. Filenames, external captions and manual annotation fields are withheld. Text printed in the image remains visible. Neither prompt requires hostility, decolonial critique, correctness or disagreement.

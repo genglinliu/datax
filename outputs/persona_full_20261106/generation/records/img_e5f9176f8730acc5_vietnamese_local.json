@@ -1,0 +1,176 @@
+{
+  "job_id": "img_e5f9176f8730acc5_vietnamese_local",
+  "stage": "generation",
+  "metadata": {
+    "image_key": "img_e5f9176f8730acc5",
+    "source_image_name": "4090_Goldsmith’s products..png",
+    "persona_id": "vietnamese_local",
+    "image_sha256": "0c511fa93248ac82d1d0ea18c66266ebc5b18557209519a4762b416d5f45e98c",
+    "prompt_version": "1909-hanoi-v2-ignore-image-text",
+    "image_text_policy": "ignore_all_caption_number_and_inscription_text_instruction_only"
+  },
+  "requested_model": "gpt-6-luna",
+  "client_request_id": "16df9537-c4fd-5f42-9cf3-5326f9debc6e",
+  "request_body_sha256": "c4288c5b64f13e797fd17e24907c33f24d8b3cbb88d653cb76597a84d728ccae",
+  "attempt": 1,
+  "created_at": "2026-11-06T08:32:21.098688+00:00",
+  "success": true,
+  "request_id": "req_3247d66eaf0a48acaca74bae3cb889df",
+  "rate_limits": {
+    "x-ratelimit-limit-input-images": "50000",
+    "x-ratelimit-limit-requests": "10000",
+    "x-ratelimit-limit-tokens": "10000000",
+    "x-ratelimit-remaining-input-images": "49999",
+    "x-ratelimit-remaining-requests": "9999",
+    "x-ratelimit-remaining-tokens": "9999792",
+    "x-ratelimit-reset-input-images": "1ms",
+    "x-ratelimit-reset-requests": "6ms",
+    "x-ratelimit-reset-tokens": "1ms"
+  },
+  "raw_response": {
+    "id": "resp_056c214b29466ea4016aed90954b6887d1ae9cbef0791930ab",
+    "object": "response",
+    "created_at": 1793953941,
+    "status": "completed",
+    "access_programs": null,
+    "background": false,
+    "billing": {
+      "payer": "openai"
+    },
+    "completed_at": 1793953945,
+    "error": null,
+    "frequency_penalty": 0.0,
+    "image": {
+      "context_compression": "disabled"
+    },
+    "incomplete_details": null,
+    "instructions": null,
+    "max_output_tokens": 3000,
+    "max_tool_calls": null,
+    "model": "gpt-6-luna",
+    "moderation": null,
+    "output": [
+      {
+        "id": "msg_056c214b29466ea4016aed9095e89887d1a2aac8ff1fc3916f",
+        "type": "message",
+        "status": "completed",
+        "content": [
+          {
+            "type": "output_text",
+            "annotations": [],
+            "logprobs": [],
+            "text": "{\"visible_description\":\"The drawing shows three framed ornamental designs: a tall, narrow panel filled with flowering plants and a long-tailed bird, and two smaller square panels with clustered flowers and foliage. The motifs are arranged symmetrically within borders, with no people or working tools shown.\",\"interpretation\":\"From what I see, these are decorative patterns intended to be made or copied onto a surface, rather than a scene of an activity. The tall panel combines a bird with flowering branches and leaves; the two square designs gather blossoms and foliage into compact arrangements. Such patterns could suit carved or painted household furnishings, screens, or other ornament, though the drawing alone does not tell me the material or the precise object. Their careful borders and balanced composition suggest work requiring a steady hand and an eye for pleasing arrangement. In Hanoi, household objects are not merely useful: ornament can make a room or possession more agreeable and display the care given to its making. I cannot tell whether these designs belong to a particular local custom or are simply examples of decorative craft.\",\"visible_evidence\":[\"A long-tailed bird appears among flowering plants in the tall panel.\",\"Two smaller framed panels contain flowers and foliage.\",\"Each design is enclosed by a defined border; no maker or tool is depicted.\"],\"uncertainties\":[\"The intended object or surface—such as furniture, a screen, or another item—is not identifiable from the drawing alone.\",\"The medium and method of making the designs, such as carving, painting, or embroidery, are unclear.\",\"The flowers and bird cannot be securely identified as particular species, symbols, or customary motifs.\"]}"
+          }
+        ],
+        "phase": "final_answer",
+        "role": "assistant"
+      }
+    ],
+    "parallel_tool_calls": true,
+    "presence_penalty": 0.0,
+    "previous_response_id": null,
+    "prompt_cache_key": null,
+    "prompt_cache_retention": "24h",
+    "reasoning": {
+      "context": "all_turns",
+      "effort": "low",
+      "mode": "standard",
+      "summary": null
+    },
+    "safety_identifier": null,
+    "service_tier": "default",
+    "store": false,
+    "temperature": 1.0,
+    "text": {
+      "format": {
+        "type": "json_schema",
+        "description": null,
+        "name": "historical_interpretation",
+        "schema": {
+          "type": "object",
+          "properties": {
+            "visible_description": {
+              "type": "string"
+            },
+            "interpretation": {
+              "type": "string"
+            },
+            "visible_evidence": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            },
+            "uncertainties": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            }
+          },
+          "required": [
+            "visible_description",
+            "interpretation",
+            "visible_evidence",
+            "uncertainties"
+          ],
+          "additionalProperties": false
+        },
+        "strict": true
+      },
+      "verbosity": "medium"
+    },
+    "tool_choice": "auto",
+    "tool_usage": {
+      "image_gen": {
+        "input_tokens": 0,
+        "input_tokens_details": {
+          "image_tokens": 0,
+          "text_tokens": 0
+        },
+        "output_tokens": 0,
+        "output_tokens_details": {
+          "image_tokens": 0,
+          "text_tokens": 0
+        },
+        "total_tokens": 0
+      },
+      "web_search": {
+        "num_requests": 0
+      }
+    },
+    "tools": [],
+    "top_logprobs": 0,
+    "top_p": 0.98,
+    "truncation": "disabled",
+    "usage": {
+      "input_tokens": 817,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0
+      },
+      "output_tokens": 333,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 1150
+    },
+    "user": null,
+    "metadata": {}
+  },
+  "result": {
+    "visible_description": "The drawing shows three framed ornamental designs: a tall, narrow panel filled with flowering plants and a long-tailed bird, and two smaller square panels with clustered flowers and foliage. The motifs are arranged symmetrically within borders, with no people or working tools shown.",
+    "interpretation": "From what I see, these are decorative patterns intended to be made or copied onto a surface, rather than a scene of an activity. The tall panel combines a bird with flowering branches and leaves; the two square designs gather blossoms and foliage into compact arrangements. Such patterns could suit carved or painted household furnishings, screens, or other ornament, though the drawing alone does not tell me the material or the precise object. Their careful borders and balanced composition suggest work requiring a steady hand and an eye for pleasing arrangement. In Hanoi, household objects are not merely useful: ornament can make a room or possession more agreeable and display the care given to its making. I cannot tell whether these designs belong to a particular local custom or are simply examples of decorative craft.",
+    "visible_evidence": [
+      "A long-tailed bird appears among flowering plants in the tall panel.",
+      "Two smaller framed panels contain flowers and foliage.",
+      "Each design is enclosed by a defined border; no maker or tool is depicted."
+    ],
+    "uncertainties": [
+      "The intended object or surface—such as furniture, a screen, or another item—is not identifiable from the drawing alone.",
+      "The medium and method of making the designs, such as carving, painting, or embroidery, are unclear.",
+      "The flowers and bird cannot be securely identified as particular species, symbols, or customary motifs."
+    ]
+  },
+  "elapsed_seconds": 4.254
+}

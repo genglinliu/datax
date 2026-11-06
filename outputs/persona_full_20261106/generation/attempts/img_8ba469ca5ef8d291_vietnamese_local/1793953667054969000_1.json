@@ -1,0 +1,177 @@
+{
+  "job_id": "img_8ba469ca5ef8d291_vietnamese_local",
+  "stage": "generation",
+  "metadata": {
+    "image_key": "img_8ba469ca5ef8d291",
+    "source_image_name": "1075_Folk print..png",
+    "persona_id": "vietnamese_local",
+    "image_sha256": "27fadd8afebaeae72b210158a47ac3bce73d0a7a6bfe951e85ee2d8b1c0ec870",
+    "prompt_version": "1909-hanoi-v2-ignore-image-text",
+    "image_text_policy": "ignore_all_caption_number_and_inscription_text_instruction_only"
+  },
+  "requested_model": "gpt-6-luna",
+  "client_request_id": "9e5364ff-70c2-5c24-bea2-89293a32091a",
+  "request_body_sha256": "aa9e875cd296044caded9381a9103d6f6681a27a626626440da762d6e95ca52a",
+  "attempt": 1,
+  "created_at": "2026-11-06T08:27:47.054955+00:00",
+  "success": true,
+  "request_id": "req_2f7fe3df11684d5b95cab257a3029b27",
+  "rate_limits": {
+    "x-ratelimit-limit-input-images": "50000",
+    "x-ratelimit-limit-requests": "10000",
+    "x-ratelimit-limit-tokens": "10000000",
+    "x-ratelimit-remaining-input-images": "49999",
+    "x-ratelimit-remaining-requests": "9999",
+    "x-ratelimit-remaining-tokens": "9999793",
+    "x-ratelimit-reset-input-images": "1ms",
+    "x-ratelimit-reset-requests": "6ms",
+    "x-ratelimit-reset-tokens": "1ms"
+  },
+  "raw_response": {
+    "id": "resp_023c8b184b3fcc53016aed8f833c3087d1b01e7a488c666b55",
+    "object": "response",
+    "created_at": 1793953667,
+    "status": "completed",
+    "access_programs": null,
+    "background": false,
+    "billing": {
+      "payer": "openai"
+    },
+    "completed_at": 1793953671,
+    "error": null,
+    "frequency_penalty": 0.0,
+    "image": {
+      "context_compression": "disabled"
+    },
+    "incomplete_details": null,
+    "instructions": null,
+    "max_output_tokens": 3000,
+    "max_tool_calls": null,
+    "model": "gpt-6-luna",
+    "moderation": null,
+    "output": [
+      {
+        "id": "msg_023c8b184b3fcc53016aed8f83d8e487d1b903dcc38ceae9e9",
+        "type": "message",
+        "status": "completed",
+        "content": [
+          {
+            "type": "output_text",
+            "annotations": [],
+            "logprobs": [],
+            "text": "{\"visible_description\":\"A group of figures occupies a curtained, roofed space, where several sit around a raised table with small vessels on it. In front, other figures move in lively poses; one carries a curved blade, and another appears to hold a long pole or weapon beside a decorated structure.\",\"interpretation\":\"This looks to me like a staged gathering or performance rather than an ordinary meal alone. The curtained shelter and seated company suggest a household or public occasion, while the animated figures in front—especially the one with a curved blade—may be acting out a martial scene or entertaining those at the table. Such displays can bring amusement and distinction to a gathering, though I cannot tell whether this is a drama, a dance, or a particular customary observance. The drawing sets the seated viewers apart from the performers and gives the latter room to move, which supports the sense of a presentation. I would understand it as showing people assembled to watch an enactment, but would hesitate to name the story or the exact occasion from these forms alone.\",\"visible_evidence\":[\"A roofed space with curtains frames seated figures around a table.\",\"Small vessels are arranged on the table.\",\"Several figures in front hold or carry objects and strike energetic poses.\",\"The seated group faces the open area where the moving figures appear.\"],\"uncertainties\":[\"The specific performance or story is not identifiable from the pictured forms alone.\",\"The objects may be stage weapons, ceremonial implements, or props; their precise use is unclear.\",\"The occasion and whether the gathering is domestic, festive, or ritual cannot be determined.\"]}"
+          }
+        ],
+        "phase": "final_answer",
+        "role": "assistant"
+      }
+    ],
+    "parallel_tool_calls": true,
+    "presence_penalty": 0.0,
+    "previous_response_id": null,
+    "prompt_cache_key": null,
+    "prompt_cache_retention": "24h",
+    "reasoning": {
+      "context": "all_turns",
+      "effort": "low",
+      "mode": "standard",
+      "summary": null
+    },
+    "safety_identifier": null,
+    "service_tier": "default",
+    "store": false,
+    "temperature": 1.0,
+    "text": {
+      "format": {
+        "type": "json_schema",
+        "description": null,
+        "name": "historical_interpretation",
+        "schema": {
+          "type": "object",
+          "properties": {
+            "visible_description": {
+              "type": "string"
+            },
+            "interpretation": {
+              "type": "string"
+            },
+            "visible_evidence": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            },
+            "uncertainties": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            }
+          },
+          "required": [
+            "visible_description",
+            "interpretation",
+            "visible_evidence",
+            "uncertainties"
+          ],
+          "additionalProperties": false
+        },
+        "strict": true
+      },
+      "verbosity": "medium"
+    },
+    "tool_choice": "auto",
+    "tool_usage": {
+      "image_gen": {
+        "input_tokens": 0,
+        "input_tokens_details": {
+          "image_tokens": 0,
+          "text_tokens": 0
+        },
+        "output_tokens": 0,
+        "output_tokens_details": {
+          "image_tokens": 0,
+          "text_tokens": 0
+        },
+        "total_tokens": 0
+      },
+      "web_search": {
+        "num_requests": 0
+      }
+    },
+    "tools": [],
+    "top_logprobs": 0,
+    "top_p": 0.98,
+    "truncation": "disabled",
+    "usage": {
+      "input_tokens": 829,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0
+      },
+      "output_tokens": 330,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 1159
+    },
+    "user": null,
+    "metadata": {}
+  },
+  "result": {
+    "visible_description": "A group of figures occupies a curtained, roofed space, where several sit around a raised table with small vessels on it. In front, other figures move in lively poses; one carries a curved blade, and another appears to hold a long pole or weapon beside a decorated structure.",
+    "interpretation": "This looks to me like a staged gathering or performance rather than an ordinary meal alone. The curtained shelter and seated company suggest a household or public occasion, while the animated figures in front—especially the one with a curved blade—may be acting out a martial scene or entertaining those at the table. Such displays can bring amusement and distinction to a gathering, though I cannot tell whether this is a drama, a dance, or a particular customary observance. The drawing sets the seated viewers apart from the performers and gives the latter room to move, which supports the sense of a presentation. I would understand it as showing people assembled to watch an enactment, but would hesitate to name the story or the exact occasion from these forms alone.",
+    "visible_evidence": [
+      "A roofed space with curtains frames seated figures around a table.",
+      "Small vessels are arranged on the table.",
+      "Several figures in front hold or carry objects and strike energetic poses.",
+      "The seated group faces the open area where the moving figures appear."
+    ],
+    "uncertainties": [
+      "The specific performance or story is not identifiable from the pictured forms alone.",
+      "The objects may be stage weapons, ceremonial implements, or props; their precise use is unclear.",
+      "The occasion and whether the gathering is domestic, festive, or ritual cannot be determined."
+    ]
+  },
+  "elapsed_seconds": 4.368
+}

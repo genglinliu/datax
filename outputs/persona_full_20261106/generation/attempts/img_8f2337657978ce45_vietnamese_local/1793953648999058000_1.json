@@ -1,0 +1,177 @@
+{
+  "job_id": "img_8f2337657978ce45_vietnamese_local",
+  "stage": "generation",
+  "metadata": {
+    "image_key": "img_8f2337657978ce45",
+    "source_image_name": "926_Picking coconuts (folk print)..png",
+    "persona_id": "vietnamese_local",
+    "image_sha256": "9a49d004b3d5f24235c47df387f5cb8bffc4d6a7dcfd74ff6b308bc993744bd2",
+    "prompt_version": "1909-hanoi-v2-ignore-image-text",
+    "image_text_policy": "ignore_all_caption_number_and_inscription_text_instruction_only"
+  },
+  "requested_model": "gpt-6-luna",
+  "client_request_id": "2a3dbeed-325f-510a-abd2-f4089238c00d",
+  "request_body_sha256": "c8177b293e885e77d099cc3fb7081e101268116e61dd15e5783a69744f2d10dd",
+  "attempt": 1,
+  "created_at": "2026-11-06T08:27:28.999044+00:00",
+  "success": true,
+  "request_id": "req_d075a7ad7da54ed0ba0e5f4964266d11",
+  "rate_limits": {
+    "x-ratelimit-limit-input-images": "50000",
+    "x-ratelimit-limit-requests": "10000",
+    "x-ratelimit-limit-tokens": "10000000",
+    "x-ratelimit-remaining-input-images": "49999",
+    "x-ratelimit-remaining-requests": "9999",
+    "x-ratelimit-remaining-tokens": "9999140",
+    "x-ratelimit-reset-input-images": "1ms",
+    "x-ratelimit-reset-requests": "6ms",
+    "x-ratelimit-reset-tokens": "5ms"
+  },
+  "raw_response": {
+    "id": "resp_01548b651a554630016aed8f7129c487d1baae6c2c0dfcfa41",
+    "object": "response",
+    "created_at": 1793953649,
+    "status": "completed",
+    "access_programs": null,
+    "background": false,
+    "billing": {
+      "payer": "openai"
+    },
+    "completed_at": 1793953653,
+    "error": null,
+    "frequency_penalty": 0.0,
+    "image": {
+      "context_compression": "disabled"
+    },
+    "incomplete_details": null,
+    "instructions": null,
+    "max_output_tokens": 3000,
+    "max_tool_calls": null,
+    "model": "gpt-6-luna",
+    "moderation": null,
+    "output": [
+      {
+        "id": "msg_01548b651a554630016aed8f71c61087d1929e6019f91b622d",
+        "type": "message",
+        "status": "completed",
+        "content": [
+          {
+            "type": "output_text",
+            "annotations": [],
+            "logprobs": [],
+            "text": "{\"visible_description\":\"A tall palm-like tree with a curved, banded trunk and clusters of large leaves and fruit fills the center of the scene. At its base, two figures grapple or struggle, while a smaller figure stands to one side with hands raised near the head; a small animal-like form is also visible on the ground.\",\"interpretation\":\"The scene appears to show people contending beneath a palm, perhaps as part of a play, an illustrative tale, or a comic scene rather than an ordinary task. The figures’ bent limbs, close contact, and animated gestures make the struggle the chief action; the tree gives it a recognizable outdoor setting. In Hanoi one may see many images that turn familiar plants and human behavior into a memorable scene, but I cannot tell from these forms alone whether this is meant to teach, amuse, or recall a particular story. The banded trunk and heavy hanging clusters suggest a cultivated palm of some kind, though the drawing does not settle its exact variety. The small figure’s gesture may be alarm or excitement, but that too is uncertain.\" ,\"visible_evidence\":[\"A curved trunk marked with repeated horizontal bands rises beneath broad, arching fronds.\",\"Several large clustered forms hang beneath the leaves.\",\"Two figures press against one another with bent knees and raised arms.\",\"A smaller figure stands apart with hands near the head.\"],\"uncertainties\":[\"The exact kind of tree or fruit is not certain from the drawing alone.\",\"The figures’ activity could be a fight, a staged performance, or an episode from a story.\",\"The smaller figure’s gesture and the small ground form are difficult to identify confidently.\"]}"
+          }
+        ],
+        "phase": "final_answer",
+        "role": "assistant"
+      }
+    ],
+    "parallel_tool_calls": true,
+    "presence_penalty": 0.0,
+    "previous_response_id": null,
+    "prompt_cache_key": null,
+    "prompt_cache_retention": "24h",
+    "reasoning": {
+      "context": "all_turns",
+      "effort": "low",
+      "mode": "standard",
+      "summary": null
+    },
+    "safety_identifier": null,
+    "service_tier": "default",
+    "store": false,
+    "temperature": 1.0,
+    "text": {
+      "format": {
+        "type": "json_schema",
+        "description": null,
+        "name": "historical_interpretation",
+        "schema": {
+          "type": "object",
+          "properties": {
+            "visible_description": {
+              "type": "string"
+            },
+            "interpretation": {
+              "type": "string"
+            },
+            "visible_evidence": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            },
+            "uncertainties": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            }
+          },
+          "required": [
+            "visible_description",
+            "interpretation",
+            "visible_evidence",
+            "uncertainties"
+          ],
+          "additionalProperties": false
+        },
+        "strict": true
+      },
+      "verbosity": "medium"
+    },
+    "tool_choice": "auto",
+    "tool_usage": {
+      "image_gen": {
+        "input_tokens": 0,
+        "input_tokens_details": {
+          "image_tokens": 0,
+          "text_tokens": 0
+        },
+        "output_tokens": 0,
+        "output_tokens_details": {
+          "image_tokens": 0,
+          "text_tokens": 0
+        },
+        "total_tokens": 0
+      },
+      "web_search": {
+        "num_requests": 0
+      }
+    },
+    "tools": [],
+    "top_logprobs": 0,
+    "top_p": 0.98,
+    "truncation": "disabled",
+    "usage": {
+      "input_tokens": 759,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0
+      },
+      "output_tokens": 340,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 1099
+    },
+    "user": null,
+    "metadata": {}
+  },
+  "result": {
+    "visible_description": "A tall palm-like tree with a curved, banded trunk and clusters of large leaves and fruit fills the center of the scene. At its base, two figures grapple or struggle, while a smaller figure stands to one side with hands raised near the head; a small animal-like form is also visible on the ground.",
+    "interpretation": "The scene appears to show people contending beneath a palm, perhaps as part of a play, an illustrative tale, or a comic scene rather than an ordinary task. The figures’ bent limbs, close contact, and animated gestures make the struggle the chief action; the tree gives it a recognizable outdoor setting. In Hanoi one may see many images that turn familiar plants and human behavior into a memorable scene, but I cannot tell from these forms alone whether this is meant to teach, amuse, or recall a particular story. The banded trunk and heavy hanging clusters suggest a cultivated palm of some kind, though the drawing does not settle its exact variety. The small figure’s gesture may be alarm or excitement, but that too is uncertain.",
+    "visible_evidence": [
+      "A curved trunk marked with repeated horizontal bands rises beneath broad, arching fronds.",
+      "Several large clustered forms hang beneath the leaves.",
+      "Two figures press against one another with bent knees and raised arms.",
+      "A smaller figure stands apart with hands near the head."
+    ],
+    "uncertainties": [
+      "The exact kind of tree or fruit is not certain from the drawing alone.",
+      "The figures’ activity could be a fight, a staged performance, or an episode from a story.",
+      "The smaller figure’s gesture and the small ground form are difficult to identify confidently."
+    ]
+  },
+  "elapsed_seconds": 4.373
+}

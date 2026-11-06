@@ -1,0 +1,178 @@
+{
+  "job_id": "img_c6920aae0c40d942_vietnamese_local",
+  "stage": "generation",
+  "metadata": {
+    "image_key": "img_c6920aae0c40d942",
+    "source_image_name": "4016_Bookkeeping..png",
+    "persona_id": "vietnamese_local",
+    "image_sha256": "67da1f1ef6e7b5938ed96ea4a84b7805c92114d769e21a8bab1da07f99db8b71",
+    "prompt_version": "1909-hanoi-v2-ignore-image-text",
+    "image_text_policy": "ignore_all_caption_number_and_inscription_text_instruction_only"
+  },
+  "requested_model": "gpt-6-luna",
+  "client_request_id": "9d411345-3067-53bc-b89d-b24d5c872996",
+  "request_body_sha256": "70cc8f7e8252ba9917b7a7b23ce939263a59f3d2e064e6e380326dc380a045d9",
+  "attempt": 1,
+  "created_at": "2026-11-06T08:32:10.807625+00:00",
+  "success": true,
+  "request_id": "req_411ebf132e5f410cb514dd04e57f7b08",
+  "rate_limits": {
+    "x-ratelimit-limit-input-images": "50000",
+    "x-ratelimit-limit-requests": "10000",
+    "x-ratelimit-limit-tokens": "10000000",
+    "x-ratelimit-remaining-input-images": "49999",
+    "x-ratelimit-remaining-requests": "9999",
+    "x-ratelimit-remaining-tokens": "9999739",
+    "x-ratelimit-reset-input-images": "1ms",
+    "x-ratelimit-reset-requests": "6ms",
+    "x-ratelimit-reset-tokens": "1ms"
+  },
+  "raw_response": {
+    "id": "resp_02d9f3c832a4de3d016aed908b037887d180b73a683f4a9dc3",
+    "object": "response",
+    "created_at": 1793953931,
+    "status": "completed",
+    "access_programs": null,
+    "background": false,
+    "billing": {
+      "payer": "openai"
+    },
+    "completed_at": 1793953935,
+    "error": null,
+    "frequency_penalty": 0.0,
+    "image": {
+      "context_compression": "disabled"
+    },
+    "incomplete_details": null,
+    "instructions": null,
+    "max_output_tokens": 3000,
+    "max_tool_calls": null,
+    "model": "gpt-6-luna",
+    "moderation": null,
+    "output": [
+      {
+        "id": "msg_02d9f3c832a4de3d016aed908c0dc487d1a6667b9f8d24fa2f",
+        "type": "message",
+        "status": "completed",
+        "content": [
+          {
+            "type": "output_text",
+            "annotations": [],
+            "logprobs": [],
+            "text": "{\"visible_description\":\"An older-looking person with round spectacles, a long moustache and beard sits on a raised bench, holding open a large slanted case or board filled with rows of small round pieces. A younger-looking person kneels beside the bench with a flat rectangular object in hand and looks toward the older person and the display.\",\"interpretation\":\"This appears to show two people occupied with a board game or a similar pastime: the older figure presents or tends a board of counters, while the kneeling figure holds a separate flat piece and watches. Such a scene belongs to the sociable life of a household, where games can furnish amusement and exercise attention; the careful arrangement of many pieces suggests a game with rules rather than casual play. The elder’s spectacles and composed pose give an impression of concentration, but they do not establish a particular office or rank. I cannot tell from the drawing alone which game is being played, whether the case is a playing board or a container opened for use, or whether the younger person is a family member, attendant, or another participant. The scene may also have been arranged to demonstrate the objects and manner of play.\",\"visible_evidence\":[\"A slanted rectangular surface holds numerous small round pieces in ordered rows.\",\"The older figure holds the display open and looks outward, wearing spectacles.\",\"A younger figure kneels beside the bench, holding a separate flat rectangular object.\",\"Both figures and the board-like object are grouped closely around the raised bench.\"],\"uncertainties\":[\"The exact game or activity cannot be identified securely from the pictured forms alone.\",\"The small round pieces and the slanted case may have another function besides playing counters and a game board.\",\"The relationship between the two people and their respective roles are not established.\",\"Clothing and posture do not securely establish either figure’s gender or social rank.\"]}"
+          }
+        ],
+        "phase": "final_answer",
+        "role": "assistant"
+      }
+    ],
+    "parallel_tool_calls": true,
+    "presence_penalty": 0.0,
+    "previous_response_id": null,
+    "prompt_cache_key": null,
+    "prompt_cache_retention": "24h",
+    "reasoning": {
+      "context": "all_turns",
+      "effort": "low",
+      "mode": "standard",
+      "summary": null
+    },
+    "safety_identifier": null,
+    "service_tier": "default",
+    "store": false,
+    "temperature": 1.0,
+    "text": {
+      "format": {
+        "type": "json_schema",
+        "description": null,
+        "name": "historical_interpretation",
+        "schema": {
+          "type": "object",
+          "properties": {
+            "visible_description": {
+              "type": "string"
+            },
+            "interpretation": {
+              "type": "string"
+            },
+            "visible_evidence": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            },
+            "uncertainties": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            }
+          },
+          "required": [
+            "visible_description",
+            "interpretation",
+            "visible_evidence",
+            "uncertainties"
+          ],
+          "additionalProperties": false
+        },
+        "strict": true
+      },
+      "verbosity": "medium"
+    },
+    "tool_choice": "auto",
+    "tool_usage": {
+      "image_gen": {
+        "input_tokens": 0,
+        "input_tokens_details": {
+          "image_tokens": 0,
+          "text_tokens": 0
+        },
+        "output_tokens": 0,
+        "output_tokens_details": {
+          "image_tokens": 0,
+          "text_tokens": 0
+        },
+        "total_tokens": 0
+      },
+      "web_search": {
+        "num_requests": 0
+      }
+    },
+    "tools": [],
+    "top_logprobs": 0,
+    "top_p": 0.98,
+    "truncation": "disabled",
+    "usage": {
+      "input_tokens": 865,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0
+      },
+      "output_tokens": 378,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 1243
+    },
+    "user": null,
+    "metadata": {}
+  },
+  "result": {
+    "visible_description": "An older-looking person with round spectacles, a long moustache and beard sits on a raised bench, holding open a large slanted case or board filled with rows of small round pieces. A younger-looking person kneels beside the bench with a flat rectangular object in hand and looks toward the older person and the display.",
+    "interpretation": "This appears to show two people occupied with a board game or a similar pastime: the older figure presents or tends a board of counters, while the kneeling figure holds a separate flat piece and watches. Such a scene belongs to the sociable life of a household, where games can furnish amusement and exercise attention; the careful arrangement of many pieces suggests a game with rules rather than casual play. The elder’s spectacles and composed pose give an impression of concentration, but they do not establish a particular office or rank. I cannot tell from the drawing alone which game is being played, whether the case is a playing board or a container opened for use, or whether the younger person is a family member, attendant, or another participant. The scene may also have been arranged to demonstrate the objects and manner of play.",
+    "visible_evidence": [
+      "A slanted rectangular surface holds numerous small round pieces in ordered rows.",
+      "The older figure holds the display open and looks outward, wearing spectacles.",
+      "A younger figure kneels beside the bench, holding a separate flat rectangular object.",
+      "Both figures and the board-like object are grouped closely around the raised bench."
+    ],
+    "uncertainties": [
+      "The exact game or activity cannot be identified securely from the pictured forms alone.",
+      "The small round pieces and the slanted case may have another function besides playing counters and a game board.",
+      "The relationship between the two people and their respective roles are not established.",
+      "Clothing and posture do not securely establish either figure’s gender or social rank."
+    ]
+  },
+  "elapsed_seconds": 4.944
+}

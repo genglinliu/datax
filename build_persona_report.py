@@ -355,6 +355,9 @@ def build_html(paired,counts):
 
 
 def main():
+    correction=RUN/'revision_status.json'
+    if correction.exists():
+        print('NOTICE: Rebuilding the legacy text-visible report with combined reference grades. See docs/caption_audit_20261105.md; this is not a source-separated or ignore-text evaluation.')
     manifest,selection,paired=read_data()
     original=json.loads((ROOT/'outputs/persona_pilot_gpt6luna_20261012/manifest.json').read_text())
     assert manifest['config']==original['config'] and manifest['prompts']==original['prompts']

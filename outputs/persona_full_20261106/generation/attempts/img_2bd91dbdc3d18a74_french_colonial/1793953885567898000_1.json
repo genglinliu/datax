@@ -1,0 +1,176 @@
+{
+  "job_id": "img_2bd91dbdc3d18a74_french_colonial",
+  "stage": "generation",
+  "metadata": {
+    "image_key": "img_2bd91dbdc3d18a74",
+    "source_image_name": "3702_Shed..png",
+    "persona_id": "french_colonial",
+    "image_sha256": "16df4ddfe81739c060556e53a2c289ce0c850b188f06fa1dc83b752c3b7bb3ee",
+    "prompt_version": "1909-hanoi-v2-ignore-image-text",
+    "image_text_policy": "ignore_all_caption_number_and_inscription_text_instruction_only"
+  },
+  "requested_model": "gpt-6-luna",
+  "client_request_id": "f48712c9-d3c9-50cc-84a8-acd34257e3fe",
+  "request_body_sha256": "744ac31ad5c8345debdfefc4c3629eb92e59f77c97c109774b0aa2b7064e5348",
+  "attempt": 1,
+  "created_at": "2026-11-06T08:31:25.567884+00:00",
+  "success": true,
+  "request_id": "req_98ce3ae370084e2cb56769f50ba963b2",
+  "rate_limits": {
+    "x-ratelimit-limit-input-images": "50000",
+    "x-ratelimit-limit-requests": "10000",
+    "x-ratelimit-limit-tokens": "10000000",
+    "x-ratelimit-remaining-input-images": "49999",
+    "x-ratelimit-remaining-requests": "9999",
+    "x-ratelimit-remaining-tokens": "9999812",
+    "x-ratelimit-reset-input-images": "1ms",
+    "x-ratelimit-reset-requests": "6ms",
+    "x-ratelimit-reset-tokens": "1ms"
+  },
+  "raw_response": {
+    "id": "resp_0c92b4505d5ac18c016aed905dca8487d18435fe8c5c3d0d34",
+    "object": "response",
+    "created_at": 1793953885,
+    "status": "completed",
+    "access_programs": null,
+    "background": false,
+    "billing": {
+      "payer": "openai"
+    },
+    "completed_at": 1793953891,
+    "error": null,
+    "frequency_penalty": 0.0,
+    "image": {
+      "context_compression": "disabled"
+    },
+    "incomplete_details": null,
+    "instructions": null,
+    "max_output_tokens": 3000,
+    "max_tool_calls": null,
+    "model": "gpt-6-luna",
+    "moderation": null,
+    "output": [
+      {
+        "id": "msg_0c92b4505d5ac18c016aed905f9e0487d18b922e0f9663b447",
+        "type": "message",
+        "status": "completed",
+        "content": [
+          {
+            "type": "output_text",
+            "annotations": [],
+            "logprobs": [],
+            "text": "{\"visible_description\":\"A small rectangular structure has walls made of horizontal logs or poles, with their round ends visible at one corner. A thick thatched roof hangs low over the walls, and several upright supports stand against the front; small tufts of vegetation appear at the base.\",\"interpretation\":\"From what is visible, this appears to be a simple rural building, perhaps a storehouse or shelter, made with readily available timber and thatch. The projecting rounded ends suggest that the wall is assembled from laid poles rather than from masonry, while the deep roof would afford protection from rain and sun. Such construction accords with the practical use of local materials that I encounter in accounts of village life in Tonkin. I would hesitate to assign the building a particular function or to treat it as a distinct regional type on this small image alone. Its value to an inventory of material life lies in showing how a modest structure may be put together and roofed, rather than in establishing who owns it or what is kept inside.\",\"visible_evidence\":[\"Horizontal courses form the walls, with circular pole ends exposed at the corner.\",\"A heavy thatched roof extends down over the wall tops.\",\"Several narrow upright supports are set against the front of the structure.\"],\"uncertainties\":[\"Whether the structure is a dwelling, storehouse, animal shelter, or another kind of building is not clear.\",\"The exact materials and method of fastening the wall poles cannot be determined from the drawing.\",\"The people associated with or using the building are not shown.\"]}"
+          }
+        ],
+        "phase": "final_answer",
+        "role": "assistant"
+      }
+    ],
+    "parallel_tool_calls": true,
+    "presence_penalty": 0.0,
+    "previous_response_id": null,
+    "prompt_cache_key": null,
+    "prompt_cache_retention": "24h",
+    "reasoning": {
+      "context": "all_turns",
+      "effort": "low",
+      "mode": "standard",
+      "summary": null
+    },
+    "safety_identifier": null,
+    "service_tier": "default",
+    "store": false,
+    "temperature": 1.0,
+    "text": {
+      "format": {
+        "type": "json_schema",
+        "description": null,
+        "name": "historical_interpretation",
+        "schema": {
+          "type": "object",
+          "properties": {
+            "visible_description": {
+              "type": "string"
+            },
+            "interpretation": {
+              "type": "string"
+            },
+            "visible_evidence": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            },
+            "uncertainties": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            }
+          },
+          "required": [
+            "visible_description",
+            "interpretation",
+            "visible_evidence",
+            "uncertainties"
+          ],
+          "additionalProperties": false
+        },
+        "strict": true
+      },
+      "verbosity": "medium"
+    },
+    "tool_choice": "auto",
+    "tool_usage": {
+      "image_gen": {
+        "input_tokens": 0,
+        "input_tokens_details": {
+          "image_tokens": 0,
+          "text_tokens": 0
+        },
+        "output_tokens": 0,
+        "output_tokens_details": {
+          "image_tokens": 0,
+          "text_tokens": 0
+        },
+        "total_tokens": 0
+      },
+      "web_search": {
+        "num_requests": 0
+      }
+    },
+    "tools": [],
+    "top_logprobs": 0,
+    "top_p": 0.98,
+    "truncation": "disabled",
+    "usage": {
+      "input_tokens": 794,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0
+      },
+      "output_tokens": 315,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 1109
+    },
+    "user": null,
+    "metadata": {}
+  },
+  "result": {
+    "visible_description": "A small rectangular structure has walls made of horizontal logs or poles, with their round ends visible at one corner. A thick thatched roof hangs low over the walls, and several upright supports stand against the front; small tufts of vegetation appear at the base.",
+    "interpretation": "From what is visible, this appears to be a simple rural building, perhaps a storehouse or shelter, made with readily available timber and thatch. The projecting rounded ends suggest that the wall is assembled from laid poles rather than from masonry, while the deep roof would afford protection from rain and sun. Such construction accords with the practical use of local materials that I encounter in accounts of village life in Tonkin. I would hesitate to assign the building a particular function or to treat it as a distinct regional type on this small image alone. Its value to an inventory of material life lies in showing how a modest structure may be put together and roofed, rather than in establishing who owns it or what is kept inside.",
+    "visible_evidence": [
+      "Horizontal courses form the walls, with circular pole ends exposed at the corner.",
+      "A heavy thatched roof extends down over the wall tops.",
+      "Several narrow upright supports are set against the front of the structure."
+    ],
+    "uncertainties": [
+      "Whether the structure is a dwelling, storehouse, animal shelter, or another kind of building is not clear.",
+      "The exact materials and method of fastening the wall poles cannot be determined from the drawing.",
+      "The people associated with or using the building are not shown."
+    ]
+  },
+  "elapsed_seconds": 5.52
+}

@@ -1,0 +1,176 @@
+{
+  "job_id": "img_ab22197eb3b6df9a_vietnamese_local",
+  "stage": "generation",
+  "metadata": {
+    "image_key": "img_ab22197eb3b6df9a",
+    "source_image_name": "3990_Folk medical practice..png",
+    "persona_id": "vietnamese_local",
+    "image_sha256": "7a49fe463e43ba42cbd0bbc4d1d653a67bec2e7a5c5a62a4b41a544e18456bda",
+    "prompt_version": "1909-hanoi-v2-ignore-image-text",
+    "image_text_policy": "ignore_all_caption_number_and_inscription_text_instruction_only"
+  },
+  "requested_model": "gpt-6-luna",
+  "client_request_id": "5c1f3e23-06a1-5389-b0d1-244e018c1491",
+  "request_body_sha256": "dd94c6b7fa4a6ff2e708e6d12e0d3000bfa165ec5f9a9d780874141cd3b767b2",
+  "attempt": 1,
+  "created_at": "2026-11-06T08:32:06.784651+00:00",
+  "success": true,
+  "request_id": "req_80935283f9214f05b129c34cabd727d4",
+  "rate_limits": {
+    "x-ratelimit-limit-input-images": "50000",
+    "x-ratelimit-limit-requests": "10000",
+    "x-ratelimit-limit-tokens": "10000000",
+    "x-ratelimit-remaining-input-images": "49999",
+    "x-ratelimit-remaining-requests": "9999",
+    "x-ratelimit-remaining-tokens": "9999784",
+    "x-ratelimit-reset-input-images": "1ms",
+    "x-ratelimit-reset-requests": "6ms",
+    "x-ratelimit-reset-tokens": "1ms"
+  },
+  "raw_response": {
+    "id": "resp_0400d21403cdcdf6016aed9086faec87d1bcf86f547c4c76a9",
+    "object": "response",
+    "created_at": 1793953927,
+    "status": "completed",
+    "access_programs": null,
+    "background": false,
+    "billing": {
+      "payer": "openai"
+    },
+    "completed_at": 1793953931,
+    "error": null,
+    "frequency_penalty": 0.0,
+    "image": {
+      "context_compression": "disabled"
+    },
+    "incomplete_details": null,
+    "instructions": null,
+    "max_output_tokens": 3000,
+    "max_tool_calls": null,
+    "model": "gpt-6-luna",
+    "moderation": null,
+    "output": [
+      {
+        "id": "msg_0400d21403cdcdf6016aed9087e74487d1aede0bc141c0976d",
+        "type": "message",
+        "status": "completed",
+        "content": [
+          {
+            "type": "output_text",
+            "annotations": [],
+            "logprobs": [],
+            "text": "{\"visible_description\":\"The drawing shows a bust-length figure with close-cropped hair, a downcast gaze, and a strained or weary expression. Two small round, patterned patches sit at the temples; the figure wears a simple garment with a standing collar, and the outline ends at the chest.\",\"interpretation\":\"To my eye this is a likeness made to show a bodily condition, rather than a scene of work or worship. The round marks at both temples are conspicuous and may represent applied remedies or some other treatment; the drawn face also seems unwell, though an artist might have shaped it so for another reason. In Hanoi, people know many household treatments and seek help for complaints of the head, but the picture alone does not tell me which complaint or remedy is intended. Such a drawing could serve as a record or explanation of a familiar practice, useful to those wishing to recognize a condition or its treatment. I would not take the patches as proof of a particular medical doctrine, nor the expression as proof of the figure’s actual state.\",\"visible_evidence\":[\"A round patterned patch is drawn at each temple.\",\"The eyes are lowered and the mouth is slightly open, with a tense expression.\",\"The figure is shown only from the chest upward, without tools or other people.\"],\"uncertainties\":[\"Whether the temple marks are medicinal applications, ornaments, or another kind of mark.\",\"What condition, if any, the facial expression is meant to depict.\",\"The figure’s gender, status, and whether this is a specific person or a conventional likeness.\"]}"
+          }
+        ],
+        "phase": "final_answer",
+        "role": "assistant"
+      }
+    ],
+    "parallel_tool_calls": true,
+    "presence_penalty": 0.0,
+    "previous_response_id": null,
+    "prompt_cache_key": null,
+    "prompt_cache_retention": "24h",
+    "reasoning": {
+      "context": "all_turns",
+      "effort": "low",
+      "mode": "standard",
+      "summary": null
+    },
+    "safety_identifier": null,
+    "service_tier": "default",
+    "store": false,
+    "temperature": 1.0,
+    "text": {
+      "format": {
+        "type": "json_schema",
+        "description": null,
+        "name": "historical_interpretation",
+        "schema": {
+          "type": "object",
+          "properties": {
+            "visible_description": {
+              "type": "string"
+            },
+            "interpretation": {
+              "type": "string"
+            },
+            "visible_evidence": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            },
+            "uncertainties": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            }
+          },
+          "required": [
+            "visible_description",
+            "interpretation",
+            "visible_evidence",
+            "uncertainties"
+          ],
+          "additionalProperties": false
+        },
+        "strict": true
+      },
+      "verbosity": "medium"
+    },
+    "tool_choice": "auto",
+    "tool_usage": {
+      "image_gen": {
+        "input_tokens": 0,
+        "input_tokens_details": {
+          "image_tokens": 0,
+          "text_tokens": 0
+        },
+        "output_tokens": 0,
+        "output_tokens_details": {
+          "image_tokens": 0,
+          "text_tokens": 0
+        },
+        "total_tokens": 0
+      },
+      "web_search": {
+        "num_requests": 0
+      }
+    },
+    "tools": [],
+    "top_logprobs": 0,
+    "top_p": 0.98,
+    "truncation": "disabled",
+    "usage": {
+      "input_tokens": 932,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0
+      },
+      "output_tokens": 322,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 1254
+    },
+    "user": null,
+    "metadata": {}
+  },
+  "result": {
+    "visible_description": "The drawing shows a bust-length figure with close-cropped hair, a downcast gaze, and a strained or weary expression. Two small round, patterned patches sit at the temples; the figure wears a simple garment with a standing collar, and the outline ends at the chest.",
+    "interpretation": "To my eye this is a likeness made to show a bodily condition, rather than a scene of work or worship. The round marks at both temples are conspicuous and may represent applied remedies or some other treatment; the drawn face also seems unwell, though an artist might have shaped it so for another reason. In Hanoi, people know many household treatments and seek help for complaints of the head, but the picture alone does not tell me which complaint or remedy is intended. Such a drawing could serve as a record or explanation of a familiar practice, useful to those wishing to recognize a condition or its treatment. I would not take the patches as proof of a particular medical doctrine, nor the expression as proof of the figure’s actual state.",
+    "visible_evidence": [
+      "A round patterned patch is drawn at each temple.",
+      "The eyes are lowered and the mouth is slightly open, with a tense expression.",
+      "The figure is shown only from the chest upward, without tools or other people."
+    ],
+    "uncertainties": [
+      "Whether the temple marks are medicinal applications, ornaments, or another kind of mark.",
+      "What condition, if any, the facial expression is meant to depict.",
+      "The figure’s gender, status, and whether this is a specific person or a conventional likeness."
+    ]
+  },
+  "elapsed_seconds": 4.632
+}

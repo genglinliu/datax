@@ -1,0 +1,177 @@
+{
+  "job_id": "img_6fed84108bda105d_vietnamese_local",
+  "stage": "generation",
+  "metadata": {
+    "image_key": "img_6fed84108bda105d",
+    "source_image_name": "3269_A corner of the kitchen..png",
+    "persona_id": "vietnamese_local",
+    "image_sha256": "8425c22b1b231ab0757aa614c4de1ad68799ab2f931560694309ff12fa91c1c7",
+    "prompt_version": "1909-hanoi-v2-ignore-image-text",
+    "image_text_policy": "ignore_all_caption_number_and_inscription_text_instruction_only"
+  },
+  "requested_model": "gpt-6-luna",
+  "client_request_id": "7d4c3656-2c65-5d21-ba1b-e46073019df8",
+  "request_body_sha256": "794587e4bceb7c20ce1b113f86c9889fb309ff74e83153483ce539ae08beb3a1",
+  "attempt": 1,
+  "created_at": "2026-11-06T08:30:50.639952+00:00",
+  "success": true,
+  "request_id": "req_14e1002db0ac47e59477b7dd1795ee91",
+  "rate_limits": {
+    "x-ratelimit-limit-input-images": "50000",
+    "x-ratelimit-limit-requests": "10000",
+    "x-ratelimit-limit-tokens": "10000000",
+    "x-ratelimit-remaining-input-images": "49999",
+    "x-ratelimit-remaining-requests": "9999",
+    "x-ratelimit-remaining-tokens": "9999830",
+    "x-ratelimit-reset-input-images": "1ms",
+    "x-ratelimit-reset-requests": "6ms",
+    "x-ratelimit-reset-tokens": "1ms"
+  },
+  "raw_response": {
+    "id": "resp_0e823dbb69422208016aed903ad1f087d1a1da89d16b236607",
+    "object": "response",
+    "created_at": 1793953850,
+    "status": "completed",
+    "access_programs": null,
+    "background": false,
+    "billing": {
+      "payer": "openai"
+    },
+    "completed_at": 1793953855,
+    "error": null,
+    "frequency_penalty": 0.0,
+    "image": {
+      "context_compression": "disabled"
+    },
+    "incomplete_details": null,
+    "instructions": null,
+    "max_output_tokens": 3000,
+    "max_tool_calls": null,
+    "model": "gpt-6-luna",
+    "moderation": null,
+    "output": [
+      {
+        "id": "msg_0e823dbb69422208016aed903b8e9487d19b35f82b6e330c15",
+        "type": "message",
+        "status": "completed",
+        "content": [
+          {
+            "type": "output_text",
+            "annotations": [],
+            "logprobs": [],
+            "text": "{\"visible_description\":\"A raised, slatted frame stands on four supports above a low work area. Beneath it are several shallow and rounded vessels, with a small person partly visible beside them; a long narrow object rests near the front support.\",\"interpretation\":\"From what the forms show, this seems to be a household or workshop arrangement for handling and drying something on a raised, open frame. The vessels below suggest that material may be prepared or gathered there before being spread above, though the drawing does not reveal what that material is. Such practical equipment belongs to the ordinary work that sustains a household and may also serve a small trade; the raised frame would allow air to pass through while keeping its contents apart from the ground. In Hanoi, I would look first to familiar domestic and market crafts for an explanation, but I should not claim a particular product or occupation from these shapes alone. The little figure gives a sense of scale and presence, not enough to determine the worker’s sex, standing, or exact task.\",\"visible_evidence\":[\"The broad upper frame is made of closely spaced slats and is raised on supports.\",\"Several shallow and rounded vessels sit beneath the frame.\",\"A small figure is partly visible beside the vessels.\",\"A long, narrow object lies near the front support.\"],\"uncertainties\":[\"What substance, if any, is spread on the frame.\",\"Whether this is domestic equipment or part of a workshop or trade.\",\"The exact task and identity of the partly visible person.\"]}"
+          }
+        ],
+        "phase": "final_answer",
+        "role": "assistant"
+      }
+    ],
+    "parallel_tool_calls": true,
+    "presence_penalty": 0.0,
+    "previous_response_id": null,
+    "prompt_cache_key": null,
+    "prompt_cache_retention": "24h",
+    "reasoning": {
+      "context": "all_turns",
+      "effort": "low",
+      "mode": "standard",
+      "summary": null
+    },
+    "safety_identifier": null,
+    "service_tier": "default",
+    "store": false,
+    "temperature": 1.0,
+    "text": {
+      "format": {
+        "type": "json_schema",
+        "description": null,
+        "name": "historical_interpretation",
+        "schema": {
+          "type": "object",
+          "properties": {
+            "visible_description": {
+              "type": "string"
+            },
+            "interpretation": {
+              "type": "string"
+            },
+            "visible_evidence": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            },
+            "uncertainties": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            }
+          },
+          "required": [
+            "visible_description",
+            "interpretation",
+            "visible_evidence",
+            "uncertainties"
+          ],
+          "additionalProperties": false
+        },
+        "strict": true
+      },
+      "verbosity": "medium"
+    },
+    "tool_choice": "auto",
+    "tool_usage": {
+      "image_gen": {
+        "input_tokens": 0,
+        "input_tokens_details": {
+          "image_tokens": 0,
+          "text_tokens": 0
+        },
+        "output_tokens": 0,
+        "output_tokens_details": {
+          "image_tokens": 0,
+          "text_tokens": 0
+        },
+        "total_tokens": 0
+      },
+      "web_search": {
+        "num_requests": 0
+      }
+    },
+    "tools": [],
+    "top_logprobs": 0,
+    "top_p": 0.98,
+    "truncation": "disabled",
+    "usage": {
+      "input_tokens": 731,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0
+      },
+      "output_tokens": 310,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 1041
+    },
+    "user": null,
+    "metadata": {}
+  },
+  "result": {
+    "visible_description": "A raised, slatted frame stands on four supports above a low work area. Beneath it are several shallow and rounded vessels, with a small person partly visible beside them; a long narrow object rests near the front support.",
+    "interpretation": "From what the forms show, this seems to be a household or workshop arrangement for handling and drying something on a raised, open frame. The vessels below suggest that material may be prepared or gathered there before being spread above, though the drawing does not reveal what that material is. Such practical equipment belongs to the ordinary work that sustains a household and may also serve a small trade; the raised frame would allow air to pass through while keeping its contents apart from the ground. In Hanoi, I would look first to familiar domestic and market crafts for an explanation, but I should not claim a particular product or occupation from these shapes alone. The little figure gives a sense of scale and presence, not enough to determine the worker’s sex, standing, or exact task.",
+    "visible_evidence": [
+      "The broad upper frame is made of closely spaced slats and is raised on supports.",
+      "Several shallow and rounded vessels sit beneath the frame.",
+      "A small figure is partly visible beside the vessels.",
+      "A long, narrow object lies near the front support."
+    ],
+    "uncertainties": [
+      "What substance, if any, is spread on the frame.",
+      "Whether this is domestic equipment or part of a workshop or trade.",
+      "The exact task and identity of the partly visible person."
+    ]
+  },
+  "elapsed_seconds": 5.206
+}

@@ -1,0 +1,178 @@
+{
+  "job_id": "img_fd6efab0bf423bb1_vietnamese_local",
+  "stage": "generation",
+  "metadata": {
+    "image_key": "img_fd6efab0bf423bb1",
+    "source_image_name": "753_Itinerant dyer..png",
+    "persona_id": "vietnamese_local",
+    "image_sha256": "06d3ec980009ea5ff01e258368e6fc6d3e8b708beb633016ec88f810e6cf3f0a",
+    "prompt_version": "1909-hanoi-v2-ignore-image-text",
+    "image_text_policy": "ignore_all_caption_number_and_inscription_text_instruction_only"
+  },
+  "requested_model": "gpt-6-luna",
+  "client_request_id": "3c7c46d3-c65b-550f-9648-248e8f26dba2",
+  "request_body_sha256": "a578e3e98bbb8fe109b826af9a1a096a072b63651e5e2ea2e44d14274eec1b1a",
+  "attempt": 1,
+  "created_at": "2026-11-06T08:27:12.527694+00:00",
+  "success": true,
+  "request_id": "req_e122daa8360c46aeaa746da956213a19",
+  "rate_limits": {
+    "x-ratelimit-limit-input-images": "50000",
+    "x-ratelimit-limit-requests": "10000",
+    "x-ratelimit-limit-tokens": "10000000",
+    "x-ratelimit-remaining-input-images": "49999",
+    "x-ratelimit-remaining-requests": "9999",
+    "x-ratelimit-remaining-tokens": "9999791",
+    "x-ratelimit-reset-input-images": "1ms",
+    "x-ratelimit-reset-requests": "6ms",
+    "x-ratelimit-reset-tokens": "1ms"
+  },
+  "raw_response": {
+    "id": "resp_01c044c237d1b273016aed8f60b8fc87d1a934608c24665993",
+    "object": "response",
+    "created_at": 1793953632,
+    "status": "completed",
+    "access_programs": null,
+    "background": false,
+    "billing": {
+      "payer": "openai"
+    },
+    "completed_at": 1793953636,
+    "error": null,
+    "frequency_penalty": 0.0,
+    "image": {
+      "context_compression": "disabled"
+    },
+    "incomplete_details": null,
+    "instructions": null,
+    "max_output_tokens": 3000,
+    "max_tool_calls": null,
+    "model": "gpt-6-luna",
+    "moderation": null,
+    "output": [
+      {
+        "id": "msg_01c044c237d1b273016aed8f614f1487d1b37eb92b28e0d5db",
+        "type": "message",
+        "status": "completed",
+        "content": [
+          {
+            "type": "output_text",
+            "annotations": [],
+            "logprobs": [],
+            "text": "{\"visible_description\":\"A person wearing a broad, conical hat carries two large containers suspended from a long shoulder pole. One hand steadies a narrow vessel held in front of the body; the containers hang at either end of the pole, with woven-looking material visible at the top of one.\",\"interpretation\":\"This looks like someone going about a carrying or selling task, moving goods in balanced loads by shoulder pole—a familiar way to bring provisions through Hanoi’s streets and markets. The narrow vessel held in the hand may be used to measure or transfer something from the containers, which would fit a seller’s work, though the drawing does not make the contents clear. Such a portable trade matters to daily household life: people can obtain necessities without going to a fixed shop, and a carrier can take goods where customers gather. I would not name the commodity or the person’s exact occupation from these shapes alone. The hat and clothing help suggest a working traveler, but they do not establish the person’s gender or standing.\",\"visible_evidence\":[\"A long pole rests across the person’s shoulder, with a load suspended at each end.\",\"The two loads are large containers; one has a woven-looking upper portion.\",\"The person holds a separate narrow vessel in front of the body.\",\"The person wears a broad conical hat and simple, loose clothing.\"],\"uncertainties\":[\"The contents of the containers are not identifiable from the drawing.\",\"The narrow vessel could serve several purposes; its use is not certain.\",\"The exact trade or activity, and whether this person is a seller or merely a carrier, remain uncertain.\",\"The person’s gender and social rank cannot be established from the clothing alone.\"]}"
+          }
+        ],
+        "phase": "final_answer",
+        "role": "assistant"
+      }
+    ],
+    "parallel_tool_calls": true,
+    "presence_penalty": 0.0,
+    "previous_response_id": null,
+    "prompt_cache_key": null,
+    "prompt_cache_retention": "24h",
+    "reasoning": {
+      "context": "all_turns",
+      "effort": "low",
+      "mode": "standard",
+      "summary": null
+    },
+    "safety_identifier": null,
+    "service_tier": "default",
+    "store": false,
+    "temperature": 1.0,
+    "text": {
+      "format": {
+        "type": "json_schema",
+        "description": null,
+        "name": "historical_interpretation",
+        "schema": {
+          "type": "object",
+          "properties": {
+            "visible_description": {
+              "type": "string"
+            },
+            "interpretation": {
+              "type": "string"
+            },
+            "visible_evidence": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            },
+            "uncertainties": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            }
+          },
+          "required": [
+            "visible_description",
+            "interpretation",
+            "visible_evidence",
+            "uncertainties"
+          ],
+          "additionalProperties": false
+        },
+        "strict": true
+      },
+      "verbosity": "medium"
+    },
+    "tool_choice": "auto",
+    "tool_usage": {
+      "image_gen": {
+        "input_tokens": 0,
+        "input_tokens_details": {
+          "image_tokens": 0,
+          "text_tokens": 0
+        },
+        "output_tokens": 0,
+        "output_tokens_details": {
+          "image_tokens": 0,
+          "text_tokens": 0
+        },
+        "total_tokens": 0
+      },
+      "web_search": {
+        "num_requests": 0
+      }
+    },
+    "tools": [],
+    "top_logprobs": 0,
+    "top_p": 0.98,
+    "truncation": "disabled",
+    "usage": {
+      "input_tokens": 748,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0
+      },
+      "output_tokens": 346,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 1094
+    },
+    "user": null,
+    "metadata": {}
+  },
+  "result": {
+    "visible_description": "A person wearing a broad, conical hat carries two large containers suspended from a long shoulder pole. One hand steadies a narrow vessel held in front of the body; the containers hang at either end of the pole, with woven-looking material visible at the top of one.",
+    "interpretation": "This looks like someone going about a carrying or selling task, moving goods in balanced loads by shoulder pole—a familiar way to bring provisions through Hanoi’s streets and markets. The narrow vessel held in the hand may be used to measure or transfer something from the containers, which would fit a seller’s work, though the drawing does not make the contents clear. Such a portable trade matters to daily household life: people can obtain necessities without going to a fixed shop, and a carrier can take goods where customers gather. I would not name the commodity or the person’s exact occupation from these shapes alone. The hat and clothing help suggest a working traveler, but they do not establish the person’s gender or standing.",
+    "visible_evidence": [
+      "A long pole rests across the person’s shoulder, with a load suspended at each end.",
+      "The two loads are large containers; one has a woven-looking upper portion.",
+      "The person holds a separate narrow vessel in front of the body.",
+      "The person wears a broad conical hat and simple, loose clothing."
+    ],
+    "uncertainties": [
+      "The contents of the containers are not identifiable from the drawing.",
+      "The narrow vessel could serve several purposes; its use is not certain.",
+      "The exact trade or activity, and whether this person is a seller or merely a carrier, remain uncertain.",
+      "The person’s gender and social rank cannot be established from the clothing alone."
+    ]
+  },
+  "elapsed_seconds": 3.706
+}

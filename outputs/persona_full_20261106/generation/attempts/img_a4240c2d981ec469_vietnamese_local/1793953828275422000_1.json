@@ -1,0 +1,178 @@
+{
+  "job_id": "img_a4240c2d981ec469_vietnamese_local",
+  "stage": "generation",
+  "metadata": {
+    "image_key": "img_a4240c2d981ec469",
+    "source_image_name": "2876_Vase..png",
+    "persona_id": "vietnamese_local",
+    "image_sha256": "c1b9971c4d8d4b67cd1fc0f2c42bc8a9073d875ddee6f770cf4f78dbdb7e801f",
+    "prompt_version": "1909-hanoi-v2-ignore-image-text",
+    "image_text_policy": "ignore_all_caption_number_and_inscription_text_instruction_only"
+  },
+  "requested_model": "gpt-6-luna",
+  "client_request_id": "7be98e43-db09-5374-8974-5c1aa5c2f5ff",
+  "request_body_sha256": "4b2ffbff67277e1d36662242b20d9be92e92a093d461ed1b349f8c2023289d73",
+  "attempt": 1,
+  "created_at": "2026-11-06T08:30:28.275413+00:00",
+  "success": true,
+  "request_id": "req_aa70525d14714e43bee2596c3a4461ed",
+  "rate_limits": {
+    "x-ratelimit-limit-input-images": "50000",
+    "x-ratelimit-limit-requests": "10000",
+    "x-ratelimit-limit-tokens": "10000000",
+    "x-ratelimit-remaining-input-images": "49999",
+    "x-ratelimit-remaining-requests": "9999",
+    "x-ratelimit-remaining-tokens": "9999830",
+    "x-ratelimit-reset-input-images": "1ms",
+    "x-ratelimit-reset-requests": "6ms",
+    "x-ratelimit-reset-tokens": "1ms"
+  },
+  "raw_response": {
+    "id": "resp_00b10463ad4dc234016aed9024702887d18e384c90e5a3da9c",
+    "object": "response",
+    "created_at": 1793953828,
+    "status": "completed",
+    "access_programs": null,
+    "background": false,
+    "billing": {
+      "payer": "openai"
+    },
+    "completed_at": 1793953832,
+    "error": null,
+    "frequency_penalty": 0.0,
+    "image": {
+      "context_compression": "disabled"
+    },
+    "incomplete_details": null,
+    "instructions": null,
+    "max_output_tokens": 3000,
+    "max_tool_calls": null,
+    "model": "gpt-6-luna",
+    "moderation": null,
+    "output": [
+      {
+        "id": "msg_00b10463ad4dc234016aed902515f487d1836c6a3a71d9a1b8",
+        "type": "message",
+        "status": "completed",
+        "content": [
+          {
+            "type": "output_text",
+            "annotations": [],
+            "logprobs": [],
+            "text": "{\"visible_description\":\"The drawing shows a large, rounded vessel with a narrow, raised neck and a wide mouth. A small circular feature appears on the front of its body, and several bands encircle the shoulder below the neck.\",\"interpretation\":\"To my eye, this is a storage jar, probably made of fired clay, intended to hold a household supply rather than to serve as a small drinking vessel. Its broad belly would give it capacity and a stable base; the narrower mouth could help contain the contents, while still allowing access. Such jars belong to the practical arrangements of a home, where water or other provisions must be kept ready. The little round feature on the front is unusual in this simple outline; it might be a fitting or merely a mark of form, and I cannot say what it does. The drawing records the vessel as an object of everyday use, though it does not show where it stood or what a particular household kept inside it.\",\"visible_evidence\":[\"Broad, rounded body tapering toward a relatively narrow base.\",\"Raised neck and open-looking mouth above the shoulder.\",\"Several concentric bands at the shoulder and neck.\",\"Small circular feature on the front of the vessel.\"],\"uncertainties\":[\"The material is not certain from the outline alone; fired clay is a likely but unproven identification.\",\"The vessel's contents and exact household use are not shown.\",\"The purpose of the small circular feature is unclear.\",\"No scale, setting, or use in action is depicted.\"]}"
+          }
+        ],
+        "phase": "final_answer",
+        "role": "assistant"
+      }
+    ],
+    "parallel_tool_calls": true,
+    "presence_penalty": 0.0,
+    "previous_response_id": null,
+    "prompt_cache_key": null,
+    "prompt_cache_retention": "24h",
+    "reasoning": {
+      "context": "all_turns",
+      "effort": "low",
+      "mode": "standard",
+      "summary": null
+    },
+    "safety_identifier": null,
+    "service_tier": "default",
+    "store": false,
+    "temperature": 1.0,
+    "text": {
+      "format": {
+        "type": "json_schema",
+        "description": null,
+        "name": "historical_interpretation",
+        "schema": {
+          "type": "object",
+          "properties": {
+            "visible_description": {
+              "type": "string"
+            },
+            "interpretation": {
+              "type": "string"
+            },
+            "visible_evidence": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            },
+            "uncertainties": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            }
+          },
+          "required": [
+            "visible_description",
+            "interpretation",
+            "visible_evidence",
+            "uncertainties"
+          ],
+          "additionalProperties": false
+        },
+        "strict": true
+      },
+      "verbosity": "medium"
+    },
+    "tool_choice": "auto",
+    "tool_usage": {
+      "image_gen": {
+        "input_tokens": 0,
+        "input_tokens_details": {
+          "image_tokens": 0,
+          "text_tokens": 0
+        },
+        "output_tokens": 0,
+        "output_tokens_details": {
+          "image_tokens": 0,
+          "text_tokens": 0
+        },
+        "total_tokens": 0
+      },
+      "web_search": {
+        "num_requests": 0
+      }
+    },
+    "tools": [],
+    "top_logprobs": 0,
+    "top_p": 0.98,
+    "truncation": "disabled",
+    "usage": {
+      "input_tokens": 730,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0
+      },
+      "output_tokens": 310,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 1040
+    },
+    "user": null,
+    "metadata": {}
+  },
+  "result": {
+    "visible_description": "The drawing shows a large, rounded vessel with a narrow, raised neck and a wide mouth. A small circular feature appears on the front of its body, and several bands encircle the shoulder below the neck.",
+    "interpretation": "To my eye, this is a storage jar, probably made of fired clay, intended to hold a household supply rather than to serve as a small drinking vessel. Its broad belly would give it capacity and a stable base; the narrower mouth could help contain the contents, while still allowing access. Such jars belong to the practical arrangements of a home, where water or other provisions must be kept ready. The little round feature on the front is unusual in this simple outline; it might be a fitting or merely a mark of form, and I cannot say what it does. The drawing records the vessel as an object of everyday use, though it does not show where it stood or what a particular household kept inside it.",
+    "visible_evidence": [
+      "Broad, rounded body tapering toward a relatively narrow base.",
+      "Raised neck and open-looking mouth above the shoulder.",
+      "Several concentric bands at the shoulder and neck.",
+      "Small circular feature on the front of the vessel."
+    ],
+    "uncertainties": [
+      "The material is not certain from the outline alone; fired clay is a likely but unproven identification.",
+      "The vessel's contents and exact household use are not shown.",
+      "The purpose of the small circular feature is unclear.",
+      "No scale, setting, or use in action is depicted."
+    ]
+  },
+  "elapsed_seconds": 4.384
+}

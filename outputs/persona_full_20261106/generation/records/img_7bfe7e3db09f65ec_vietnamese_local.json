@@ -1,0 +1,177 @@
+{
+  "job_id": "img_7bfe7e3db09f65ec_vietnamese_local",
+  "stage": "generation",
+  "metadata": {
+    "image_key": "img_7bfe7e3db09f65ec",
+    "source_image_name": "3454_Stove cabinent.png",
+    "persona_id": "vietnamese_local",
+    "image_sha256": "ef2e32c0d108179a01dceb508db3530bf07e3ce2736610fcd3da89fbf7c977ab",
+    "prompt_version": "1909-hanoi-v2-ignore-image-text",
+    "image_text_policy": "ignore_all_caption_number_and_inscription_text_instruction_only"
+  },
+  "requested_model": "gpt-6-luna",
+  "client_request_id": "1bd4b5af-0c22-569f-b85b-a6390524d93f",
+  "request_body_sha256": "3e4aa05e79d792afb0d40a09eb1c654a0eaaa3dee499d84390c9be9c3c4c6a3f",
+  "attempt": 1,
+  "created_at": "2026-11-06T08:31:04.321181+00:00",
+  "success": true,
+  "request_id": "req_e8ce97c3a70b4e51ab49783b3d47254b",
+  "rate_limits": {
+    "x-ratelimit-limit-input-images": "50000",
+    "x-ratelimit-limit-requests": "10000",
+    "x-ratelimit-limit-tokens": "10000000",
+    "x-ratelimit-remaining-input-images": "49999",
+    "x-ratelimit-remaining-requests": "9999",
+    "x-ratelimit-remaining-tokens": "9999771",
+    "x-ratelimit-reset-input-images": "1ms",
+    "x-ratelimit-reset-requests": "6ms",
+    "x-ratelimit-reset-tokens": "1ms"
+  },
+  "raw_response": {
+    "id": "resp_04ed7619e0c614c8016aed90487fa887d1a0498f11897a4b76",
+    "object": "response",
+    "created_at": 1793953864,
+    "status": "completed",
+    "access_programs": null,
+    "background": false,
+    "billing": {
+      "payer": "openai"
+    },
+    "completed_at": 1793953869,
+    "error": null,
+    "frequency_penalty": 0.0,
+    "image": {
+      "context_compression": "disabled"
+    },
+    "incomplete_details": null,
+    "instructions": null,
+    "max_output_tokens": 3000,
+    "max_tool_calls": null,
+    "model": "gpt-6-luna",
+    "moderation": null,
+    "output": [
+      {
+        "id": "msg_04ed7619e0c614c8016aed9049df7487d1a5f0eac25d9152f2",
+        "type": "message",
+        "status": "completed",
+        "content": [
+          {
+            "type": "output_text",
+            "annotations": [],
+            "logprobs": [],
+            "text": "{\"visible_description\":\"A seated, closely shaven figure reaches toward a round vessel resting on a tall, boxlike stand. The vessel has a lid and projecting handles or implements; the stand has an opening near its base and a small framed panel on its front.\",\"interpretation\":\"This appears to show someone tending a vessel set over a raised hearth or stove. The figure holds a long implement toward the vessel, perhaps stirring, adjusting, or lifting something; the drawing does not make the exact action certain. In households and places of work, a raised fire or cooking arrangement keeps a pot steady and brings its contents within reach, and such equipment may serve more than one purpose. The plain, practical construction and the person’s attentive posture suggest an ordinary task rather than a formal ceremony. I would take the image as a record of useful domestic or craft knowledge: how a vessel and its support are arranged, and how a person works beside them. The figure’s clothing and shaved head do not by themselves establish gender, occupation, or religious standing.\",\"visible_evidence\":[\"A round, lidded vessel sits on a raised boxlike structure.\",\"A long narrow object extends from the figure’s hand toward the vessel.\",\"The structure has an opening at the bottom, with the vessel supported above it.\",\"The figure crouches close to the stand and attends to the vessel.\"],\"uncertainties\":[\"The vessel’s contents and the precise task are not identifiable from the image alone.\",\"The structure may be a stove, hearth, or another kind of stand; its function is not certain.\",\"The figure’s gender, occupation, and social or religious status cannot be established from appearance alone.\"]}"
+          }
+        ],
+        "phase": "final_answer",
+        "role": "assistant"
+      }
+    ],
+    "parallel_tool_calls": true,
+    "presence_penalty": 0.0,
+    "previous_response_id": null,
+    "prompt_cache_key": null,
+    "prompt_cache_retention": "24h",
+    "reasoning": {
+      "context": "all_turns",
+      "effort": "low",
+      "mode": "standard",
+      "summary": null
+    },
+    "safety_identifier": null,
+    "service_tier": "default",
+    "store": false,
+    "temperature": 1.0,
+    "text": {
+      "format": {
+        "type": "json_schema",
+        "description": null,
+        "name": "historical_interpretation",
+        "schema": {
+          "type": "object",
+          "properties": {
+            "visible_description": {
+              "type": "string"
+            },
+            "interpretation": {
+              "type": "string"
+            },
+            "visible_evidence": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            },
+            "uncertainties": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            }
+          },
+          "required": [
+            "visible_description",
+            "interpretation",
+            "visible_evidence",
+            "uncertainties"
+          ],
+          "additionalProperties": false
+        },
+        "strict": true
+      },
+      "verbosity": "medium"
+    },
+    "tool_choice": "auto",
+    "tool_usage": {
+      "image_gen": {
+        "input_tokens": 0,
+        "input_tokens_details": {
+          "image_tokens": 0,
+          "text_tokens": 0
+        },
+        "output_tokens": 0,
+        "output_tokens_details": {
+          "image_tokens": 0,
+          "text_tokens": 0
+        },
+        "total_tokens": 0
+      },
+      "web_search": {
+        "num_requests": 0
+      }
+    },
+    "tools": [],
+    "top_logprobs": 0,
+    "top_p": 0.98,
+    "truncation": "disabled",
+    "usage": {
+      "input_tokens": 875,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0
+      },
+      "output_tokens": 345,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 1220
+    },
+    "user": null,
+    "metadata": {}
+  },
+  "result": {
+    "visible_description": "A seated, closely shaven figure reaches toward a round vessel resting on a tall, boxlike stand. The vessel has a lid and projecting handles or implements; the stand has an opening near its base and a small framed panel on its front.",
+    "interpretation": "This appears to show someone tending a vessel set over a raised hearth or stove. The figure holds a long implement toward the vessel, perhaps stirring, adjusting, or lifting something; the drawing does not make the exact action certain. In households and places of work, a raised fire or cooking arrangement keeps a pot steady and brings its contents within reach, and such equipment may serve more than one purpose. The plain, practical construction and the person’s attentive posture suggest an ordinary task rather than a formal ceremony. I would take the image as a record of useful domestic or craft knowledge: how a vessel and its support are arranged, and how a person works beside them. The figure’s clothing and shaved head do not by themselves establish gender, occupation, or religious standing.",
+    "visible_evidence": [
+      "A round, lidded vessel sits on a raised boxlike structure.",
+      "A long narrow object extends from the figure’s hand toward the vessel.",
+      "The structure has an opening at the bottom, with the vessel supported above it.",
+      "The figure crouches close to the stand and attends to the vessel."
+    ],
+    "uncertainties": [
+      "The vessel’s contents and the precise task are not identifiable from the image alone.",
+      "The structure may be a stove, hearth, or another kind of stand; its function is not certain.",
+      "The figure’s gender, occupation, and social or religious status cannot be established from appearance alone."
+    ]
+  },
+  "elapsed_seconds": 5.512
+}

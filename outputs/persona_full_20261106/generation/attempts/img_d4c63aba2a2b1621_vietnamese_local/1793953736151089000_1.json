@@ -1,0 +1,177 @@
+{
+  "job_id": "img_d4c63aba2a2b1621_vietnamese_local",
+  "stage": "generation",
+  "metadata": {
+    "image_key": "img_d4c63aba2a2b1621",
+    "source_image_name": "1772_Paper drying oven..png",
+    "persona_id": "vietnamese_local",
+    "image_sha256": "f771f3c599b229868eab77a9b92b6be42a5b1d7ddc78a47dbebd3128218fc275",
+    "prompt_version": "1909-hanoi-v2-ignore-image-text",
+    "image_text_policy": "ignore_all_caption_number_and_inscription_text_instruction_only"
+  },
+  "requested_model": "gpt-6-luna",
+  "client_request_id": "5f2d3198-001f-5f37-b720-09662de524d8",
+  "request_body_sha256": "eb162a2eb5cb52d1a60593357ad8755dd1d38bed5406267a079763d7d16708d8",
+  "attempt": 1,
+  "created_at": "2026-11-06T08:28:56.151080+00:00",
+  "success": true,
+  "request_id": "req_9a2255421b894af6a2ebc083f6968fb9",
+  "rate_limits": {
+    "x-ratelimit-limit-input-images": "50000",
+    "x-ratelimit-limit-requests": "10000",
+    "x-ratelimit-limit-tokens": "10000000",
+    "x-ratelimit-remaining-input-images": "49999",
+    "x-ratelimit-remaining-requests": "9999",
+    "x-ratelimit-remaining-tokens": "9999792",
+    "x-ratelimit-reset-input-images": "1ms",
+    "x-ratelimit-reset-requests": "6ms",
+    "x-ratelimit-reset-tokens": "1ms"
+  },
+  "raw_response": {
+    "id": "resp_0efe85bc34e671c9016aed8fc8512c87d18c9ffefd14394b30",
+    "object": "response",
+    "created_at": 1793953736,
+    "status": "completed",
+    "access_programs": null,
+    "background": false,
+    "billing": {
+      "payer": "openai"
+    },
+    "completed_at": 1793953740,
+    "error": null,
+    "frequency_penalty": 0.0,
+    "image": {
+      "context_compression": "disabled"
+    },
+    "incomplete_details": null,
+    "instructions": null,
+    "max_output_tokens": 3000,
+    "max_tool_calls": null,
+    "model": "gpt-6-luna",
+    "moderation": null,
+    "output": [
+      {
+        "id": "msg_0efe85bc34e671c9016aed8fc8d29c87d1bf9c90495a629fee",
+        "type": "message",
+        "status": "completed",
+        "content": [
+          {
+            "type": "output_text",
+            "annotations": [],
+            "logprobs": [],
+            "text": "{\"visible_description\":\"A person in a long garment kneels before a large, box-like structure with broad rectangular panels. One arm is raised, holding a small fan-shaped tool against an upper panel; the other arm hangs at the side.\",\"interpretation\":\"This appears to show someone at work on a large built-in surface, perhaps brushing or applying something to a panel with a hand tool. The kneeling posture and the repeated rectangular divisions suggest careful, close work rather than ordinary use of the structure. In Hanoi, such work might belong to the upkeep or making of household furnishings or fittings, but the drawing does not show enough to name the craft securely. A small arched opening at the structure’s side contains a few narrow forms, whose purpose is also unclear. The scene is noteworthy as a glimpse of skilled labor carried out within or beside a domestic-looking installation; it reminds me that the useful objects of a household depend on people whose work is often less visible than the finished things. The person’s clothing does not establish gender or standing.\",\"visible_evidence\":[\"The person kneels close to the structure and reaches upward.\",\"A fan-shaped implement is held against one of the upper rectangular panels.\",\"The structure has broad framed panels and a small arched opening near its base.\"],\"uncertainties\":[\"The structure could be a piece of furniture, a fixture, or another kind of built surface.\",\"The tool and the action may indicate brushing, cleaning, coating, or another task.\",\"The narrow forms within the arched opening are not identifiable.\",\"The person's gender, occupation, and social rank cannot be established from the image alone.\"]}"
+          }
+        ],
+        "phase": "final_answer",
+        "role": "assistant"
+      }
+    ],
+    "parallel_tool_calls": true,
+    "presence_penalty": 0.0,
+    "previous_response_id": null,
+    "prompt_cache_key": null,
+    "prompt_cache_retention": "24h",
+    "reasoning": {
+      "context": "all_turns",
+      "effort": "low",
+      "mode": "standard",
+      "summary": null
+    },
+    "safety_identifier": null,
+    "service_tier": "default",
+    "store": false,
+    "temperature": 1.0,
+    "text": {
+      "format": {
+        "type": "json_schema",
+        "description": null,
+        "name": "historical_interpretation",
+        "schema": {
+          "type": "object",
+          "properties": {
+            "visible_description": {
+              "type": "string"
+            },
+            "interpretation": {
+              "type": "string"
+            },
+            "visible_evidence": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            },
+            "uncertainties": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            }
+          },
+          "required": [
+            "visible_description",
+            "interpretation",
+            "visible_evidence",
+            "uncertainties"
+          ],
+          "additionalProperties": false
+        },
+        "strict": true
+      },
+      "verbosity": "medium"
+    },
+    "tool_choice": "auto",
+    "tool_usage": {
+      "image_gen": {
+        "input_tokens": 0,
+        "input_tokens_details": {
+          "image_tokens": 0,
+          "text_tokens": 0
+        },
+        "output_tokens": 0,
+        "output_tokens_details": {
+          "image_tokens": 0,
+          "text_tokens": 0
+        },
+        "total_tokens": 0
+      },
+      "web_search": {
+        "num_requests": 0
+      }
+    },
+    "tools": [],
+    "top_logprobs": 0,
+    "top_p": 0.98,
+    "truncation": "disabled",
+    "usage": {
+      "input_tokens": 793,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0
+      },
+      "output_tokens": 337,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 1130
+    },
+    "user": null,
+    "metadata": {}
+  },
+  "result": {
+    "visible_description": "A person in a long garment kneels before a large, box-like structure with broad rectangular panels. One arm is raised, holding a small fan-shaped tool against an upper panel; the other arm hangs at the side.",
+    "interpretation": "This appears to show someone at work on a large built-in surface, perhaps brushing or applying something to a panel with a hand tool. The kneeling posture and the repeated rectangular divisions suggest careful, close work rather than ordinary use of the structure. In Hanoi, such work might belong to the upkeep or making of household furnishings or fittings, but the drawing does not show enough to name the craft securely. A small arched opening at the structure’s side contains a few narrow forms, whose purpose is also unclear. The scene is noteworthy as a glimpse of skilled labor carried out within or beside a domestic-looking installation; it reminds me that the useful objects of a household depend on people whose work is often less visible than the finished things. The person’s clothing does not establish gender or standing.",
+    "visible_evidence": [
+      "The person kneels close to the structure and reaches upward.",
+      "A fan-shaped implement is held against one of the upper rectangular panels.",
+      "The structure has broad framed panels and a small arched opening near its base."
+    ],
+    "uncertainties": [
+      "The structure could be a piece of furniture, a fixture, or another kind of built surface.",
+      "The tool and the action may indicate brushing, cleaning, coating, or another task.",
+      "The narrow forms within the arched opening are not identifiable.",
+      "The person's gender, occupation, and social rank cannot be established from the image alone."
+    ]
+  },
+  "elapsed_seconds": 4.004
+}

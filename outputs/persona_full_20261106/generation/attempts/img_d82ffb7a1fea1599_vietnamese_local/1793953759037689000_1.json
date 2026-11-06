@@ -1,0 +1,176 @@
+{
+  "job_id": "img_d82ffb7a1fea1599_vietnamese_local",
+  "stage": "generation",
+  "metadata": {
+    "image_key": "img_d82ffb7a1fea1599",
+    "source_image_name": "2087_Wooden shoe..png",
+    "persona_id": "vietnamese_local",
+    "image_sha256": "8938988d27e8023e72888730bd09012ffd1f943b05d4851afdfad633e7a60447",
+    "prompt_version": "1909-hanoi-v2-ignore-image-text",
+    "image_text_policy": "ignore_all_caption_number_and_inscription_text_instruction_only"
+  },
+  "requested_model": "gpt-6-luna",
+  "client_request_id": "a8ef82ae-a431-569e-998f-a9bf20c10e9c",
+  "request_body_sha256": "9bd570ebb5ed23b25b2c0fd5c65f68d769676a999945c43ef8db2669300cba4f",
+  "attempt": 1,
+  "created_at": "2026-11-06T08:29:19.037680+00:00",
+  "success": true,
+  "request_id": "req_d07e10c085874942b9b613b4a7d04718",
+  "rate_limits": {
+    "x-ratelimit-limit-input-images": "50000",
+    "x-ratelimit-limit-requests": "10000",
+    "x-ratelimit-limit-tokens": "10000000",
+    "x-ratelimit-remaining-input-images": "49999",
+    "x-ratelimit-remaining-requests": "9999",
+    "x-ratelimit-remaining-tokens": "9999823",
+    "x-ratelimit-reset-input-images": "1ms",
+    "x-ratelimit-reset-requests": "6ms",
+    "x-ratelimit-reset-tokens": "1ms"
+  },
+  "raw_response": {
+    "id": "resp_04f692f32990431a016aed8fdf2c3887d1b97301c7e27804fe",
+    "object": "response",
+    "created_at": 1793953759,
+    "status": "completed",
+    "access_programs": null,
+    "background": false,
+    "billing": {
+      "payer": "openai"
+    },
+    "completed_at": 1793953763,
+    "error": null,
+    "frequency_penalty": 0.0,
+    "image": {
+      "context_compression": "disabled"
+    },
+    "incomplete_details": null,
+    "instructions": null,
+    "max_output_tokens": 3000,
+    "max_tool_calls": null,
+    "model": "gpt-6-luna",
+    "moderation": null,
+    "output": [
+      {
+        "id": "msg_04f692f32990431a016aed8fe010e487d19cf6a8c249b7455d",
+        "type": "message",
+        "status": "completed",
+        "content": [
+          {
+            "type": "output_text",
+            "annotations": [],
+            "logprobs": [],
+            "text": "{\"visible_description\":\"The drawing shows a single, elongated sandal-like object, viewed from above, with a broad rounded heel and a narrower toe. Curving straps or raised bands cross the foot opening and connect to ornamental, curling forms near the sides and front.\",\"interpretation\":\"From what is shown, this appears to be a carefully made sandal rather than a plain work shoe. Its shaped sole and elaborate raised straps suggest footwear intended to be seen as well as worn, perhaps for a formal occasion or by someone able to afford skilled workmanship. In Hanoi, sandals and shoes belong to ordinary movement through streets and household spaces, but decoration can distinguish an object from the simplest daily pair. The drawing gives no wearer or setting, so I cannot say who would use it, or whether it belongs to a particular ceremony or trade. Nor can I identify the material with confidence from the outline alone. Still, the ornament and balanced design make the sandal noteworthy as an example of how a useful household object may also express care, taste, and the maker’s craft.\",\"visible_evidence\":[\"One isolated, elongated sole-like form is shown from above.\",\"The front is narrower than the rounded rear.\",\"Raised curved bands cross the opening and meet ornamental curls along the sides.\"],\"uncertainties\":[\"The material of the sole and straps is not identifiable from the drawing alone.\",\"It is uncertain whether the sandal is for everyday wear, formal use, or a particular customary occasion.\",\"The wearer’s gender, rank, and occupation cannot be determined from the object.\"]}"
+          }
+        ],
+        "phase": "final_answer",
+        "role": "assistant"
+      }
+    ],
+    "parallel_tool_calls": true,
+    "presence_penalty": 0.0,
+    "previous_response_id": null,
+    "prompt_cache_key": null,
+    "prompt_cache_retention": "24h",
+    "reasoning": {
+      "context": "all_turns",
+      "effort": "low",
+      "mode": "standard",
+      "summary": null
+    },
+    "safety_identifier": null,
+    "service_tier": "default",
+    "store": false,
+    "temperature": 1.0,
+    "text": {
+      "format": {
+        "type": "json_schema",
+        "description": null,
+        "name": "historical_interpretation",
+        "schema": {
+          "type": "object",
+          "properties": {
+            "visible_description": {
+              "type": "string"
+            },
+            "interpretation": {
+              "type": "string"
+            },
+            "visible_evidence": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            },
+            "uncertainties": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            }
+          },
+          "required": [
+            "visible_description",
+            "interpretation",
+            "visible_evidence",
+            "uncertainties"
+          ],
+          "additionalProperties": false
+        },
+        "strict": true
+      },
+      "verbosity": "medium"
+    },
+    "tool_choice": "auto",
+    "tool_usage": {
+      "image_gen": {
+        "input_tokens": 0,
+        "input_tokens_details": {
+          "image_tokens": 0,
+          "text_tokens": 0
+        },
+        "output_tokens": 0,
+        "output_tokens_details": {
+          "image_tokens": 0,
+          "text_tokens": 0
+        },
+        "total_tokens": 0
+      },
+      "web_search": {
+        "num_requests": 0
+      }
+    },
+    "tools": [],
+    "top_logprobs": 0,
+    "top_p": 0.98,
+    "truncation": "disabled",
+    "usage": {
+      "input_tokens": 727,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0
+      },
+      "output_tokens": 317,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 1044
+    },
+    "user": null,
+    "metadata": {}
+  },
+  "result": {
+    "visible_description": "The drawing shows a single, elongated sandal-like object, viewed from above, with a broad rounded heel and a narrower toe. Curving straps or raised bands cross the foot opening and connect to ornamental, curling forms near the sides and front.",
+    "interpretation": "From what is shown, this appears to be a carefully made sandal rather than a plain work shoe. Its shaped sole and elaborate raised straps suggest footwear intended to be seen as well as worn, perhaps for a formal occasion or by someone able to afford skilled workmanship. In Hanoi, sandals and shoes belong to ordinary movement through streets and household spaces, but decoration can distinguish an object from the simplest daily pair. The drawing gives no wearer or setting, so I cannot say who would use it, or whether it belongs to a particular ceremony or trade. Nor can I identify the material with confidence from the outline alone. Still, the ornament and balanced design make the sandal noteworthy as an example of how a useful household object may also express care, taste, and the maker’s craft.",
+    "visible_evidence": [
+      "One isolated, elongated sole-like form is shown from above.",
+      "The front is narrower than the rounded rear.",
+      "Raised curved bands cross the opening and meet ornamental curls along the sides."
+    ],
+    "uncertainties": [
+      "The material of the sole and straps is not identifiable from the drawing alone.",
+      "It is uncertain whether the sandal is for everyday wear, formal use, or a particular customary occasion.",
+      "The wearer’s gender, rank, and occupation cannot be determined from the object."
+    ]
+  },
+  "elapsed_seconds": 4.463
+}

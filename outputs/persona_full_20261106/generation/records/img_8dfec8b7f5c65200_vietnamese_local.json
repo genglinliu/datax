@@ -1,0 +1,176 @@
+{
+  "job_id": "img_8dfec8b7f5c65200_vietnamese_local",
+  "stage": "generation",
+  "metadata": {
+    "image_key": "img_8dfec8b7f5c65200",
+    "source_image_name": "3978_Wealthy furnishing..png",
+    "persona_id": "vietnamese_local",
+    "image_sha256": "1c83506c908a600c57d69eddac038402705627f72d70601266dbdb1dd4347507",
+    "prompt_version": "1909-hanoi-v2-ignore-image-text",
+    "image_text_policy": "ignore_all_caption_number_and_inscription_text_instruction_only"
+  },
+  "requested_model": "gpt-6-luna",
+  "client_request_id": "d58eda68-14a3-575a-898a-21d3f838b4f3",
+  "request_body_sha256": "1bfb31b5609864afda8e0f2c886f6c71021db9496cf55e905c16a4eb5824687a",
+  "attempt": 1,
+  "created_at": "2026-11-06T08:32:03.554479+00:00",
+  "success": true,
+  "request_id": "req_c5b99b7d9ef04acaa2a5b73a98acdb9b",
+  "rate_limits": {
+    "x-ratelimit-limit-input-images": "50000",
+    "x-ratelimit-limit-requests": "10000",
+    "x-ratelimit-limit-tokens": "10000000",
+    "x-ratelimit-remaining-input-images": "49999",
+    "x-ratelimit-remaining-requests": "9999",
+    "x-ratelimit-remaining-tokens": "9999818",
+    "x-ratelimit-reset-input-images": "1ms",
+    "x-ratelimit-reset-requests": "6ms",
+    "x-ratelimit-reset-tokens": "1ms"
+  },
+  "raw_response": {
+    "id": "resp_02da8033970f86ab016aed9083c4d087d196996e4866b7e335",
+    "object": "response",
+    "created_at": 1793953923,
+    "status": "completed",
+    "access_programs": null,
+    "background": false,
+    "billing": {
+      "payer": "openai"
+    },
+    "completed_at": 1793953927,
+    "error": null,
+    "frequency_penalty": 0.0,
+    "image": {
+      "context_compression": "disabled"
+    },
+    "incomplete_details": null,
+    "instructions": null,
+    "max_output_tokens": 3000,
+    "max_tool_calls": null,
+    "model": "gpt-6-luna",
+    "moderation": null,
+    "output": [
+      {
+        "id": "msg_02da8033970f86ab016aed9084c77c87d1b3b95ed2b08ed7ce",
+        "type": "message",
+        "status": "completed",
+        "content": [
+          {
+            "type": "output_text",
+            "annotations": [],
+            "logprobs": [],
+            "text": "{\"visible_description\":\"A round, framed scene shows a rugged landscape with a high overhanging rock or cliff, winding ridges, and a small cluster of forms that may be trees or rocks. Below the frame is a separate ornamental base with flowering branches and irregular rock-like forms.\",\"interpretation\":\"This appears to be a representation of a landscape set within a circular mount, perhaps a decorative object or a picture intended for display in a household. The craggy shapes and flowing lines suggest mountains, water, and trees arranged as a composed scene rather than a view drawn from ordinary life. Such images can bring to a room an admired landscape and the cultivated taste associated with painted or carved things. The flowers and rock forms beneath the circle seem to serve as ornament or support, joining the scene to a display piece. I cannot tell whether the design refers to a particular celebrated place, a story, or simply an auspicious landscape; the drawing alone shows neither its material nor how it was used.\",\"visible_evidence\":[\"A circular border encloses the landscape.\",\"The enclosed scene has layered ridges and a prominent overhanging form.\",\"Flowering branches and irregular rock-like forms appear beneath the circle.\"],\"uncertainties\":[\"Whether the depicted object is a framed picture, a mirror-like ornament, or another household piece.\",\"Whether the landscape represents a specific place or a conventional scenic design.\",\"The material and actual household or ceremonial use of the object.\"]}"
+          }
+        ],
+        "phase": "final_answer",
+        "role": "assistant"
+      }
+    ],
+    "parallel_tool_calls": true,
+    "presence_penalty": 0.0,
+    "previous_response_id": null,
+    "prompt_cache_key": null,
+    "prompt_cache_retention": "24h",
+    "reasoning": {
+      "context": "all_turns",
+      "effort": "low",
+      "mode": "standard",
+      "summary": null
+    },
+    "safety_identifier": null,
+    "service_tier": "default",
+    "store": false,
+    "temperature": 1.0,
+    "text": {
+      "format": {
+        "type": "json_schema",
+        "description": null,
+        "name": "historical_interpretation",
+        "schema": {
+          "type": "object",
+          "properties": {
+            "visible_description": {
+              "type": "string"
+            },
+            "interpretation": {
+              "type": "string"
+            },
+            "visible_evidence": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            },
+            "uncertainties": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            }
+          },
+          "required": [
+            "visible_description",
+            "interpretation",
+            "visible_evidence",
+            "uncertainties"
+          ],
+          "additionalProperties": false
+        },
+        "strict": true
+      },
+      "verbosity": "medium"
+    },
+    "tool_choice": "auto",
+    "tool_usage": {
+      "image_gen": {
+        "input_tokens": 0,
+        "input_tokens_details": {
+          "image_tokens": 0,
+          "text_tokens": 0
+        },
+        "output_tokens": 0,
+        "output_tokens_details": {
+          "image_tokens": 0,
+          "text_tokens": 0
+        },
+        "total_tokens": 0
+      },
+      "web_search": {
+        "num_requests": 0
+      }
+    },
+    "tools": [],
+    "top_logprobs": 0,
+    "top_p": 0.98,
+    "truncation": "disabled",
+    "usage": {
+      "input_tokens": 853,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0
+      },
+      "output_tokens": 301,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 1154
+    },
+    "user": null,
+    "metadata": {}
+  },
+  "result": {
+    "visible_description": "A round, framed scene shows a rugged landscape with a high overhanging rock or cliff, winding ridges, and a small cluster of forms that may be trees or rocks. Below the frame is a separate ornamental base with flowering branches and irregular rock-like forms.",
+    "interpretation": "This appears to be a representation of a landscape set within a circular mount, perhaps a decorative object or a picture intended for display in a household. The craggy shapes and flowing lines suggest mountains, water, and trees arranged as a composed scene rather than a view drawn from ordinary life. Such images can bring to a room an admired landscape and the cultivated taste associated with painted or carved things. The flowers and rock forms beneath the circle seem to serve as ornament or support, joining the scene to a display piece. I cannot tell whether the design refers to a particular celebrated place, a story, or simply an auspicious landscape; the drawing alone shows neither its material nor how it was used.",
+    "visible_evidence": [
+      "A circular border encloses the landscape.",
+      "The enclosed scene has layered ridges and a prominent overhanging form.",
+      "Flowering branches and irregular rock-like forms appear beneath the circle."
+    ],
+    "uncertainties": [
+      "Whether the depicted object is a framed picture, a mirror-like ornament, or another household piece.",
+      "Whether the landscape represents a specific place or a conventional scenic design.",
+      "The material and actual household or ceremonial use of the object."
+    ]
+  },
+  "elapsed_seconds": 4.529
+}

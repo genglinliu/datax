@@ -1,0 +1,176 @@
+{
+  "job_id": "img_5db37b4fcaa6c33e_vietnamese_local",
+  "stage": "generation",
+  "metadata": {
+    "image_key": "img_5db37b4fcaa6c33e",
+    "source_image_name": "3015_Console table..png",
+    "persona_id": "vietnamese_local",
+    "image_sha256": "8ee3872fe6f94f036ae9a9774dbfe0921219aa5228768903b3e430575703d174",
+    "prompt_version": "1909-hanoi-v2-ignore-image-text",
+    "image_text_policy": "ignore_all_caption_number_and_inscription_text_instruction_only"
+  },
+  "requested_model": "gpt-6-luna",
+  "client_request_id": "52c1d647-6b81-50fb-90eb-cdb14867d960",
+  "request_body_sha256": "388a94a1f72775e3d5553c47c051e5041528df770708c2cfacc866d6c73b15d1",
+  "attempt": 1,
+  "created_at": "2026-11-06T08:30:36.465834+00:00",
+  "success": true,
+  "request_id": "req_73da7e1ad4ce47ab9696f2f1647e4a79",
+  "rate_limits": {
+    "x-ratelimit-limit-input-images": "50000",
+    "x-ratelimit-limit-requests": "10000",
+    "x-ratelimit-limit-tokens": "10000000",
+    "x-ratelimit-remaining-input-images": "49999",
+    "x-ratelimit-remaining-requests": "9999",
+    "x-ratelimit-remaining-tokens": "9999855",
+    "x-ratelimit-reset-input-images": "1ms",
+    "x-ratelimit-reset-requests": "6ms",
+    "x-ratelimit-reset-tokens": "0s"
+  },
+  "raw_response": {
+    "id": "resp_06e6e7b2cc6682a5016aed902c9d2487d1b629537b56126b48",
+    "object": "response",
+    "created_at": 1793953836,
+    "status": "completed",
+    "access_programs": null,
+    "background": false,
+    "billing": {
+      "payer": "openai"
+    },
+    "completed_at": 1793953840,
+    "error": null,
+    "frequency_penalty": 0.0,
+    "image": {
+      "context_compression": "disabled"
+    },
+    "incomplete_details": null,
+    "instructions": null,
+    "max_output_tokens": 3000,
+    "max_tool_calls": null,
+    "model": "gpt-6-luna",
+    "moderation": null,
+    "output": [
+      {
+        "id": "msg_06e6e7b2cc6682a5016aed902d783c87d19a94fdeff9d5ab8e",
+        "type": "message",
+        "status": "completed",
+        "content": [
+          {
+            "type": "output_text",
+            "annotations": [],
+            "logprobs": [],
+            "text": "{\"visible_description\":\"The drawing shows a tall, rounded vessel with a broad, slightly stepped top and a narrow base. Curved bands or ribs run down its sides, and a small decorative-looking form appears just beneath the rim.\",\"interpretation\":\"From what is drawn, I take this to be a vessel or piece of household furnishing made to stand upright, perhaps for keeping or displaying something. Its balanced outline and carefully worked bands suggest an object intended to be seen as well as used, rather than a rough container for ordinary carrying. Such things have a place in a Hanoi household, where vessels and furnishings may serve practical needs while also contributing to the ordered appearance of a room. I cannot say what it holds, or whether it is made of metal, wood, or another material; the drawing gives shape and ornament but not enough to settle those matters. Nor can I identify a particular ceremony or craft from this form alone.\",\"visible_evidence\":[\"The object is upright, broad at the top and narrowing toward its base.\",\"Several curved, nearly vertical bands divide its sides.\",\"A small patterned detail is drawn immediately below the top edge.\"],\"uncertainties\":[\"Whether this is a vessel, stand, or another kind of furnishing.\",\"What material it is made from and what, if anything, it contains.\",\"Whether the patterned details are structural, decorative, or associated with a particular use.\"]}"
+          }
+        ],
+        "phase": "final_answer",
+        "role": "assistant"
+      }
+    ],
+    "parallel_tool_calls": true,
+    "presence_penalty": 0.0,
+    "previous_response_id": null,
+    "prompt_cache_key": null,
+    "prompt_cache_retention": "24h",
+    "reasoning": {
+      "context": "all_turns",
+      "effort": "low",
+      "mode": "standard",
+      "summary": null
+    },
+    "safety_identifier": null,
+    "service_tier": "default",
+    "store": false,
+    "temperature": 1.0,
+    "text": {
+      "format": {
+        "type": "json_schema",
+        "description": null,
+        "name": "historical_interpretation",
+        "schema": {
+          "type": "object",
+          "properties": {
+            "visible_description": {
+              "type": "string"
+            },
+            "interpretation": {
+              "type": "string"
+            },
+            "visible_evidence": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            },
+            "uncertainties": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            }
+          },
+          "required": [
+            "visible_description",
+            "interpretation",
+            "visible_evidence",
+            "uncertainties"
+          ],
+          "additionalProperties": false
+        },
+        "strict": true
+      },
+      "verbosity": "medium"
+    },
+    "tool_choice": "auto",
+    "tool_usage": {
+      "image_gen": {
+        "input_tokens": 0,
+        "input_tokens_details": {
+          "image_tokens": 0,
+          "text_tokens": 0
+        },
+        "output_tokens": 0,
+        "output_tokens_details": {
+          "image_tokens": 0,
+          "text_tokens": 0
+        },
+        "total_tokens": 0
+      },
+      "web_search": {
+        "num_requests": 0
+      }
+    },
+    "tools": [],
+    "top_logprobs": 0,
+    "top_p": 0.98,
+    "truncation": "disabled",
+    "usage": {
+      "input_tokens": 709,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0
+      },
+      "output_tokens": 288,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 997
+    },
+    "user": null,
+    "metadata": {}
+  },
+  "result": {
+    "visible_description": "The drawing shows a tall, rounded vessel with a broad, slightly stepped top and a narrow base. Curved bands or ribs run down its sides, and a small decorative-looking form appears just beneath the rim.",
+    "interpretation": "From what is drawn, I take this to be a vessel or piece of household furnishing made to stand upright, perhaps for keeping or displaying something. Its balanced outline and carefully worked bands suggest an object intended to be seen as well as used, rather than a rough container for ordinary carrying. Such things have a place in a Hanoi household, where vessels and furnishings may serve practical needs while also contributing to the ordered appearance of a room. I cannot say what it holds, or whether it is made of metal, wood, or another material; the drawing gives shape and ornament but not enough to settle those matters. Nor can I identify a particular ceremony or craft from this form alone.",
+    "visible_evidence": [
+      "The object is upright, broad at the top and narrowing toward its base.",
+      "Several curved, nearly vertical bands divide its sides.",
+      "A small patterned detail is drawn immediately below the top edge."
+    ],
+    "uncertainties": [
+      "Whether this is a vessel, stand, or another kind of furnishing.",
+      "What material it is made from and what, if anything, it contains.",
+      "Whether the patterned details are structural, decorative, or associated with a particular use."
+    ]
+  },
+  "elapsed_seconds": 4.004
+}

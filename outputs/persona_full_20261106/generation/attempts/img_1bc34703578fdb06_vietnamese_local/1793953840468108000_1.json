@@ -1,0 +1,177 @@
+{
+  "job_id": "img_1bc34703578fdb06_vietnamese_local",
+  "stage": "generation",
+  "metadata": {
+    "image_key": "img_1bc34703578fdb06",
+    "source_image_name": "3091_Entrance of the scholars’ camp..png",
+    "persona_id": "vietnamese_local",
+    "image_sha256": "7e41ccacae6c94bfde47dfd77bc4ca48469727c4bef7d71156ba361619cc4a57",
+    "prompt_version": "1909-hanoi-v2-ignore-image-text",
+    "image_text_policy": "ignore_all_caption_number_and_inscription_text_instruction_only"
+  },
+  "requested_model": "gpt-6-luna",
+  "client_request_id": "f06337bf-229f-57df-820b-8515254937ca",
+  "request_body_sha256": "e68a879faa13228947fc8143ee76661c4f210ed91141a2416a6fc055e0aec1de",
+  "attempt": 1,
+  "created_at": "2026-11-06T08:30:40.468084+00:00",
+  "success": true,
+  "request_id": "req_43bbf5482c5449c5bb0cec2492b0e696",
+  "rate_limits": {
+    "x-ratelimit-limit-input-images": "50000",
+    "x-ratelimit-limit-requests": "10000",
+    "x-ratelimit-limit-tokens": "10000000",
+    "x-ratelimit-remaining-input-images": "49999",
+    "x-ratelimit-remaining-requests": "9999",
+    "x-ratelimit-remaining-tokens": "9999771",
+    "x-ratelimit-reset-input-images": "1ms",
+    "x-ratelimit-reset-requests": "6ms",
+    "x-ratelimit-reset-tokens": "1ms"
+  },
+  "raw_response": {
+    "id": "resp_083e26dc37a56e1f016aed9030a72887d1a2a2f2e8347ba361",
+    "object": "response",
+    "created_at": 1793953840,
+    "status": "completed",
+    "access_programs": null,
+    "background": false,
+    "billing": {
+      "payer": "openai"
+    },
+    "completed_at": 1793953844,
+    "error": null,
+    "frequency_penalty": 0.0,
+    "image": {
+      "context_compression": "disabled"
+    },
+    "incomplete_details": null,
+    "instructions": null,
+    "max_output_tokens": 3000,
+    "max_tool_calls": null,
+    "model": "gpt-6-luna",
+    "moderation": null,
+    "output": [
+      {
+        "id": "msg_083e26dc37a56e1f016aed903141d487d1a08004519ee745a6",
+        "type": "message",
+        "status": "completed",
+        "content": [
+          {
+            "type": "output_text",
+            "annotations": [],
+            "logprobs": [],
+            "text": "{\"visible_description\":\"A tall, roofed wooden structure stands beside a broad, diagonally slatted barrier. Several robed figures gather around it: two at the left raise long, narrow objects, while others stand beneath a suspended rectangular board and appear to look toward or gesture at it.\",\"interpretation\":\"This looks to me like a public notice or proclamation being displayed at a gate or other shared boundary. The raised narrow objects and the gathering of several people suggest that the board is being put up or formally presented, while the figures’ attention makes it seem meant for people passing through or assembling there. Such a display would give a household or neighborhood a visible point of reference for a matter affecting more than one person; it might convey an order, announcement, or instruction. I cannot tell from the scene alone whether this is an official posting, a customary notice, or some other public act. Nor can I say what the board contains. Its importance lies, as I read the scene, in making a message present in a common place, rather than in any particular words or authority I can identify.\",\"visible_evidence\":[\"A rectangular board hangs from a crossbar between upright posts.\",\"Several figures stand close to the board, with some facing or gesturing toward it.\",\"Two figures at the left hold raised, narrow objects beside the roofed structure.\",\"A long slatted barrier runs behind the figures and structures.\"],\"uncertainties\":[\"The exact activity—posting, displaying, or presenting the board—is not certain.\",\"The board’s content, purpose, and the authority behind it cannot be identified from the non-text imagery.\",\"The roles and gender of the figures are unclear; their clothing alone does not settle either.\"]}"
+          }
+        ],
+        "phase": "final_answer",
+        "role": "assistant"
+      }
+    ],
+    "parallel_tool_calls": true,
+    "presence_penalty": 0.0,
+    "previous_response_id": null,
+    "prompt_cache_key": null,
+    "prompt_cache_retention": "24h",
+    "reasoning": {
+      "context": "all_turns",
+      "effort": "low",
+      "mode": "standard",
+      "summary": null
+    },
+    "safety_identifier": null,
+    "service_tier": "default",
+    "store": false,
+    "temperature": 1.0,
+    "text": {
+      "format": {
+        "type": "json_schema",
+        "description": null,
+        "name": "historical_interpretation",
+        "schema": {
+          "type": "object",
+          "properties": {
+            "visible_description": {
+              "type": "string"
+            },
+            "interpretation": {
+              "type": "string"
+            },
+            "visible_evidence": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            },
+            "uncertainties": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            }
+          },
+          "required": [
+            "visible_description",
+            "interpretation",
+            "visible_evidence",
+            "uncertainties"
+          ],
+          "additionalProperties": false
+        },
+        "strict": true
+      },
+      "verbosity": "medium"
+    },
+    "tool_choice": "auto",
+    "tool_usage": {
+      "image_gen": {
+        "input_tokens": 0,
+        "input_tokens_details": {
+          "image_tokens": 0,
+          "text_tokens": 0
+        },
+        "output_tokens": 0,
+        "output_tokens_details": {
+          "image_tokens": 0,
+          "text_tokens": 0
+        },
+        "total_tokens": 0
+      },
+      "web_search": {
+        "num_requests": 0
+      }
+    },
+    "tools": [],
+    "top_logprobs": 0,
+    "top_p": 0.98,
+    "truncation": "disabled",
+    "usage": {
+      "input_tokens": 824,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0
+      },
+      "output_tokens": 353,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 1177
+    },
+    "user": null,
+    "metadata": {}
+  },
+  "result": {
+    "visible_description": "A tall, roofed wooden structure stands beside a broad, diagonally slatted barrier. Several robed figures gather around it: two at the left raise long, narrow objects, while others stand beneath a suspended rectangular board and appear to look toward or gesture at it.",
+    "interpretation": "This looks to me like a public notice or proclamation being displayed at a gate or other shared boundary. The raised narrow objects and the gathering of several people suggest that the board is being put up or formally presented, while the figures’ attention makes it seem meant for people passing through or assembling there. Such a display would give a household or neighborhood a visible point of reference for a matter affecting more than one person; it might convey an order, announcement, or instruction. I cannot tell from the scene alone whether this is an official posting, a customary notice, or some other public act. Nor can I say what the board contains. Its importance lies, as I read the scene, in making a message present in a common place, rather than in any particular words or authority I can identify.",
+    "visible_evidence": [
+      "A rectangular board hangs from a crossbar between upright posts.",
+      "Several figures stand close to the board, with some facing or gesturing toward it.",
+      "Two figures at the left hold raised, narrow objects beside the roofed structure.",
+      "A long slatted barrier runs behind the figures and structures."
+    ],
+    "uncertainties": [
+      "The exact activity—posting, displaying, or presenting the board—is not certain.",
+      "The board’s content, purpose, and the authority behind it cannot be identified from the non-text imagery.",
+      "The roles and gender of the figures are unclear; their clothing alone does not settle either."
+    ]
+  },
+  "elapsed_seconds": 4.238
+}

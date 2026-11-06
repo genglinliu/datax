@@ -1,0 +1,177 @@
+{
+  "job_id": "img_e77f04cfa2866736_vietnamese_local",
+  "stage": "generation",
+  "metadata": {
+    "image_key": "img_e77f04cfa2866736",
+    "source_image_name": "1410_The 8 protective deities (folk print)..png",
+    "persona_id": "vietnamese_local",
+    "image_sha256": "69af3d44d01640cfc43e54b06fd3ad6c93f58e35ed7b8a6253d30ae6153433f4",
+    "prompt_version": "1909-hanoi-v2-ignore-image-text",
+    "image_text_policy": "ignore_all_caption_number_and_inscription_text_instruction_only"
+  },
+  "requested_model": "gpt-6-luna",
+  "client_request_id": "11c5f2af-18d1-5ab4-b4d4-df9e9b2f5637",
+  "request_body_sha256": "70da72680246a6877cf5ede55679f3b44d71792e17ef6d97adc9552852f79385",
+  "attempt": 1,
+  "created_at": "2026-11-06T08:28:21.119885+00:00",
+  "success": true,
+  "request_id": "req_0527debe53174dcdbbaf684b45854b11",
+  "rate_limits": {
+    "x-ratelimit-limit-input-images": "50000",
+    "x-ratelimit-limit-requests": "10000",
+    "x-ratelimit-limit-tokens": "10000000",
+    "x-ratelimit-remaining-input-images": "49999",
+    "x-ratelimit-remaining-requests": "9999",
+    "x-ratelimit-remaining-tokens": "9999779",
+    "x-ratelimit-reset-input-images": "1ms",
+    "x-ratelimit-reset-requests": "6ms",
+    "x-ratelimit-reset-tokens": "1ms"
+  },
+  "raw_response": {
+    "id": "resp_05acb00dda644901016aed8fa5500087d1b157bc0c18c061db",
+    "object": "response",
+    "created_at": 1793953701,
+    "status": "completed",
+    "access_programs": null,
+    "background": false,
+    "billing": {
+      "payer": "openai"
+    },
+    "completed_at": 1793953705,
+    "error": null,
+    "frequency_penalty": 0.0,
+    "image": {
+      "context_compression": "disabled"
+    },
+    "incomplete_details": null,
+    "instructions": null,
+    "max_output_tokens": 3000,
+    "max_tool_calls": null,
+    "model": "gpt-6-luna",
+    "moderation": null,
+    "output": [
+      {
+        "id": "msg_05acb00dda644901016aed8fa6114887d1810f0ed72344e87e",
+        "type": "message",
+        "status": "completed",
+        "content": [
+          {
+            "type": "output_text",
+            "annotations": [],
+            "logprobs": [],
+            "text": "{\"visible_description\":\"The drawing shows several human figures and fantastical, animal-like beings clustered around a large, curling creature. One figure sits above the group on a long-feathered bird, while others hold or play objects and gesture toward one another.\",\"interpretation\":\"From what is shown, this seems to present a marvelous encounter rather than an ordinary household or market task. The riding figure, the curling creature beneath the group, and the unusual beings gathered around it suggest a world of spirits or legendary beings, perhaps represented for amusement or for telling a tale. Such images can make familiar forms—people, birds, animals—strange and worthy of attention. The seated figure appears to hold a stringed instrument, though I cannot be certain of its precise kind; music may be part of the scene, not merely an ornament. In our city, pictures of extraordinary beings may serve to entertain, invite discussion, or accompany stories, but the drawing alone does not establish whether this is a particular tale, a ritual subject, or a decorative invention.\",\"visible_evidence\":[\"A figure rides a bird with long, spread feathers near the top.\",\"Several human-like figures cluster around a large curling creature.\",\"One seated figure holds a long, narrow object with parallel lines, resembling a stringed instrument.\",\"The beings have unusual animal features, including horns, tails, and clawed limbs.\"],\"uncertainties\":[\"The identities of the figures and creatures cannot be determined from their forms alone.\",\"The object held by the seated figure may be an instrument, but its exact type is uncertain.\",\"The scene's specific story, ritual use, or intended function is not identifiable from the drawing alone.\"]}"
+          }
+        ],
+        "phase": "final_answer",
+        "role": "assistant"
+      }
+    ],
+    "parallel_tool_calls": true,
+    "presence_penalty": 0.0,
+    "previous_response_id": null,
+    "prompt_cache_key": null,
+    "prompt_cache_retention": "24h",
+    "reasoning": {
+      "context": "all_turns",
+      "effort": "low",
+      "mode": "standard",
+      "summary": null
+    },
+    "safety_identifier": null,
+    "service_tier": "default",
+    "store": false,
+    "temperature": 1.0,
+    "text": {
+      "format": {
+        "type": "json_schema",
+        "description": null,
+        "name": "historical_interpretation",
+        "schema": {
+          "type": "object",
+          "properties": {
+            "visible_description": {
+              "type": "string"
+            },
+            "interpretation": {
+              "type": "string"
+            },
+            "visible_evidence": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            },
+            "uncertainties": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            }
+          },
+          "required": [
+            "visible_description",
+            "interpretation",
+            "visible_evidence",
+            "uncertainties"
+          ],
+          "additionalProperties": false
+        },
+        "strict": true
+      },
+      "verbosity": "medium"
+    },
+    "tool_choice": "auto",
+    "tool_usage": {
+      "image_gen": {
+        "input_tokens": 0,
+        "input_tokens_details": {
+          "image_tokens": 0,
+          "text_tokens": 0
+        },
+        "output_tokens": 0,
+        "output_tokens_details": {
+          "image_tokens": 0,
+          "text_tokens": 0
+        },
+        "total_tokens": 0
+      },
+      "web_search": {
+        "num_requests": 0
+      }
+    },
+    "tools": [],
+    "top_logprobs": 0,
+    "top_p": 0.98,
+    "truncation": "disabled",
+    "usage": {
+      "input_tokens": 817,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0
+      },
+      "output_tokens": 346,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 1163
+    },
+    "user": null,
+    "metadata": {}
+  },
+  "result": {
+    "visible_description": "The drawing shows several human figures and fantastical, animal-like beings clustered around a large, curling creature. One figure sits above the group on a long-feathered bird, while others hold or play objects and gesture toward one another.",
+    "interpretation": "From what is shown, this seems to present a marvelous encounter rather than an ordinary household or market task. The riding figure, the curling creature beneath the group, and the unusual beings gathered around it suggest a world of spirits or legendary beings, perhaps represented for amusement or for telling a tale. Such images can make familiar forms—people, birds, animals—strange and worthy of attention. The seated figure appears to hold a stringed instrument, though I cannot be certain of its precise kind; music may be part of the scene, not merely an ornament. In our city, pictures of extraordinary beings may serve to entertain, invite discussion, or accompany stories, but the drawing alone does not establish whether this is a particular tale, a ritual subject, or a decorative invention.",
+    "visible_evidence": [
+      "A figure rides a bird with long, spread feathers near the top.",
+      "Several human-like figures cluster around a large curling creature.",
+      "One seated figure holds a long, narrow object with parallel lines, resembling a stringed instrument.",
+      "The beings have unusual animal features, including horns, tails, and clawed limbs."
+    ],
+    "uncertainties": [
+      "The identities of the figures and creatures cannot be determined from their forms alone.",
+      "The object held by the seated figure may be an instrument, but its exact type is uncertain.",
+      "The scene's specific story, ritual use, or intended function is not identifiable from the drawing alone."
+    ]
+  },
+  "elapsed_seconds": 4.664
+}

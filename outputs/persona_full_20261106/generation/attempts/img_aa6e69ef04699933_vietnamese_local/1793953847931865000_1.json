@@ -1,0 +1,177 @@
+{
+  "job_id": "img_aa6e69ef04699933_vietnamese_local",
+  "stage": "generation",
+  "metadata": {
+    "image_key": "img_aa6e69ef04699933",
+    "source_image_name": "3240_Altars..png",
+    "persona_id": "vietnamese_local",
+    "image_sha256": "efdddb9014378d17f23f74eb638cd6e98008858bfaf3913ad69c94eb90c9a4da",
+    "prompt_version": "1909-hanoi-v2-ignore-image-text",
+    "image_text_policy": "ignore_all_caption_number_and_inscription_text_instruction_only"
+  },
+  "requested_model": "gpt-6-luna",
+  "client_request_id": "9c5c16ca-928b-5c00-8d11-db99a84dde30",
+  "request_body_sha256": "d85fdd6a074f133e1589c23dde86bd2420a3b113a517e95a2f5180d27cf1ef88",
+  "attempt": 1,
+  "created_at": "2026-11-06T08:30:47.931855+00:00",
+  "success": true,
+  "request_id": "req_c98a264f83fc4dcab6c4b55f407c222f",
+  "rate_limits": {
+    "x-ratelimit-limit-input-images": "50000",
+    "x-ratelimit-limit-requests": "10000",
+    "x-ratelimit-limit-tokens": "10000000",
+    "x-ratelimit-remaining-input-images": "49999",
+    "x-ratelimit-remaining-requests": "9999",
+    "x-ratelimit-remaining-tokens": "9999811",
+    "x-ratelimit-reset-input-images": "1ms",
+    "x-ratelimit-reset-requests": "6ms",
+    "x-ratelimit-reset-tokens": "1ms"
+  },
+  "raw_response": {
+    "id": "resp_03fb3391e6d68b73016aed90381c2c87d188a2cb00f6cb4949",
+    "object": "response",
+    "created_at": 1793953848,
+    "status": "completed",
+    "access_programs": null,
+    "background": false,
+    "billing": {
+      "payer": "openai"
+    },
+    "completed_at": 1793953852,
+    "error": null,
+    "frequency_penalty": 0.0,
+    "image": {
+      "context_compression": "disabled"
+    },
+    "incomplete_details": null,
+    "instructions": null,
+    "max_output_tokens": 3000,
+    "max_tool_calls": null,
+    "model": "gpt-6-luna",
+    "moderation": null,
+    "output": [
+      {
+        "id": "msg_03fb3391e6d68b73016aed9039170c87d1941f85988e00a213",
+        "type": "message",
+        "status": "completed",
+        "content": [
+          {
+            "type": "output_text",
+            "annotations": [],
+            "logprobs": [],
+            "text": "{\"visible_description\":\"A framed image of three elaborately dressed figures stands above a table. On the table are a central vessel with several upright sticks, a small lamp-like object, dishes of rounded offerings, and a holder containing more sticks.\",\"interpretation\":\"This appears to be a household or devotional altar arrangement, with a formal image of revered figures set above offerings and burning incense. In Hanoi, such a place may belong to a family’s observances, where food and incense are presented in remembrance or reverence; the central, elevated picture and carefully ordered objects suggest more than ordinary decoration. The figures may be divine or ancestral, but I cannot tell which from their appearance alone. Families’ customs differ, and a drawing can show the arrangement without telling us the occasion or who is honored. Such an altar gives a household a visible place for acts of respect and prayer, joining everyday domestic space to obligations toward powers or persons believed worthy of remembrance.\",\"visible_evidence\":[\"Three richly dressed figures appear within a large framed image above the table.\",\"A central vessel holds several upright sticks directly beneath the image.\",\"Dishes of rounded objects and a lamp-like implement are arranged on the table.\",\"A separate holder at the right contains a bundle of thin sticks.\"],\"uncertainties\":[\"The figures cannot be securely identified as deities, ancestors, or other revered persons from their appearance alone.\",\"The exact rite, occasion, and whether the objects are offerings or implements for another practice are not certain.\",\"The drawing does not establish who maintains or uses the arrangement.\"]}"
+          }
+        ],
+        "phase": "final_answer",
+        "role": "assistant"
+      }
+    ],
+    "parallel_tool_calls": true,
+    "presence_penalty": 0.0,
+    "previous_response_id": null,
+    "prompt_cache_key": null,
+    "prompt_cache_retention": "24h",
+    "reasoning": {
+      "context": "all_turns",
+      "effort": "low",
+      "mode": "standard",
+      "summary": null
+    },
+    "safety_identifier": null,
+    "service_tier": "default",
+    "store": false,
+    "temperature": 1.0,
+    "text": {
+      "format": {
+        "type": "json_schema",
+        "description": null,
+        "name": "historical_interpretation",
+        "schema": {
+          "type": "object",
+          "properties": {
+            "visible_description": {
+              "type": "string"
+            },
+            "interpretation": {
+              "type": "string"
+            },
+            "visible_evidence": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            },
+            "uncertainties": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            }
+          },
+          "required": [
+            "visible_description",
+            "interpretation",
+            "visible_evidence",
+            "uncertainties"
+          ],
+          "additionalProperties": false
+        },
+        "strict": true
+      },
+      "verbosity": "medium"
+    },
+    "tool_choice": "auto",
+    "tool_usage": {
+      "image_gen": {
+        "input_tokens": 0,
+        "input_tokens_details": {
+          "image_tokens": 0,
+          "text_tokens": 0
+        },
+        "output_tokens": 0,
+        "output_tokens_details": {
+          "image_tokens": 0,
+          "text_tokens": 0
+        },
+        "total_tokens": 0
+      },
+      "web_search": {
+        "num_requests": 0
+      }
+    },
+    "tools": [],
+    "top_logprobs": 0,
+    "top_p": 0.98,
+    "truncation": "disabled",
+    "usage": {
+      "input_tokens": 782,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0
+      },
+      "output_tokens": 320,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 1102
+    },
+    "user": null,
+    "metadata": {}
+  },
+  "result": {
+    "visible_description": "A framed image of three elaborately dressed figures stands above a table. On the table are a central vessel with several upright sticks, a small lamp-like object, dishes of rounded offerings, and a holder containing more sticks.",
+    "interpretation": "This appears to be a household or devotional altar arrangement, with a formal image of revered figures set above offerings and burning incense. In Hanoi, such a place may belong to a family’s observances, where food and incense are presented in remembrance or reverence; the central, elevated picture and carefully ordered objects suggest more than ordinary decoration. The figures may be divine or ancestral, but I cannot tell which from their appearance alone. Families’ customs differ, and a drawing can show the arrangement without telling us the occasion or who is honored. Such an altar gives a household a visible place for acts of respect and prayer, joining everyday domestic space to obligations toward powers or persons believed worthy of remembrance.",
+    "visible_evidence": [
+      "Three richly dressed figures appear within a large framed image above the table.",
+      "A central vessel holds several upright sticks directly beneath the image.",
+      "Dishes of rounded objects and a lamp-like implement are arranged on the table.",
+      "A separate holder at the right contains a bundle of thin sticks."
+    ],
+    "uncertainties": [
+      "The figures cannot be securely identified as deities, ancestors, or other revered persons from their appearance alone.",
+      "The exact rite, occasion, and whether the objects are offerings or implements for another practice are not certain.",
+      "The drawing does not establish who maintains or uses the arrangement."
+    ]
+  },
+  "elapsed_seconds": 5.034
+}

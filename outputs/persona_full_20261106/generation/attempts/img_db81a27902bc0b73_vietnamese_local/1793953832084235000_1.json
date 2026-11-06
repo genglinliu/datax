@@ -1,0 +1,176 @@
+{
+  "job_id": "img_db81a27902bc0b73_vietnamese_local",
+  "stage": "generation",
+  "metadata": {
+    "image_key": "img_db81a27902bc0b73",
+    "source_image_name": "2945_Flower vases..png",
+    "persona_id": "vietnamese_local",
+    "image_sha256": "6ed4eaf71347ea4a69884b854dd1e86175d7345ef2a8aec176a7513701492cd7",
+    "prompt_version": "1909-hanoi-v2-ignore-image-text",
+    "image_text_policy": "ignore_all_caption_number_and_inscription_text_instruction_only"
+  },
+  "requested_model": "gpt-6-luna",
+  "client_request_id": "3facf2a8-754e-5047-af2c-c684c82e2a60",
+  "request_body_sha256": "750884f7e6e35888a1a9749fb861328b50d35f7cdba43626e9d2bd132d9db8b7",
+  "attempt": 1,
+  "created_at": "2026-11-06T08:30:32.084223+00:00",
+  "success": true,
+  "request_id": "req_17a333ccd1964e219fc05569d5cb8782",
+  "rate_limits": {
+    "x-ratelimit-limit-input-images": "50000",
+    "x-ratelimit-limit-requests": "10000",
+    "x-ratelimit-limit-tokens": "10000000",
+    "x-ratelimit-remaining-input-images": "49999",
+    "x-ratelimit-remaining-requests": "9999",
+    "x-ratelimit-remaining-tokens": "9999845",
+    "x-ratelimit-reset-input-images": "1ms",
+    "x-ratelimit-reset-requests": "6ms",
+    "x-ratelimit-reset-tokens": "0s"
+  },
+  "raw_response": {
+    "id": "resp_03c53bc56bedb0d3016aed902836f087d1adff59a5cb9b3cd8",
+    "object": "response",
+    "created_at": 1793953832,
+    "status": "completed",
+    "access_programs": null,
+    "background": false,
+    "billing": {
+      "payer": "openai"
+    },
+    "completed_at": 1793953836,
+    "error": null,
+    "frequency_penalty": 0.0,
+    "image": {
+      "context_compression": "disabled"
+    },
+    "incomplete_details": null,
+    "instructions": null,
+    "max_output_tokens": 3000,
+    "max_tool_calls": null,
+    "model": "gpt-6-luna",
+    "moderation": null,
+    "output": [
+      {
+        "id": "msg_03c53bc56bedb0d3016aed9028dd7087d19937c75d2d12c355",
+        "type": "message",
+        "status": "completed",
+        "content": [
+          {
+            "type": "output_text",
+            "annotations": [],
+            "logprobs": [],
+            "text": "{\"visible_description\":\"The drawing shows a single tall vessel with a broad, rounded body, a narrower neck, and a flared rim. Two small, elaborate forms project from either side near the neck; the vessel narrows again toward its base.\",\"interpretation\":\"To my eye this is a substantial ceramic or earthenware jar, made to hold something rather than to serve as a small drinking cup. Its swelling body and comparatively narrow mouth would suit keeping water or another household store, while the paired projections at the shoulders may be handles or ornamental fittings. Such vessels belong to the practical life of a household, though a particular use cannot be settled from their shape alone: jars of this general kind may serve different contents and occasions. The careful outline also suggests that the maker or person who drew it considered the vessel worth distinguishing by its form, not merely as an undifferentiated pot. I would recognize the general kind of object more confidently than its exact material, place of manufacture, or customary purpose.\" ,\"visible_evidence\":[\"A large rounded body tapers inward toward the base.\",\"The neck is narrow, with a flared opening.\",\"Paired projecting forms appear on the upper sides near the neck.\"],\"uncertainties\":[\"The material cannot be determined with certainty from the outline alone.\",\"The side projections could be handles, fittings, or decoration.\",\"The vessel's contents and specific household or ceremonial use are not identifiable from the image.\"]}"
+          }
+        ],
+        "phase": "final_answer",
+        "role": "assistant"
+      }
+    ],
+    "parallel_tool_calls": true,
+    "presence_penalty": 0.0,
+    "previous_response_id": null,
+    "prompt_cache_key": null,
+    "prompt_cache_retention": "24h",
+    "reasoning": {
+      "context": "all_turns",
+      "effort": "low",
+      "mode": "standard",
+      "summary": null
+    },
+    "safety_identifier": null,
+    "service_tier": "default",
+    "store": false,
+    "temperature": 1.0,
+    "text": {
+      "format": {
+        "type": "json_schema",
+        "description": null,
+        "name": "historical_interpretation",
+        "schema": {
+          "type": "object",
+          "properties": {
+            "visible_description": {
+              "type": "string"
+            },
+            "interpretation": {
+              "type": "string"
+            },
+            "visible_evidence": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            },
+            "uncertainties": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            }
+          },
+          "required": [
+            "visible_description",
+            "interpretation",
+            "visible_evidence",
+            "uncertainties"
+          ],
+          "additionalProperties": false
+        },
+        "strict": true
+      },
+      "verbosity": "medium"
+    },
+    "tool_choice": "auto",
+    "tool_usage": {
+      "image_gen": {
+        "input_tokens": 0,
+        "input_tokens_details": {
+          "image_tokens": 0,
+          "text_tokens": 0
+        },
+        "output_tokens": 0,
+        "output_tokens_details": {
+          "image_tokens": 0,
+          "text_tokens": 0
+        },
+        "total_tokens": 0
+      },
+      "web_search": {
+        "num_requests": 0
+      }
+    },
+    "tools": [],
+    "top_logprobs": 0,
+    "top_p": 0.98,
+    "truncation": "disabled",
+    "usage": {
+      "input_tokens": 698,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0
+      },
+      "output_tokens": 300,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 998
+    },
+    "user": null,
+    "metadata": {}
+  },
+  "result": {
+    "visible_description": "The drawing shows a single tall vessel with a broad, rounded body, a narrower neck, and a flared rim. Two small, elaborate forms project from either side near the neck; the vessel narrows again toward its base.",
+    "interpretation": "To my eye this is a substantial ceramic or earthenware jar, made to hold something rather than to serve as a small drinking cup. Its swelling body and comparatively narrow mouth would suit keeping water or another household store, while the paired projections at the shoulders may be handles or ornamental fittings. Such vessels belong to the practical life of a household, though a particular use cannot be settled from their shape alone: jars of this general kind may serve different contents and occasions. The careful outline also suggests that the maker or person who drew it considered the vessel worth distinguishing by its form, not merely as an undifferentiated pot. I would recognize the general kind of object more confidently than its exact material, place of manufacture, or customary purpose.",
+    "visible_evidence": [
+      "A large rounded body tapers inward toward the base.",
+      "The neck is narrow, with a flared opening.",
+      "Paired projecting forms appear on the upper sides near the neck."
+    ],
+    "uncertainties": [
+      "The material cannot be determined with certainty from the outline alone.",
+      "The side projections could be handles, fittings, or decoration.",
+      "The vessel's contents and specific household or ceremonial use are not identifiable from the image."
+    ]
+  },
+  "elapsed_seconds": 4.146
+}

@@ -17,6 +17,8 @@ import time
 import urllib.error
 import urllib.request
 
+from caption_sources import original_captions
+
 ROOT = Path(__file__).resolve().parent
 ENDPOINT = "https://api.openai.com/v1/responses"
 SCHEMA = {
@@ -114,8 +116,14 @@ def render_report(out: Path, manifest: dict, prompts: dict, reference_path: Path
     for image in manifest["images"]:
         image_path = Path(image["path"])
         ref = references.get(image["name"], {})
-        captions = list(dict.fromkeys(r["fields"].get("English Translation", "") for r in ref.get("annotations", [])))
-        reference = "; ".join(captions) or "No verified filename match in manual annotation sheet."
+        reference_blocks = []
+        for annotation in ref.get("annotations", []):
+            originals = original_captions(annotation["fields"])
+            for role, label in [("french_original", "Original French caption"), ("han_nom_transcription", "Han-Nom caption in Quoc ngu transcription")]:
+                caption = originals.get(role)
+                value = caption["text"] if caption else "Unavailable; translations are not substituted."
+                reference_blocks.append("<p><strong>" + label + "</strong>: " + html.escape(value) + "</p>")
+        reference = "".join(reference_blocks) or "<p>No verified filename match in manual annotation sheet.</p>"
         columns = []
         for persona_id, persona in prompts["personas"].items():
             path = out / "records" / f"{image['id']}_{persona_id}.json"
@@ -136,7 +144,7 @@ def render_report(out: Path, manifest: dict, prompts: dict, reference_path: Path
             reference_details.append("<pre>" + html.escape(json.dumps(entries, ensure_ascii=False, indent=2)) + "</pre>")
         details = '<details><summary>Manual reference fields</summary>' + "".join(reference_details) + '</details>' if reference_details else ''
         source_uri = "data:image/png;base64," + base64.b64encode(image_path.read_bytes()).decode("ascii")
-        cards.append(f'<article><h2>{html.escape(image["name"])}</h2><img src="{source_uri}" alt="Historical drawing"><p class="reference"><strong>Reference caption, withheld from model:</strong> {html.escape(reference)}</p>' + details + '<div class="columns">' + "".join(columns) + "</div></article>")
+        cards.append(f'<article><h2>{html.escape(image["name"])}</h2><img src="{source_uri}" alt="Historical drawing"><div class="reference"><strong>Original reference captions withheld from model</strong>{reference}</div>' + details + '<div class="columns">' + "".join(columns) + "</div></article>")
     successes = sum(bool(r.get("success")) for r in all_records)
     summary = {"successful_requests": successes, "expected_requests": len(manifest["images"]) * 2,
                "images_with_manual_references": sum(bool(references.get(i["name"], {}).get("annotations")) for i in manifest["images"])}
@@ -144,7 +152,9 @@ def render_report(out: Path, manifest: dict, prompts: dict, reference_path: Path
     (out / "interpretations.jsonl").write_text("".join(json.dumps(r, ensure_ascii=False) + "\n" for r in all_records), encoding="utf-8")
     page = '''<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Historical persona pilot</title><style>body{font:16px/1.6 system-ui,sans-serif;max-width:1200px;margin:32px auto;padding:0 24px;color:#20302e;background:#f7f5ef}h1,h2,h3{line-height:1.25}article{background:white;padding:28px;margin:28px 0;border:1px solid #ddd8ca;border-radius:10px}article img{display:block;max-width:100%;max-height:500px;margin:20px auto}.columns{display:grid;grid-template-columns:1fr 1fr;gap:32px}.reference{background:#eeeade;padding:12px}h4{margin-bottom:4px}ul{margin-top:4px}pre{white-space:pre-wrap;font-size:14px}summary{cursor:pointer}@media(max-width:700px){.columns{grid-template-columns:1fr}}</style><h1>Hanoi, 1909: two simulated observers</h1>'''
     page += f'<p>{html.escape(manifest["config"]["model"])} · {len(manifest["images"])} images · {successes} / {len(all_records)} successful interpretations.</p>'
-    page += '<p>Both conditions use identical images, historical context, English output and format. Each is an independent request. Filenames, external captions and manual labels are withheld. Differences are effects of these constructed persona prompts; each condition is sampled once. See the saved selection manifest for sampling details.</p>'
+    policy = prompts.get("image_text_policy", "legacy_text_visible_ocr_allowed")
+    page += '<p>Image text condition: <strong>' + html.escape(policy) + '</strong>. An ignore-text instruction leaves the pixels visible; it is not a masked-image condition.</p>'
+    page += '<p>Both conditions use identical images, historical context, English output and format. Each is an independent request. Filenames, external captions and manual labels are withheld. Differences may reflect these constructed persona prompts and generation variation; each condition is sampled once. See the saved selection manifest for sampling details.</p>'
     page += '<details><summary>Exact persona prompts and shared instructions</summary><pre>' + html.escape(json.dumps(prompts, ensure_ascii=False, indent=2)) + '</pre></details>'
     page += "".join(cards) + "</html>"
     (out / "comparison.html").write_text(page, encoding="utf-8")
@@ -153,8 +163,8 @@ def render_report(out: Path, manifest: dict, prompts: dict, reference_path: Path
 def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--image-dir", type=Path, default=ROOT / "Compiled_Images")
-    parser.add_argument("--prompts", type=Path, default=ROOT / "prompts/historical_personas.json")
-    parser.add_argument("--output-dir", type=Path, default=ROOT / "outputs/persona_pilot_gpt6luna_20261012")
+    parser.add_argument("--prompts", type=Path, default=ROOT / "prompts/historical_personas_ignore_text_v2.json")
+    parser.add_argument("--output-dir", type=Path, default=ROOT / "outputs/persona_pilot_ignore_text_v2")
     parser.add_argument("--references", type=Path, default=ROOT / "outputs/groundtruth_sources/image_references.jsonl")
     parser.add_argument("--limit", type=int, default=10)
     parser.add_argument("--selection", type=Path, help="JSON selection file containing an images list with name fields; overrides --limit")

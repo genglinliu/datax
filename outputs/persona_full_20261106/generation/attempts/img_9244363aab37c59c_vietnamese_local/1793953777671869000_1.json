@@ -1,0 +1,177 @@
+{
+  "job_id": "img_9244363aab37c59c_vietnamese_local",
+  "stage": "generation",
+  "metadata": {
+    "image_key": "img_9244363aab37c59c",
+    "source_image_name": "2342_Teeth cleaning..png",
+    "persona_id": "vietnamese_local",
+    "image_sha256": "7f6f61513da74feb46ca82ffca5e25f1ef456c6d0da39901b333052e2ebf9b73",
+    "prompt_version": "1909-hanoi-v2-ignore-image-text",
+    "image_text_policy": "ignore_all_caption_number_and_inscription_text_instruction_only"
+  },
+  "requested_model": "gpt-6-luna",
+  "client_request_id": "6ff41f6f-4f7d-51a0-aaf7-b430e51edd4f",
+  "request_body_sha256": "cfd54fb37d746b14ced31a92a1808a5057b8a1353a1a576eacac3da9bd7afe59",
+  "attempt": 1,
+  "created_at": "2026-11-06T08:29:37.671859+00:00",
+  "success": true,
+  "request_id": "req_5b9374c4eec24f55b7dc31ae313179dc",
+  "rate_limits": {
+    "x-ratelimit-limit-input-images": "50000",
+    "x-ratelimit-limit-requests": "10000",
+    "x-ratelimit-limit-tokens": "10000000",
+    "x-ratelimit-remaining-input-images": "49999",
+    "x-ratelimit-remaining-requests": "9999",
+    "x-ratelimit-remaining-tokens": "9999825",
+    "x-ratelimit-reset-input-images": "1ms",
+    "x-ratelimit-reset-requests": "6ms",
+    "x-ratelimit-reset-tokens": "1ms"
+  },
+  "raw_response": {
+    "id": "resp_0bd00c4eb1bf7ba9016aed8ff1d9b887d187d3449f94d00e94",
+    "object": "response",
+    "created_at": 1793953777,
+    "status": "completed",
+    "access_programs": null,
+    "background": false,
+    "billing": {
+      "payer": "openai"
+    },
+    "completed_at": 1793953781,
+    "error": null,
+    "frequency_penalty": 0.0,
+    "image": {
+      "context_compression": "disabled"
+    },
+    "incomplete_details": null,
+    "instructions": null,
+    "max_output_tokens": 3000,
+    "max_tool_calls": null,
+    "model": "gpt-6-luna",
+    "moderation": null,
+    "output": [
+      {
+        "id": "msg_0bd00c4eb1bf7ba9016aed8ff297a087d1827be41669c7339c",
+        "type": "message",
+        "status": "completed",
+        "content": [
+          {
+            "type": "output_text",
+            "annotations": [],
+            "logprobs": [],
+            "text": "{\"visible_description\":\"A seated person holds a small, thin implement near the mouth while the other hand pulls or steadies the cheek. The person’s hair is tied back, and a second slender implement stands upright beside the head; the figure wears a loose-sleeved garment.\",\"interpretation\":\"The gestures suggest someone working on the mouth, perhaps cleaning or treating the teeth: one hand draws the cheek aside while the other brings a narrow tool toward the teeth. Such bodily care belongs to ordinary household and market life, though a person with skill in this work might also serve others for payment. The careful depiction of the hands and implements makes the action, rather than the sitter’s identity, the chief point of interest. I would understand this as a practical craft or service familiar in the city, but the drawing alone does not establish whether the person is a specialist, a household member, or performing a particular treatment. The clothing and tied hair do not settle the person’s gender or standing.\",\"visible_evidence\":[\"One hand holds the cheek away from the teeth.\",\"A narrow implement is positioned at the mouth.\",\"A second slender implement is shown upright beside the figure.\",\"The person is seated and wears a loose-sleeved garment.\"],\"uncertainties\":[\"The exact procedure cannot be identified from the tools and gestures alone.\",\"It is unclear whether this is professional work or personal care.\",\"The figure’s gender and social rank are not certain from the visible clothing.\"]}"
+          }
+        ],
+        "phase": "final_answer",
+        "role": "assistant"
+      }
+    ],
+    "parallel_tool_calls": true,
+    "presence_penalty": 0.0,
+    "previous_response_id": null,
+    "prompt_cache_key": null,
+    "prompt_cache_retention": "24h",
+    "reasoning": {
+      "context": "all_turns",
+      "effort": "low",
+      "mode": "standard",
+      "summary": null
+    },
+    "safety_identifier": null,
+    "service_tier": "default",
+    "store": false,
+    "temperature": 1.0,
+    "text": {
+      "format": {
+        "type": "json_schema",
+        "description": null,
+        "name": "historical_interpretation",
+        "schema": {
+          "type": "object",
+          "properties": {
+            "visible_description": {
+              "type": "string"
+            },
+            "interpretation": {
+              "type": "string"
+            },
+            "visible_evidence": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            },
+            "uncertainties": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            }
+          },
+          "required": [
+            "visible_description",
+            "interpretation",
+            "visible_evidence",
+            "uncertainties"
+          ],
+          "additionalProperties": false
+        },
+        "strict": true
+      },
+      "verbosity": "medium"
+    },
+    "tool_choice": "auto",
+    "tool_usage": {
+      "image_gen": {
+        "input_tokens": 0,
+        "input_tokens_details": {
+          "image_tokens": 0,
+          "text_tokens": 0
+        },
+        "output_tokens": 0,
+        "output_tokens_details": {
+          "image_tokens": 0,
+          "text_tokens": 0
+        },
+        "total_tokens": 0
+      },
+      "web_search": {
+        "num_requests": 0
+      }
+    },
+    "tools": [],
+    "top_logprobs": 0,
+    "top_p": 0.98,
+    "truncation": "disabled",
+    "usage": {
+      "input_tokens": 807,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0
+      },
+      "output_tokens": 302,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 1109
+    },
+    "user": null,
+    "metadata": {}
+  },
+  "result": {
+    "visible_description": "A seated person holds a small, thin implement near the mouth while the other hand pulls or steadies the cheek. The person’s hair is tied back, and a second slender implement stands upright beside the head; the figure wears a loose-sleeved garment.",
+    "interpretation": "The gestures suggest someone working on the mouth, perhaps cleaning or treating the teeth: one hand draws the cheek aside while the other brings a narrow tool toward the teeth. Such bodily care belongs to ordinary household and market life, though a person with skill in this work might also serve others for payment. The careful depiction of the hands and implements makes the action, rather than the sitter’s identity, the chief point of interest. I would understand this as a practical craft or service familiar in the city, but the drawing alone does not establish whether the person is a specialist, a household member, or performing a particular treatment. The clothing and tied hair do not settle the person’s gender or standing.",
+    "visible_evidence": [
+      "One hand holds the cheek away from the teeth.",
+      "A narrow implement is positioned at the mouth.",
+      "A second slender implement is shown upright beside the figure.",
+      "The person is seated and wears a loose-sleeved garment."
+    ],
+    "uncertainties": [
+      "The exact procedure cannot be identified from the tools and gestures alone.",
+      "It is unclear whether this is professional work or personal care.",
+      "The figure’s gender and social rank are not certain from the visible clothing."
+    ]
+  },
+  "elapsed_seconds": 4.061
+}
