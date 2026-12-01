@@ -1,0 +1,66 @@
+{
+  "unique_images": 2779,
+  "paired_caption_records": 2878,
+  "generation_completed": 5558,
+  "caption_pairs_completed": 2878,
+  "evaluation_completed": 11512,
+  "persona_comparisons_completed": 2779,
+  "paired_results_rows": 2878,
+  "image_results_rows": 2779,
+  "pdf_pages": 3,
+  "reference_statistics_match": true,
+  "independent_metric_recomputation": {
+    "scores.jsonl": {
+      "records": 5558,
+      "max_absolute_difference": {
+        "image_text_cosine": 0.0,
+        "CLIPScore": 0.0
+      },
+      "changed_records": []
+    },
+    "reference_scores.jsonl": {
+      "records": 11512,
+      "max_absolute_difference": {
+        "candidate_reference_text_cosine": 0.004841506481170654,
+        "RefCLIPScore": 0.003303928912888443,
+        "reference_image_CLIPScore": 0.002710670232772827
+      },
+      "changed_records": [
+        {
+          "image_key": "img_ab73cd6456944863",
+          "source_csv_row": 2028,
+          "persona_id": "french_colonial",
+          "reference_role": "han_nom_transcription"
+        },
+        {
+          "image_key": "img_ab73cd6456944863",
+          "source_csv_row": 2028,
+          "persona_id": "vietnamese_local",
+          "reference_role": "han_nom_transcription"
+        }
+      ]
+    },
+    "aggregate_RefCLIPScore_mean_differences": {
+      "french_colonial|french_original": 0.0,
+      "french_colonial|han_nom_transcription": 6.860537375974474e-07,
+      "vietnamese_local|french_original": 0.0,
+      "vietnamese_local|han_nom_transcription": 1.1479947578107996e-06
+    }
+  },
+  "api_calls_during_cleanup": 0,
+  "protocol_sha256": {
+    "personas": "02d4d9866e6aa7e2b4c6fa6b7ab7de6ec28821c40ac0e20204961a2d538ac080",
+    "generation_schema": "0b00f756bf7aec10e8c33144c99fe0092f20ca70363107123c56ef5de6567559",
+    "evaluation_prompt": "80b35fd658dc578b4f5ee362186fdad43abea5b6c8bd294358dae4942cab3ceb",
+    "evaluation_schema": "56734d9f3383c8841d1b0720ed07e566671666c0771e989a33800ed845a99f1f",
+    "caption_pair_prompt": "f4750925d1bf30ae7013570d23f959cc14609a877c6c018980b98efd74b15930",
+    "caption_pair_schema": "8c5c494e05318b0371db7067b8415a3908a4178f0716440c260cbd234eaf8e0f",
+    "persona_comparison_prompt": "902b746fd0e78a0492a9b73f3dec64675e2cc8c6f334b68ca2bdf01fa972cb5e",
+    "persona_comparison_schema": "872ca325753d1f426983a9b6cb1d009799fd048d172921e4d6d1f676c30aa0fd"
+  },
+  "successful_resume_without_key": true,
+  "source_package_smoke_test": {
+    "portable_manifest": true,
+    "offline_tests_passed": 9
+  }
+}
